@@ -80,10 +80,30 @@
 
       </div>
 
-       <p class="page-title">Reading time</p>
-       <p class="instruction">Read the text below attentively until the timer runs out.</p>
-       
-      <div class="toread" id="text">
+      <p class="page-title">Reading time</p>
+      <p class="instruction">Read the text below attentively until the timer runs out.</p>
+      <div class="textButton">
+        <div class="toread" id="text"></div>
+        <button id="clickFinish" style="
+        background: 
+  var(--bg-card)
+  repeating-linear-gradient(
+            to bottom,
+            transparent 0px,
+            transparent 27px,
+            #D2DEEE 28.6px
+            );
+        margin-bottom: 4.5rem;
+        margin-top: 0.75rem;
+        width: 70%;
+        margin-inline: auto;
+        padding: 0.5rem 0;
+        border-radius: 15px;
+        border: 2px  dashed;
+        font-size: 1.25rem;
+        font-weight: 800;
+        font-family: 'Courier New', Courier, monospace;
+        ">✔ Click to finish</button>
       </div>
     </main>
       <footer class="js-footer">
@@ -114,7 +134,7 @@
   <path d="M12 19V5"/>
   <path d="M19 19V8"/>
 </svg>
-        <span class="footer-text" onclick="alert('Coming soon!')">Progress</span>
+        <a href="Progress.html"  class="footer-text"  >Progress</a>
       </div>
       <div class="footer-button"  onclick="alert('Coming soon!')">
         <svg class="footer-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
