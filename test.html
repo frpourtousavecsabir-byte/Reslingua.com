@@ -3,44 +3,37 @@
   <head>
  
     <style>
-      .cart {
-        position: fixed;
-        background-color: aqua;
-        top: 0;
-        height: 20rem;
-        width: 11rem;
-        right: 0;
-        transform: translateX(11rem);
-      }
-      .menu-openn {
-        transform: translateX(0);
-        transition: 0.7s;
-      }
+      
     </style>
   </head>
   <body>
-    <button id="hey">hey</button>
-    <div  id="openn"></div>
+    <button id="start">start</button>
+    <button><span id="min">2</span>:<span id="sec"></span></button>
     <script>
-     const hey = document.getElementById('hey');
-     const openn = document.getElementById('openn');
-
-     openn.classList.add('cart');
-     hey.addEventListener('click', () => {
-      openn.classList.toggle('menu-openn');
-      console.log('hh');
-     });
 
 
-      
-      
-     
+      const texte = 'bonjour. je suis saber. comment vas tu ?';
+
+      const phrases = texte.split('.');
+      console.log(phrases[0].trim());
+
+      const start = document.getElementById('start');
+      const audio = window.speechSynthesis;
+
+      start.addEventListener('click', ()=> {
+        let uterrance = new SpeechSynthesisUtterance(phrases[0].trim());
+        uterrance.lang = 'fr-FR';
+        audio.speak(uterrance);
+      });
+        
+      const hello= '                hello';
+      console.log(hello.trim());
 
 
 
+    
 
-   
-
+    
     
 
 

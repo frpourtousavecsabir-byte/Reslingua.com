@@ -1,11 +1,15 @@
 
 
 const input = document.getElementById('inpuut');
+const input2 = document.getElementById('input2');
+const input3 = document.getElementById('input3');
 const commencer = document.getElementById('commencer');
 const name1 = document.getElementById('input-name');
 
  
 input.classList.add('input');
+input2.classList.add('input2');
+input3.classList.add('input3');
 commencer.disabled = true;
 if(commencer.disabled) {
  commencer.classList.add('commencer-disabled');
@@ -14,8 +18,6 @@ input.addEventListener('input', function() {
     if(input.value.length >= 2) {
       commencer.disabled = false;
       commencer.classList.remove('commencer-disabled');
-      let saber = input.value.charAt(0).toUpperCase() +  input.value.slice(1).toLowerCase()
-      name1.textContent =`Bonjour, ${saber} 🫡 `;
       commencer.classList.add('active');
       
       
