@@ -31,10 +31,21 @@ input.addEventListener('input', function() {
   }) 
 
   commencer.addEventListener('click', () => {
-    if (commencer.classList.contains('active')) {
-     
-      window.location.href = 'Reading2.html';
-    }
+    fetch('http://localhost:3000/signUp', {
+      method: 'POST',
+      headers: {
+        'content-type': 'application/json'
+      },
+      body: JSON.stringify({
+        username: input.value,
+        email: input2.value,
+        password: input3.value
+      })
+    })
+    .then(res => res.json)
+    .then(data => {
+      console.log(data);
+    });
   }) 
 
 
