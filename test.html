@@ -7,35 +7,32 @@
     </style>
   </head>
   <body>
-    <button id="start">start</button>
-    <button><span id="min">2</span>:<span id="sec"></span></button>
     <script>
+       function verify(email) {
+        const em = email;
+        if(em.includes('@')) {
+         const divise = em.split('');
+         console.log(em.split(''));
+         let number = []
+         divise.forEach((element, index) => {
+            if(element === '@') {
+             console.log(index);
+             number.push(index);
+            }
+          })
+          console.log(number);
+          if(number.length - 1 < 1) {
+           console.log('verified');
+          } else {
+            console.log('fucked');
+          }
 
-
-      const texte = 'bonjour. je suis saber. comment vas tu ?';
-
-      const phrases = texte.split('.');
-      console.log(phrases[0].trim());
-
-      const start = document.getElementById('start');
-      const audio = window.speechSynthesis;
-
-      start.addEventListener('click', ()=> {
-        let uterrance = new SpeechSynthesisUtterance(phrases[0].trim());
-        uterrance.lang = 'fr-FR';
-        audio.speak(uterrance);
-      });
-        
-      const hello= '                hello';
-      console.log(hello.trim());
-
-
-
-    
-
-    
-    
-
+        } else {
+          console.log('false');
+        }
+       }
+       verify('@hhhhh');
+       verify('1234');
 
       
     </script>

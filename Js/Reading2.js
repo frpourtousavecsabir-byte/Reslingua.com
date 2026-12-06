@@ -1,4 +1,5 @@
-
+    
+    
     let i = 0;
      const textes = [{
       id: 0,
@@ -9401,13 +9402,15 @@ start.addEventListener('click', () => {
      
      for(let i =0; i<7; i++) {
        if(dates.length <7 ) {
-        weekMin = {};
+        weekMin = {
+         minutos: 0,
+
+        };
         let day = new Date(today);
        day.setDate(day.getDate() - i);
        
  
        weekMin.date = day.toLocaleDateString();
-       weekMin.minutos = 0;
        
        dates.push(weekMin);
       }  
