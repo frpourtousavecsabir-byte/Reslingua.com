@@ -1,13 +1,13 @@
 
-         const menu = document.querySelector('.menu');
-   const menuList = document.getElementById('menuList');
-   menuList.classList.add('menuList');
-   const  documentAll = document.getElementById('documentAll'); 
-   menu.addEventListener('click', ()=> {
-    documentAll.classList.add('documentAll');
-    menuList.classList.add('menuList-ouvert');
+const menu = document.querySelector('.menu');
+const menuList = document.getElementById('menuList');
+menuList.classList.add('menuList');
+const documentAll = document.getElementById('documentAll');
+menu.addEventListener('click', () => {
+  documentAll.classList.add('documentAll');
+  menuList.classList.add('menuList-ouvert');
 
-      menuList.innerHTML = `
+  menuList.innerHTML = `
          <li class="X"><svg onclick="location.reload()" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#531607"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></li>
   
          <li class='menuElement'><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="20px" fill="#531607"><path d="M234-276q51-39 114-61.5T480-360q69 0 132 22.5T726-276q35-41 54.5-93T800-480q0-133-93.5-226.5T480-800q-133 0-226.5 93.5T160-480q0 59 19.5 111t54.5 93Zm146.5-204.5Q340-521 340-580t40.5-99.5Q421-720 480-720t99.5 40.5Q620-639 620-580t-40.5 99.5Q539-440 480-440t-99.5-40.5ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm100-95.5q47-15.5 86-44.5-39-29-86-44.5T480-280q-53 0-100 15.5T294-220q39 29 86 44.5T480-160q53 0 100-15.5ZM523-537q17-17 17-43t-17-43q-17-17-43-17t-43 17q-17 17-17 43t17 43q17 17 43 17t43-17Zm-43-43Zm0 360Z"/></svg> <span class="listElementName">My profile</span></li>
@@ -28,98 +28,118 @@
          
          <li class='menuElement'><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="20px" fill="#531607"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h280v80H200Zm440-160-55-58 102-102H360v-80h327L585-622l55-58 200 200-200 200Z"/></svg> <span class="listElementName">Log out</span></li>
           `
-    });
+});
+
+fetch('/readingMinutesProgress')
+  .then(res => res.json())
+  .then(data => {
+    console.log(data);
+    const tempsLu = document.getElementById('tempsLu');
+
+     let storeminLu= 0;
+      let storehourLu=0;
+    if(storeminLu % 60 === 0) {
+      storehourLu = Math.floor(data.readingTimeMinutes / 60);
+      storeminLu = data.readingTimeMinutes % 60;
+    } else {
+       storeminLu = data.readingTimeMinutes;
+       storehourLu = Math.floor(data.readingTimeMinutes / 60);
+
+    }
+    
+    
+      tempsLu.innerHTML = `${String(storehourLu).padStart(2, '0')} h ${String(storeminLu).padStart(2, '0')} min`;
+    
+  })
+
+
+const storeTexteLu = Number(localStorage.getItem('texteLu'));
+
+const storeMinProgress = Number(localStorage.getItem('minProgress'));
+console.log(storeMinProgress);
+
+const storeSerieLu = Number(localStorage.getItem('serie'));
+
+const storeWeekHour = Number(localStorage.getItem('weekHour'));
+const storeWeekMinutes = Number(localStorage.getItem('weekMinutes'));
+
+const storeDates = JSON.parse(localStorage.getItem('dates')) || [];
+console.log(storeDates);
+
+const texteLu = document.getElementById('texteLu');
+const progressBarre = document.getElementById('prog');
+const minProg = document.getElementById('minProg');
+const pourcentage = document.getElementById('pourcentage');
+const serieLu = document.getElementById('serieLu');
+const weekLu = document.getElementById('weekLu');
+const todayActi = document.getElementById('todayActi');
+const yesterdayActi = document.getElementById('yesterdayActi');
+const dayBeforeActi = document.getElementById('dayBeforeActi');
+const dayBefore = document.getElementById('dayBefore');
+
+
+let aujourdhui = new Date();
+let avantHier = new Date(aujourdhui);
+avantHier.setDate(avantHier.getDate() - 2);
+
+let go = avantHier.toLocaleDateString('en-US', {
+  day: 'numeric',
+  month: "long"
+});;
+
+console.log(go);
+
+tempsLu.textContent = `00 h 00 min`;
+weekLu.textContent = `00 h 00 min`;
+tempsLu.classList.add('tempsLu');
+texteLu.textContent = `0 texts`;
+texteLu.classList.add('texteLu');
+progressBarre.value = `0`;
+serieLu.textContent = `0 days`;
+dayBefore.textContent = `${go}`
 
 
 
-const storeminLu = Number(localStorage.getItem('minLu'));
-      const storehourLu = Number(localStorage.getItem('hourLu'));
-      const storeTexteLu = Number(localStorage.getItem('texteLu'));
-      const storeMinProgress = Number(localStorage.getItem('minProgress'));
-      const storeSerieLu = Number(localStorage.getItem('serie'));
-      const storeWeekHour = Number(localStorage.getItem('weekHour'));
-      const storeWeekMinutes = Number(localStorage.getItem('weekMinutes'));
-      const storeDates = JSON.parse(localStorage.getItem('dates')) || [];
-     console.log(storeDates);
 
-      const tempsLu = document.getElementById('tempsLu');
-      const texteLu = document.getElementById('texteLu');
-      const progressBarre = document.getElementById('prog');
-      const minProg = document.getElementById('minProg');
-      const pourcentage = document.getElementById('pourcentage');
-      const serieLu = document.getElementById('serieLu');
-      const weekLu = document.getElementById('weekLu');
-      const todayActi = document.getElementById('todayActi');
-      const yesterdayActi = document.getElementById('yesterdayActi');
-      const dayBeforeActi = document.getElementById('dayBeforeActi');
-      const dayBefore = document.getElementById('dayBefore');
 
-      
-      let aujourdhui = new Date();
-      let avantHier = new Date(aujourdhui);
-      avantHier.setDate(avantHier.getDate() - 2);
+if (storeTexteLu) {
+  if (storeTexteLu === 1) {
+    texteLu.textContent = `${storeTexteLu} text`;
+  } else {
+    texteLu.textContent = `${storeTexteLu} texts`;
+  }
 
-    let go =  avantHier.toLocaleDateString('en-US', {
-        day: 'numeric',
-        month : "long"
-      });;
-      
-      console.log(go);
+}
 
-      tempsLu.textContent =`00 h 00 min`;
-      weekLu.textContent =`00 h 00 min`;
-      tempsLu.classList.add('tempsLu');
-      texteLu.textContent =`0 texts`;
-      texteLu.classList.add('texteLu');
-      progressBarre.value =`0`;
-      serieLu.textContent = `0 days`;
-      dayBefore.textContent = `${go}`
-      
-      
+if (storeMinProgress) {
+  progressBarre.max = 30;
+  progressBarre.value = storeMinProgress;
+  minProg.textContent = storeMinProgress;
+  pourcentage.textContent = `${Math.floor((storeMinProgress * 100) / 30)}`
+  console.log(progressBarre.value);
+}
+
+if (storeSerieLu) {
+  console.log(storeSerieLu === 1);
+  if (storeSerieLu === 1) {
+    serieLu.textContent = `${storeSerieLu} day`
+  } else {
+    serieLu.textContent = `${storeSerieLu} days`
+  }
+}
+
+if (storeWeekMinutes || storeWeekHour) {
+  weekLu.textContent = `${String(storeWeekHour).padStart(2, '0')} h ${String(storeWeekMinutes).padStart(2, '0')} min`
+}
+
+
+if (storeDates[0] !== undefined) {
+  todayActi.textContent = `${String(storeDates[0].minutos).padStart(2, '0')} min`;
+  yesterdayActi.textContent = `${String(storeDates[1].minutos).padStart(2, '0')} min`;
+  dayBeforeActi.textContent = `${String(storeDates[2].minutos).padStart(2, '0')} min`;
+
+}
 
 
 
-      if(storeminLu ) {
-        tempsLu.innerHTML =`${String(storehourLu).padStart(2, '0')} h ${String(storeminLu).padStart(2, '0')} min`;
-      }
-      if(storeTexteLu) {
-        if(storeTexteLu === 1) {
-          texteLu.textContent =`${storeTexteLu} text`;
-        } else {
-          texteLu.textContent =`${storeTexteLu} texts`;
-        }
-       
-      }
-      
-      if(storeMinProgress) {
-        progressBarre.max = 30;
-       progressBarre.value = storeMinProgress;
-       minProg.textContent = storeMinProgress;
-       pourcentage.textContent = `${Math.floor((storeMinProgress * 100) /30) }`
-       console.log(progressBarre.value);
-      }
-      
-      if(storeSerieLu) {
-      console.log(storeSerieLu === 1);
-        if(storeSerieLu === 1) {
-          serieLu.textContent = `${storeSerieLu} day`
-        }else {
-          serieLu.textContent = `${storeSerieLu} days`
-        }
-      }
-     
-      if(storeWeekMinutes || storeWeekHour) {
-        weekLu.textContent = `${String(storeWeekHour).padStart(2, '0')} h ${String(storeWeekMinutes).padStart(2, '0')} min`
-      }
 
-      if(storeDates) {
-        todayActi.textContent = `${String(storeDates[0].minutos).padStart(2, '0')} min`;
-        yesterdayActi.textContent = `${String(storeDates[1].minutos).padStart(2, '0')} min`;
-        dayBeforeActi.textContent = `${String(storeDates[2].minutos).padStart(2, '0')} min`;
-        
-      }
-      
-
-      
-      
-      

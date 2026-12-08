@@ -1,5 +1,5 @@
 const inputs = document.querySelectorAll('.inputs');
-const loginInputs= document.querySelectorAll('.loginInputs');
+const loginInputs = document.querySelectorAll('.loginInputs');
 
 
 const input1 = document.getElementById('input1');
@@ -23,33 +23,33 @@ const messagePasswordLogin = document.getElementById('messagePasswordLogin');
 
 console.log(inputEmail);
 console.log(inputPassword);
- 
-if(input1) {
+
+if (input1) {
   input1.classList.add('input1');
   input2.classList.add('input2');
   input3.classList.add('input3');
 
   signupButton.disabled = true;
 
-  if(signupButton.disabled) {
-   signupButton.classList.add('commencer-disabled');
+  if (signupButton.disabled) {
+    signupButton.classList.add('commencer-disabled');
   }
 
-  inputs.forEach( input => {
-    input.addEventListener('input', function() {
-        if(input1.value.length >2 && input2.value.length >= 7 &&input3.value.length >= 6) {
-          signupButton.disabled = false;
-          signupButton.classList.remove('commencer-disabled');
-          signupButton.classList.add('active');
-    
-            } else {
-          signupButton.classList.remove('active');
-          signupButton.classList.add('commencer-disabled');
-        }
-        localStorage.setItem('name', input.value);
-        console.log(localStorage.getItem('name'));
-      }) 
-    
+  inputs.forEach(input => {
+    input.addEventListener('input', function () {
+      if (input1.value.length > 2 && input2.value.length >= 7 && input3.value.length >= 6) {
+        signupButton.disabled = false;
+        signupButton.classList.remove('commencer-disabled');
+        signupButton.classList.add('active');
+
+      } else {
+        signupButton.classList.remove('active');
+        signupButton.classList.add('commencer-disabled');
+      }
+      localStorage.setItem('name', input.value);
+      console.log(localStorage.getItem('name'));
+    })
+
   });
 
 
@@ -65,50 +65,55 @@ if(input1) {
         password: input3.value
       })
     })
-    .then(res => res.json())
-    .then(data => {
-      messageName.textContent = data.message;
-      messageName.className = 'messageNameEmailPassword';
-  
-      messageEmail.textContent = data.messageEmail;
-      messageEmail.className = 'messageNameEmailPassword';
-  
-      messagePassword.textContent = data.messagePassword;
-      messagePassword.className = 'messageNameEmailPassword';
-    });
-  }) 
-  
-  
-  
-  
+      .then(res => res.json())
+      .then(data => {
+        messageName.textContent = data.message;
+        messageName.className = 'messageNameEmailPassword';
+
+        messageEmail.textContent = data.messageEmail;
+        messageEmail.className = 'messageNameEmailPassword';
+
+        messagePassword.textContent = data.messagePassword;
+        messagePassword.className = 'messageNameEmailPassword';
+      
+        if(data.success) {
+          window.location.href ='/Reading2.html'
+        }
+
+      });
+  })
+
+
+
+
 
 
 } else {
   inputEmail.classList.add('inputEmail');
   inputPassword.classList.add('inputPassword');
   loginButton.disabled = true;
-  
-  if(loginButton.disabled) {
-   loginButton.classList.add('commencer-disabled'); 
-  } 
 
-  loginInputs.forEach( input => {
-    input.addEventListener('input', function() {
-        if(inputEmail.value.length >= 7 && inputPassword.value.length >= 6) {
-          loginButton.disabled = false;
-          loginButton.classList.remove('commencer-disabled');
-          loginButton.classList.add('active');
-    
-            } else {
-          loginButton.classList.remove('active');    
-          loginButton.classList.add('commencer-disabled');
-        }  
-      })  
+  if (loginButton.disabled) {
+    loginButton.classList.add('commencer-disabled');
+  }
+
+  loginInputs.forEach(input => {
+    input.addEventListener('input', function () {
+      if (inputEmail.value.length >= 7 && inputPassword.value.length >= 6) {
+        loginButton.disabled = false;
+        loginButton.classList.remove('commencer-disabled');
+        loginButton.classList.add('active');
+
+      } else {
+        loginButton.classList.remove('active');
+        loginButton.classList.add('commencer-disabled');
+      }
+    })
   });
-  
+
   loginButton.addEventListener('click', () => {
     fetch('http://localhost:3000/login', {
-      method: 'POST', 
+      method: 'POST',
       headers: {
         'content-type': 'application/json'
       },
@@ -117,27 +122,27 @@ if(input1) {
         password: inputPassword.value
       })
     })
-    .then(res => res.json())
-    .then(data => {
-      messageEmailLogin.textContent = data.messageEmail;
-      messageEmailLogin.className = 'messageNameEmailPassword';
+      .then(res => res.json())
+      .then(data => {
+        messageEmailLogin.textContent = data.messageEmail;
+        messageEmailLogin.className = 'messageNameEmailPassword';
 
-      messagePasswordLogin.textContent = data.messagePassword;
-      messagePasswordLogin.className = 'messageNameEmailPassword';
+        messagePasswordLogin.textContent = data.messagePassword;
+        messagePasswordLogin.className = 'messageNameEmailPassword';
 
-      if(data.successAccess ) {
-        console.log(data.successAccess);
-      window.location.href = '/Reading2.html'
-      console.log('done');
-      } else {
-        console.log('error');
-      }
-    })
+        if (data.successAccess) {
+          console.log(data.successAccess);
+          window.location.href = '/Reading2.html'
+          console.log('done');
+        } else {
+          console.log('error');
+        }
+      })
 
 
-    
+
   })
-}  
+}
 
 
 

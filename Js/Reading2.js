@@ -1,14 +1,14 @@
-    
-    
-    let i = 0;
-     const textes = [{
-      id: 0,
-      date: 0,
-      txt: "5"
-     },{
-      id: 1,
-      date: 1,
-      txt: `La clé dans le livre
+
+
+let i = 0;
+const textes = [{
+  id: 0,
+  date: 0,
+  txt: "5"
+}, {
+  id: 1,
+  date: 1,
+  txt: `La clé dans le livre
 
 Depuis quelques semaines, Thomas travaillait dans une petite bibliothèque au centre de la ville.
 
@@ -237,51 +237,51 @@ Pour la première fois, il ne voyait plus seulement une bibliothèque.
 Il voyait toutes les histoires qui avaient commencé entre ses murs.
 
 Et il se demandait déjà quelle serait la prochaine histoire à découvrir.`,
-wordef: [
-{ mot: "habitué", definition: "A regular visitor or customer who often comes to the same place.", contextExample: "Il connaissait déjà quelques habitués.", synonyme: "client régulier" },
+  wordef: [
+    { mot: "habitué", definition: "A regular visitor or customer who often comes to the same place.", contextExample: "Il connaissait déjà quelques habitués.", synonyme: "client régulier" },
 
-{ mot: "étagère", definition: "A shelf or piece of furniture used for holding books or other objects.", contextExample: "Il rangeait des livres dans une vieille étagère.", synonyme: "rayon" },
+    { mot: "étagère", definition: "A shelf or piece of furniture used for holding books or other objects.", contextExample: "Il rangeait des livres dans une vieille étagère.", synonyme: "rayon" },
 
-{ mot: "abîmé", definition: "Damaged or worn because of age or use.", contextExample: "La couverture était abîmée.", synonyme: "endommagé" },
+    { mot: "abîmé", definition: "Damaged or worn because of age or use.", contextExample: "La couverture était abîmée.", synonyme: "endommagé" },
 
-{ mot: "étiquette", definition: "A small piece of paper or material attached to something to give information about it.", contextExample: "Aucune étiquette n'indiquait son numéro.", synonyme: "label" },
+    { mot: "étiquette", definition: "A small piece of paper or material attached to something to give information about it.", contextExample: "Aucune étiquette n'indiquait son numéro.", synonyme: "label" },
 
-{ mot: "caché", definition: "Placed where it cannot easily be seen or found.", contextExample: "Une petite clé était cachée entre deux pages.", synonyme: "dissimulé" },
+    { mot: "caché", definition: "Placed where it cannot easily be seen or found.", contextExample: "Une petite clé était cachée entre deux pages.", synonyme: "dissimulé" },
 
-{ mot: "rouillé", definition: "Covered with rust because of age or contact with water.", contextExample: "Elle était minuscule et légèrement rouillée.", synonyme: "oxydé" },
+    { mot: "rouillé", definition: "Covered with rust because of age or contact with water.", contextExample: "Elle était minuscule et légèrement rouillée.", synonyme: "oxydé" },
 
-{ mot: "tiroir", definition: "A sliding compartment in a piece of furniture used for storing things.", contextExample: "Thomas a rangé la clé dans un tiroir.", synonyme: "compartiment" },
+    { mot: "tiroir", definition: "A sliding compartment in a piece of furniture used for storing things.", contextExample: "Thomas a rangé la clé dans un tiroir.", synonyme: "compartiment" },
 
-{ mot: "réserve", definition: "A room where extra objects or supplies are stored.", contextExample: "Il y avait plusieurs portes : les toilettes, les bureaux, la salle de réunion, la réserve.", synonyme: "stock" },
+    { mot: "réserve", definition: "A room where extra objects or supplies are stored.", contextExample: "Il y avait plusieurs portes : les toilettes, les bureaux, la salle de réunion, la réserve.", synonyme: "stock" },
 
-{ mot: "poussiéreux", definition: "Covered with dust or containing a lot of dust.", contextExample: "La pièce était sombre et poussiéreuse.", synonyme: "plein de poussière" },
+    { mot: "poussiéreux", definition: "Covered with dust or containing a lot of dust.", contextExample: "La pièce était sombre et poussiéreuse.", synonyme: "plein de poussière" },
 
-{ mot: "carton", definition: "A box made of thick paper used for storing or transporting things.", contextExample: "Il y avait une vieille armoire, plusieurs chaises cassées et des dizaines de cartons.", synonyme: "boîte" },
+    { mot: "carton", definition: "A box made of thick paper used for storing or transporting things.", contextExample: "Il y avait une vieille armoire, plusieurs chaises cassées et des dizaines de cartons.", synonyme: "boîte" },
 
-{ mot: "serrure", definition: "A device on a door or object that is opened with a key.", contextExample: "Sur le mur, il y avait une petite serrure.", synonyme: "mécanisme de fermeture" },
+    { mot: "serrure", definition: "A device on a door or object that is opened with a key.", contextExample: "Sur le mur, il y avait une petite serrure.", synonyme: "mécanisme de fermeture" },
 
-{ mot: "résonner", definition: "To produce a sound that continues or spreads through a place.", contextExample: "Un petit clic a résonné dans la pièce.", synonyme: "retentir" },
+    { mot: "résonner", definition: "To produce a sound that continues or spreads through a place.", contextExample: "Un petit clic a résonné dans la pièce.", synonyme: "retentir" },
 
-{ mot: "immobile", definition: "Not moving at all.", contextExample: "Thomas est resté immobile quelques secondes.", synonyme: "sans bouger" },
+    { mot: "immobile", definition: "Not moving at all.", contextExample: "Thomas est resté immobile quelques secondes.", synonyme: "sans bouger" },
 
-{ mot: "cahier", definition: "A notebook with blank or lined pages for writing.", contextExample: "Sur une table, il y avait un cahier.", synonyme: "carnet" },
+    { mot: "cahier", definition: "A notebook with blank or lined pages for writing.", contextExample: "Sur une table, il y avait un cahier.", synonyme: "carnet" },
 
-{ mot: "fréquenter", definition: "To regularly visit or spend time in a place.", contextExample: "Elle y avait écrit des notes sur les personnes qui fréquentaient la bibliothèque.", synonyme: "aller régulièrement à" },
+    { mot: "fréquenter", definition: "To regularly visit or spend time in a place.", contextExample: "Elle y avait écrit des notes sur les personnes qui fréquentaient la bibliothèque.", synonyme: "aller régulièrement à" },
 
-{ mot: "emprunter", definition: "To borrow something, especially a book, and return it later.", contextExample: "Une mère qui empruntait des livres pour ses enfants.", synonyme: "prendre en prêt" },
+    { mot: "emprunter", definition: "To borrow something, especially a book, and return it later.", contextExample: "Une mère qui empruntait des livres pour ses enfants.", synonyme: "prendre en prêt" },
 
-{ mot: "retraite", definition: "The period of life after someone stops working permanently.", contextExample: "Elle est partie à la retraite avant mon arrivée.", synonyme: "fin de carrière" },
+    { mot: "retraite", definition: "The period of life after someone stops working permanently.", contextExample: "Elle est partie à la retraite avant mon arrivée.", synonyme: "fin de carrière" },
 
-{ mot: "détruit", definition: "Completely damaged or removed so that it no longer exists.", contextExample: "Je pensais qu'elle avait été détruite pendant les travaux.", synonyme: "anéanti" },
+    { mot: "détruit", definition: "Completely damaged or removed so that it no longer exists.", contextExample: "Je pensais qu'elle avait été détruite pendant les travaux.", synonyme: "anéanti" },
 
-{ mot: "nettoyé", definition: "Made clean by removing dirt, dust, or other unwanted material.", contextExample: "Les anciens documents ont été nettoyés.", synonyme: "lavé" },
+    { mot: "nettoyé", definition: "Made clean by removing dirt, dust, or other unwanted material.", contextExample: "Les anciens documents ont été nettoyés.", synonyme: "lavé" },
 
-{ mot: "découvrir", definition: "To find or learn something that was previously unknown.", contextExample: "Il se demandait déjà quelle serait la prochaine histoire à découvrir.", synonyme: "trouver" }
-]
-     },{
-      id: 2,
-      date: 2,
-      txt: `Le billet dans la poche
+    { mot: "découvrir", definition: "To find or learn something that was previously unknown.", contextExample: "Il se demandait déjà quelle serait la prochaine histoire à découvrir.", synonyme: "trouver" }
+  ]
+}, {
+  id: 2,
+  date: 2,
+  txt: `Le billet dans la poche
 
 Depuis quelques jours, Nadia avait l'impression que quelque chose avait changé dans son quartier.
 
@@ -558,52 +558,52 @@ Elle avait compris qu'un endroit pouvait garder des souvenirs pendant des année
 Et parfois, une personne n'a pas besoin de voyager très loin pour découvrir une nouvelle histoire.
 
 Il suffit simplement de regarder un peu plus attentivement ce qui se trouve autour de soi.`,
-wordef: [
-  { mot: "quartier", definition: "A part of a city where people live and work.", contextExample: "Elle habitait dans une petite rue de son quartier.", synonyme: "secteur" },
+  wordef: [
+    { mot: "quartier", definition: "A part of a city where people live and work.", contextExample: "Elle habitait dans une petite rue de son quartier.", synonyme: "secteur" },
 
-  { mot: "fleuriste", definition: "A person or shop that sells flowers.", contextExample: "Chaque matin, elle passait devant le même fleuriste.", synonyme: "vendeur de fleurs" },
+    { mot: "fleuriste", definition: "A person or shop that sells flowers.", contextExample: "Chaque matin, elle passait devant le même fleuriste.", synonyme: "vendeur de fleurs" },
 
-  { mot: "plaisanterie", definition: "Something said or done to make people laugh or have fun.", contextExample: "Elle a pensé à une plaisanterie.", synonyme: "blague" },
+    { mot: "plaisanterie", definition: "Something said or done to make people laugh or have fun.", contextExample: "Elle a pensé à une plaisanterie.", synonyme: "blague" },
 
-  { mot: "hésiter", definition: "To be unsure about what decision to make.", contextExample: "Nadia a hésité avant de monter dans le bus.", synonyme: "douter" },
+    { mot: "hésiter", definition: "To be unsure about what decision to make.", contextExample: "Nadia a hésité avant de monter dans le bus.", synonyme: "douter" },
 
-  { mot: "trottoir", definition: "The part of a street where people walk.", contextExample: "Elle a décidé de rester sur le trottoir.", synonyme: "passage piéton" },
+    { mot: "trottoir", definition: "The part of a street where people walk.", contextExample: "Elle a décidé de rester sur le trottoir.", synonyme: "passage piéton" },
 
-  { mot: "observer", definition: "To look at someone or something carefully.", contextExample: "Elle a regardé autour d'elle pour observer les personnes présentes.", synonyme: "examiner" },
+    { mot: "observer", definition: "To look at someone or something carefully.", contextExample: "Elle a regardé autour d'elle pour observer les personnes présentes.", synonyme: "examiner" },
 
-  { mot: "curiosité", definition: "A strong desire to know or discover something.", contextExample: "Sa curiosité était plus forte que sa peur.", synonyme: "envie de savoir" },
+    { mot: "curiosité", definition: "A strong desire to know or discover something.", contextExample: "Sa curiosité était plus forte que sa peur.", synonyme: "envie de savoir" },
 
-  { mot: "enveloppe", definition: "A paper container used for sending or keeping a letter or document.", contextExample: "Elle a trouvé une enveloppe sous sa porte.", synonyme: "pochette" },
+    { mot: "enveloppe", definition: "A paper container used for sending or keeping a letter or document.", contextExample: "Elle a trouvé une enveloppe sous sa porte.", synonyme: "pochette" },
 
-  { mot: "coincé", definition: "Stuck or placed tightly in a small space.", contextExample: "Elle a trouvé une enveloppe coincée sous le banc.", synonyme: "bloqué" },
+    { mot: "coincé", definition: "Stuck or placed tightly in a small space.", contextExample: "Elle a trouvé une enveloppe coincée sous le banc.", synonyme: "bloqué" },
 
-  { mot: "fontaine", definition: "A structure from which water flows, often found in a park or public place.", contextExample: "Elle s'est approchée du banc près de la fontaine.", synonyme: "point d'eau" },
+    { mot: "fontaine", definition: "A structure from which water flows, often found in a park or public place.", contextExample: "Elle s'est approchée du banc près de la fontaine.", synonyme: "point d'eau" },
 
-  { mot: "pendentif", definition: "A small decorative object worn around the neck on a chain.", contextExample: "La jeune femme portait le même pendentif que sa mère.", synonyme: "bijou" },
+    { mot: "pendentif", definition: "A small decorative object worn around the neck on a chain.", contextExample: "La jeune femme portait le même pendentif que sa mère.", synonyme: "bijou" },
 
-  { mot: "annuaire", definition: "A book or document containing names and contact information.", contextExample: "Elle a trouvé une ancienne adresse dans un annuaire.", synonyme: "répertoire" },
+    { mot: "annuaire", definition: "A book or document containing names and contact information.", contextExample: "Elle a trouvé une ancienne adresse dans un annuaire.", synonyme: "répertoire" },
 
-  { mot: "émotion", definition: "A strong feeling caused by a person, event, or memory.", contextExample: "La femme est restée silencieuse avec émotion.", synonyme: "sentiment" },
+    { mot: "émotion", definition: "A strong feeling caused by a person, event, or memory.", contextExample: "La femme est restée silencieuse avec émotion.", synonyme: "sentiment" },
 
-  { mot: "souvenir", definition: "Something remembered from the past.", contextExample: "Le quartier gardait de nombreux souvenirs.", synonyme: "mémoire" },
+    { mot: "souvenir", definition: "Something remembered from the past.", contextExample: "Le quartier gardait de nombreux souvenirs.", synonyme: "mémoire" },
 
-  { mot: "déranger", definition: "To disturb or bother someone.", contextExample: "Elle avait peur de déranger Nadia.", synonyme: "gêner" },
+    { mot: "déranger", definition: "To disturb or bother someone.", contextExample: "Elle avait peur de déranger Nadia.", synonyme: "gêner" },
 
-  { mot: "rêve", definition: "A strong desire or hope that someone wants to achieve.", contextExample: "Elle lui a parlé de leurs rêves lorsqu'elles étaient jeunes.", synonyme: "ambition" },
+    { mot: "rêve", definition: "A strong desire or hope that someone wants to achieve.", contextExample: "Elle lui a parlé de leurs rêves lorsqu'elles étaient jeunes.", synonyme: "ambition" },
 
-  { mot: "ancienne", definition: "Something that existed or happened a long time ago.", contextExample: "Claire lui a montré plusieurs photographies anciennes.", synonyme: "d'autrefois" },
+    { mot: "ancienne", definition: "Something that existed or happened a long time ago.", contextExample: "Claire lui a montré plusieurs photographies anciennes.", synonyme: "d'autrefois" },
 
-  { mot: "découvrir", definition: "To find or learn something that was previously unknown.", contextExample: "Nadia a découvert une partie de la vie de sa mère.", synonyme: "apprendre" },
+    { mot: "découvrir", definition: "To find or learn something that was previously unknown.", contextExample: "Nadia a découvert une partie de la vie de sa mère.", synonyme: "apprendre" },
 
-  { mot: "attentivement", definition: "In a careful way, giving all your attention to something.", contextExample: "Elle a regardé la photographie attentivement.", synonyme: "avec attention" },
+    { mot: "attentivement", definition: "In a careful way, giving all your attention to something.", contextExample: "Elle a regardé la photographie attentivement.", synonyme: "avec attention" },
 
-  { mot: "histoire", definition: "A series of events that happened to someone or that someone tells about.", contextExample: "Elle avait découvert une partie de l'histoire de sa mère.", synonyme: "récit" }
-]
+    { mot: "histoire", definition: "A series of events that happened to someone or that someone tells about.", contextExample: "Elle avait découvert une partie de l'histoire de sa mère.", synonyme: "récit" }
+  ]
 
-     },{
-      id: 3,
-      date: 3,
-      txt: `Le banc du dimanche
+}, {
+  id: 3,
+  date: 3,
+  txt: `Le banc du dimanche
 
 Depuis quelques mois, Julien habitait dans une petite ville près de la mer.
 
@@ -868,51 +868,51 @@ Et parfois, un inconnu qui avait simplement envie de parler.
 Le banc était devenu un petit endroit où les histoires commençaient.
 
 Et Julien avait enfin cessé de se sentir étranger dans sa propre ville.`,
-wordef: [
-  { mot: "bord", definition: "The edge or area next to a sea, river, or lake.", contextExample: "Julien aimait marcher jusqu'au bord de la mer.", synonyme: "rive" },
+  wordef: [
+    { mot: "bord", definition: "The edge or area next to a sea, river, or lake.", contextExample: "Julien aimait marcher jusqu'au bord de la mer.", synonyme: "rive" },
 
-  { mot: "transports", definition: "Vehicles and services used to travel from one place to another.", contextExample: "Il passait presque tout son temps dans les transports.", synonyme: "moyens de transport" },
+    { mot: "transports", definition: "Vehicles and services used to travel from one place to another.", contextExample: "Il passait presque tout son temps dans les transports.", synonyme: "moyens de transport" },
 
-  { mot: "quartier", definition: "A part of a town or city where people live.", contextExample: "Il habitait dans le quartier depuis plus de quarante ans.", synonyme: "secteur" },
+    { mot: "quartier", definition: "A part of a town or city where people live.", contextExample: "Il habitait dans le quartier depuis plus de quarante ans.", synonyme: "secteur" },
 
-  { mot: "sympathique", definition: "Friendly, pleasant, and nice to be with.", contextExample: "Ses collègues étaient sympathiques.", synonyme: "agréable" },
+    { mot: "sympathique", definition: "Friendly, pleasant, and nice to be with.", contextExample: "Ses collègues étaient sympathiques.", synonyme: "agréable" },
 
-  { mot: "habitude", definition: "Something that a person regularly does or is accustomed to doing.", contextExample: "Les deux hommes ont pris l'habitude de se retrouver chaque dimanche.", synonyme: "coutume" },
+    { mot: "habitude", definition: "Something that a person regularly does or is accustomed to doing.", contextExample: "Les deux hommes ont pris l'habitude de se retrouver chaque dimanche.", synonyme: "coutume" },
 
-  { mot: "préoccupé", definition: "Worried or thinking a lot about a problem.", contextExample: "Julien a remarqué qu'André semblait préoccupé.", synonyme: "inquiet" },
+    { mot: "préoccupé", definition: "Worried or thinking a lot about a problem.", contextExample: "Julien a remarqué qu'André semblait préoccupé.", synonyme: "inquiet" },
 
-  { mot: "enveloppe", definition: "A paper container used to hold a letter or document.", contextExample: "André a sorti une vieille enveloppe de son sac.", synonyme: "pochette" },
+    { mot: "enveloppe", definition: "A paper container used to hold a letter or document.", contextExample: "André a sorti une vieille enveloppe de son sac.", synonyme: "pochette" },
 
-  { mot: "se perdre de vue", definition: "To stop seeing or communicating with someone over time.", contextExample: "Nous nous sommes perdus de vue il y a plus de trente ans.", synonyme: "ne plus avoir de contact" },
+    { mot: "se perdre de vue", definition: "To stop seeing or communicating with someone over time.", contextExample: "Nous nous sommes perdus de vue il y a plus de trente ans.", synonyme: "ne plus avoir de contact" },
 
-  { mot: "vaguement", definition: "In a way that is not clear or precise.", contextExample: "Une ancienne commerçante se souvenait vaguement de lui.", synonyme: "de manière imprécise" },
+    { mot: "vaguement", definition: "In a way that is not clear or precise.", contextExample: "Une ancienne commerçante se souvenait vaguement de lui.", synonyme: "de manière imprécise" },
 
-  { mot: "espoir", definition: "A feeling that something you want will happen.", contextExample: "Julien commençait à perdre espoir.", synonyme: "attente" },
+    { mot: "espoir", definition: "A feeling that something you want will happen.", contextExample: "Julien commençait à perdre espoir.", synonyme: "attente" },
 
-  { mot: "retrouver", definition: "To find someone again after not seeing them for a period of time.", contextExample: "Il avait essayé plusieurs fois de retrouver son frère.", synonyme: "revoir" },
+    { mot: "retrouver", definition: "To find someone again after not seeing them for a period of time.", contextExample: "Il avait essayé plusieurs fois de retrouver son frère.", synonyme: "revoir" },
 
-  { mot: "ancienne", definition: "Something that belongs to the past or has existed for a long time.", contextExample: "Elle avait conservé une vieille liste de clients.", synonyme: "d'autrefois" },
+    { mot: "ancienne", definition: "Something that belongs to the past or has existed for a long time.", contextExample: "Elle avait conservé une vieille liste de clients.", synonyme: "d'autrefois" },
 
-  { mot: "client", definition: "A person who buys something or uses the services of a business.", contextExample: "Elle avait conservé une vieille liste de clients du garage.", synonyme: "acheteur" },
+    { mot: "client", definition: "A person who buys something or uses the services of a business.", contextExample: "Elle avait conservé une vieille liste de clients du garage.", synonyme: "acheteur" },
 
-  { mot: "adresse", definition: "Information that indicates where a person or place can be found.", contextExample: "Ils ont finalement obtenu une nouvelle adresse.", synonyme: "coordonnées" },
+    { mot: "adresse", definition: "Information that indicates where a person or place can be found.", contextExample: "Ils ont finalement obtenu une nouvelle adresse.", synonyme: "coordonnées" },
 
-  { mot: "hésiter", definition: "To be unsure about what to do or say.", contextExample: "André n'a pas immédiatement appelé son frère. Il avait peur et hésitait.", synonyme: "douter" },
+    { mot: "hésiter", definition: "To be unsure about what to do or say.", contextExample: "André n'a pas immédiatement appelé son frère. Il avait peur et hésitait.", synonyme: "douter" },
 
-  { mot: "protester", definition: "To express disagreement with something that has been said or done.", contextExample: "Julien a protesté lorsqu'André lui a dit qu'il l'avait aidé.", synonyme: "s'opposer" },
+    { mot: "protester", definition: "To express disagreement with something that has been said or done.", contextExample: "Julien a protesté lorsqu'André lui a dit qu'il l'avait aidé.", synonyme: "s'opposer" },
 
-  { mot: "raccrocher", definition: "To end a telephone conversation by putting the phone down.", contextExample: "Après avoir raccroché, André avait les yeux brillants.", synonyme: "terminer l'appel" },
+    { mot: "raccrocher", definition: "To end a telephone conversation by putting the phone down.", contextExample: "Après avoir raccroché, André avait les yeux brillants.", synonyme: "terminer l'appel" },
 
-  { mot: "échanger", definition: "To share or discuss ideas, information, or memories with another person.", contextExample: "Les trois hommes ont échangé des souvenirs.", synonyme: "partager" },
+    { mot: "échanger", definition: "To share or discuss ideas, information, or memories with another person.", contextExample: "Les trois hommes ont échangé des souvenirs.", synonyme: "partager" },
 
-  { mot: "familier", definition: "Known well because it has been seen or experienced many times.", contextExample: "Une ville devient familière lorsqu'on connaît les personnes qui y vivent.", synonyme: "connu" },
+    { mot: "familier", definition: "Known well because it has been seen or experienced many times.", contextExample: "Une ville devient familière lorsqu'on connaît les personnes qui y vivent.", synonyme: "connu" },
 
-  { mot: "étranger", definition: "A person who feels that they do not belong to a particular place or group.", contextExample: "Julien avait cessé de se sentir étranger dans sa propre ville.", synonyme: "inconnu" }
-]
-     },{
-      id: 4,
-      date: 4,
-      txt:`Le bruit derrière le mur
+    { mot: "étranger", definition: "A person who feels that they do not belong to a particular place or group.", contextExample: "Julien avait cessé de se sentir étranger dans sa propre ville.", synonyme: "inconnu" }
+  ]
+}, {
+  id: 4,
+  date: 4,
+  txt: `Le bruit derrière le mur
 
 Depuis quelques semaines, Clara entendait un bruit étrange dans son appartement.
 
@@ -1005,132 +1005,132 @@ Depuis ce jour, elle ne regarda plus jamais son appartement de la même manière
 Elle avait compris qu’un immeuble n’était pas seulement fait de murs, de portes et de fenêtres.
 
 Il pouvait aussi cacher des histoires.`,
-wordef: [
-  {
-    mot: "étrange",
-    definition: "Something unusual or difficult to explain.",
-    contextExample: "Clara entendait un bruit étrange dans son appartement.",
-    synonyme: "bizarre"
-  },
-  {
-    mot: "déplacer",
-    definition: "To move something from one place to another.",
-    contextExample: "Quelqu’un semblait déplacer quelque chose derrière le mur.",
-    synonyme: "bouger"
-  },
-  {
-    mot: "prêter attention",
-    definition: "To pay attention to something.",
-    contextExample: "Elle n’y prêtait donc pas beaucoup d’attention.",
-    synonyme: "faire attention"
-  },
-  {
-    mot: "immobile",
-    definition: "Not moving at all.",
-    contextExample: "Clara posa son livre et resta immobile.",
-    synonyme: "sans bouger"
-  },
-  {
-    mot: "voisin",
-    definition: "A person who lives near or next to you.",
-    contextExample: "Elle en parla à son voisin, Monsieur Bernard.",
-    synonyme: "habitant du quartier"
-  },
-  {
-    mot: "intriguer",
-    definition: "To make someone curious because something is mysterious or unusual.",
-    contextExample: "Cette phrase intrigua Clara.",
-    synonyme: "éveiller la curiosité"
-  },
-  {
-    mot: "remarquer",
-    definition: "To notice or become aware of something.",
-    contextExample: "Elle remarqua une petite fissure près de la plinthe.",
-    synonyme: "constater"
-  },
-  {
-    mot: "fissure",
-    definition: "A thin crack or opening in a wall or surface.",
-    contextExample: "Elle remarqua une petite fissure près de la plinthe.",
-    synonyme: "craquelure"
-  },
-  {
-    mot: "plinthe",
-    definition: "A narrow piece of material fixed along the bottom of a wall.",
-    contextExample: "Elle remarqua une petite fissure près de la plinthe.",
-    synonyme: "bordure murale"
-  },
-  {
-    mot: "courant d’air",
-    definition: "A movement of air coming through a small opening.",
-    contextExample: "En passant son doigt dessus, elle sentit un courant d’air.",
-    synonyme: "souffle d’air"
-  },
-  {
-    mot: "poignée",
-    definition: "A part that you hold to open or close a door or object.",
-    contextExample: "Elle découvrit une petite poignée métallique.",
-    synonyme: "manche"
-  },
-  {
-    mot: "dissimulé",
-    definition: "Hidden so that it is difficult to see.",
-    contextExample: "La poignée était presque entièrement cachée dans le mur.",
-    synonyme: "caché"
-  },
-  {
-    mot: "poussière",
-    definition: "Very small pieces of dirt that collect on surfaces.",
-    contextExample: "Il y avait une petite table couverte de poussière.",
-    synonyme: "saleté"
-  },
-  {
-    mot: "lettre",
-    definition: "A written message sent or left for someone.",
-    contextExample: "À l’intérieur, il y avait des dizaines de lettres.",
-    synonyme: "message"
-  },
-  {
-    mot: "décennie",
-    definition: "A period of ten years.",
-    contextExample: "Elles avaient été écrites plusieurs décennies auparavant.",
-    synonyme: "période de dix ans"
-  },
-  {
-    mot: "abandonné",
-    definition: "Left behind or given up, often because something became impossible.",
-    contextExample: "Certaines parlaient d’amour, d’autres de disputes, de départs ou de rêves abandonnés.",
-    synonyme: "délaissé"
-  },
-  {
-    mot: "retrouver",
-    definition: "To find someone or something again after losing contact or losing it.",
-    contextExample: "Pendant plusieurs semaines, ils cherchèrent ensemble des informations sur elle.",
-    synonyme: "revoir"
-  },
-  {
-    mot: "perdre contact",
-    definition: "To stop communicating with someone over time.",
-    contextExample: "Monsieur Bernard avait perdu contact avec sa sœur lorsqu’ils étaient jeunes.",
-    synonyme: "ne plus avoir de nouvelles"
-  },
-  {
-    mot: "réveiller",
-    definition: "To bring a memory, feeling, or emotion back to someone's mind.",
-    contextExample: "Un simple bruit derrière un mur puisse réveiller un souvenir vieux de presque cinquante ans.",
-    synonyme: "faire resurgir"
-  },
-  {
-    mot: "cacher",
-    definition: "To keep something somewhere where it cannot easily be seen.",
-    contextExample: "Un immeuble pouvait aussi cacher des histoires.",
-    synonyme: "dissimuler"
-  }
-]
-     },{
-      id: 5,
-      date: 5,
-      txt: `La photo dans le portefeuille
+  wordef: [
+    {
+      mot: "étrange",
+      definition: "Something unusual or difficult to explain.",
+      contextExample: "Clara entendait un bruit étrange dans son appartement.",
+      synonyme: "bizarre"
+    },
+    {
+      mot: "déplacer",
+      definition: "To move something from one place to another.",
+      contextExample: "Quelqu’un semblait déplacer quelque chose derrière le mur.",
+      synonyme: "bouger"
+    },
+    {
+      mot: "prêter attention",
+      definition: "To pay attention to something.",
+      contextExample: "Elle n’y prêtait donc pas beaucoup d’attention.",
+      synonyme: "faire attention"
+    },
+    {
+      mot: "immobile",
+      definition: "Not moving at all.",
+      contextExample: "Clara posa son livre et resta immobile.",
+      synonyme: "sans bouger"
+    },
+    {
+      mot: "voisin",
+      definition: "A person who lives near or next to you.",
+      contextExample: "Elle en parla à son voisin, Monsieur Bernard.",
+      synonyme: "habitant du quartier"
+    },
+    {
+      mot: "intriguer",
+      definition: "To make someone curious because something is mysterious or unusual.",
+      contextExample: "Cette phrase intrigua Clara.",
+      synonyme: "éveiller la curiosité"
+    },
+    {
+      mot: "remarquer",
+      definition: "To notice or become aware of something.",
+      contextExample: "Elle remarqua une petite fissure près de la plinthe.",
+      synonyme: "constater"
+    },
+    {
+      mot: "fissure",
+      definition: "A thin crack or opening in a wall or surface.",
+      contextExample: "Elle remarqua une petite fissure près de la plinthe.",
+      synonyme: "craquelure"
+    },
+    {
+      mot: "plinthe",
+      definition: "A narrow piece of material fixed along the bottom of a wall.",
+      contextExample: "Elle remarqua une petite fissure près de la plinthe.",
+      synonyme: "bordure murale"
+    },
+    {
+      mot: "courant d’air",
+      definition: "A movement of air coming through a small opening.",
+      contextExample: "En passant son doigt dessus, elle sentit un courant d’air.",
+      synonyme: "souffle d’air"
+    },
+    {
+      mot: "poignée",
+      definition: "A part that you hold to open or close a door or object.",
+      contextExample: "Elle découvrit une petite poignée métallique.",
+      synonyme: "manche"
+    },
+    {
+      mot: "dissimulé",
+      definition: "Hidden so that it is difficult to see.",
+      contextExample: "La poignée était presque entièrement cachée dans le mur.",
+      synonyme: "caché"
+    },
+    {
+      mot: "poussière",
+      definition: "Very small pieces of dirt that collect on surfaces.",
+      contextExample: "Il y avait une petite table couverte de poussière.",
+      synonyme: "saleté"
+    },
+    {
+      mot: "lettre",
+      definition: "A written message sent or left for someone.",
+      contextExample: "À l’intérieur, il y avait des dizaines de lettres.",
+      synonyme: "message"
+    },
+    {
+      mot: "décennie",
+      definition: "A period of ten years.",
+      contextExample: "Elles avaient été écrites plusieurs décennies auparavant.",
+      synonyme: "période de dix ans"
+    },
+    {
+      mot: "abandonné",
+      definition: "Left behind or given up, often because something became impossible.",
+      contextExample: "Certaines parlaient d’amour, d’autres de disputes, de départs ou de rêves abandonnés.",
+      synonyme: "délaissé"
+    },
+    {
+      mot: "retrouver",
+      definition: "To find someone or something again after losing contact or losing it.",
+      contextExample: "Pendant plusieurs semaines, ils cherchèrent ensemble des informations sur elle.",
+      synonyme: "revoir"
+    },
+    {
+      mot: "perdre contact",
+      definition: "To stop communicating with someone over time.",
+      contextExample: "Monsieur Bernard avait perdu contact avec sa sœur lorsqu’ils étaient jeunes.",
+      synonyme: "ne plus avoir de nouvelles"
+    },
+    {
+      mot: "réveiller",
+      definition: "To bring a memory, feeling, or emotion back to someone's mind.",
+      contextExample: "Un simple bruit derrière un mur puisse réveiller un souvenir vieux de presque cinquante ans.",
+      synonyme: "faire resurgir"
+    },
+    {
+      mot: "cacher",
+      definition: "To keep something somewhere where it cannot easily be seen.",
+      contextExample: "Un immeuble pouvait aussi cacher des histoires.",
+      synonyme: "dissimuler"
+    }
+  ]
+}, {
+  id: 5,
+  date: 5,
+  txt: `La photo dans le portefeuille
 Depuis quelque temps, Sami travaillait dans un petit café près de la gare. Il commençait tôt le matin et terminait souvent après vingt heures. Il aimait son travail, surtout parce qu’il rencontrait chaque jour des personnes différentes.
 Un mardi après-midi, alors qu’il nettoyait une table, il a trouvé un vieux portefeuille noir sous une chaise.
 Il l’a ouvert pour chercher une pièce d’identité. À l’intérieur, il y avait quelques billets, une carte bancaire et une vieille photo.
@@ -1172,254 +1172,254 @@ Une heure plus tard, la femme était devant la maison de son père.
 Sami n’a jamais su ce qu’ils se sont dit.
 Mais depuis ce jour, chaque fois qu’il voit quelqu’un oublier un objet dans le café, il vérifie toujours deux fois avant de le mettre de côté.
 Parce qu’un simple portefeuille peut parfois contenir bien plus que de l’argent.`,
-wordef: [
-  {
-    mot: "portefeuille",
-    definition: "A small case used to carry money, cards, and personal documents.",
-    contextExample: "Il a trouvé un vieux portefeuille noir sous une chaise.",
-    synonyme: "porte-monnaie"
-  },
-  {
-    mot: "pièce d’identité",
-    definition: "An official document that proves who a person is.",
-    contextExample: "Il l’a ouvert pour chercher une pièce d’identité.",
-    synonyme: "document d’identité"
-  },
-  {
-    mot: "familier",
-    definition: "Something that seems known because you have seen it before.",
-    contextExample: "Quelque chose dans cette image lui semblait familier.",
-    synonyme: "connu"
-  },
-  {
-    mot: "propriétaire",
-    definition: "The person who owns something.",
-    contextExample: "Le lendemain, il a décidé de chercher le propriétaire du portefeuille.",
-    synonyme: "possesseur"
-  },
-  {
-    mot: "se trouver",
-    definition: "To be located in a particular place.",
-    contextExample: "L’adresse se trouvait à seulement quinze minutes du café.",
-    synonyme: "être situé"
-  },
-  {
-    mot: "frapper",
-    definition: "To hit a door with your hand to get someone's attention.",
-    contextExample: "Il a frappé à la porte.",
-    synonyme: "taper"
-  },
-  {
-    mot: "immédiatement",
-    definition: "Right away, without waiting.",
-    contextExample: "Son visage a immédiatement changé.",
-    synonyme: "aussitôt"
-  },
-  {
-    mot: "dispute",
-    definition: "An argument or disagreement between people.",
-    contextExample: "Nous nous sommes disputés quand elle était jeune.",
-    synonyme: "conflit"
-  },
-  {
-    mot: "perdre contact",
-    definition: "To stop communicating with someone.",
-    contextExample: "Avec le temps, nous avons perdu contact.",
-    synonyme: "ne plus avoir de nouvelles"
-  },
-  {
-    mot: "secouer la tête",
-    definition: "To move your head from side to side to show disagreement or refusal.",
-    contextExample: "L’homme a secoué la tête.",
-    synonyme: "faire non de la tête"
-  },
-  {
-    mot: "ressembler",
-    definition: "To look similar to another person or thing.",
-    contextExample: "La ressemblance était incroyable.",
-    synonyme: "être similaire"
-  },
-  {
-    mot: "incroyable",
-    definition: "Very surprising or difficult to believe.",
-    contextExample: "La ressemblance était incroyable.",
-    synonyme: "étonnant"
-  },
-  {
-    mot: "ressemblance",
-    definition: "A similarity between two people or things.",
-    contextExample: "La ressemblance entre les deux personnes était incroyable.",
-    synonyme: "similarité"
-  },
-  {
-    mot: "silencieux",
-    definition: "Not speaking or making any sound.",
-    contextExample: "La femme est devenue silencieuse.",
-    synonyme: "muet"
-  },
-  {
-    mot: "intéresser",
-    definition: "To make someone curious or want to know more.",
-    contextExample: "Je crois que j’ai quelque chose qui pourrait vous intéresser.",
-    synonyme: "attirer l’attention"
-  },
-  {
-    mot: "retourner",
-    definition: "To go back to a place.",
-    contextExample: "Sami est retourné au café avec cette histoire dans la tête.",
-    synonyme: "revenir"
-  },
-  {
-    mot: "oublier",
-    definition: "To fail to remember something or leave something somewhere by accident.",
-    contextExample: "Chaque fois qu’il voit quelqu’un oublier un objet dans le café.",
-    synonyme: "laisser par mégarde"
-  },
-  {
-    mot: "mettre de côté",
-    definition: "To put something somewhere safe instead of using or throwing it away.",
-    contextExample: "Il vérifie toujours deux fois avant de le mettre de côté.",
-    synonyme: "conserver"
-  },
-  {
-    mot: "contenir",
-    definition: "To have something inside.",
-    contextExample: "Un simple portefeuille peut parfois contenir bien plus que de l’argent.",
-    synonyme: "renfermer"
-  },
-  {
-    mot: "se disputer",
-    definition: "To have an argument or disagreement with someone.",
-    contextExample: "Nous nous sommes disputés quand elle était jeune.",
-    synonyme: "se quereller"
-  }
-]
-     },{
-      id: 6,
-      date: 6,
-      wordef: [
-  {
-    mot: "habituels",
-    definition: "People who regularly visit or use the same place.",
-    contextExample: "Il connaissait presque tous les clients habituels et aimait beaucoup son travail.",
-    synonyme: "réguliers"
-  },
-  {
-    mot: "réception",
-    definition: "The place in a hotel where guests arrive and receive help.",
-    contextExample: "Alors qu’il nettoyait la réception, il a trouvé une petite clé dans un tiroir.",
-    synonyme: "accueil"
-  },
-  {
-    mot: "tiroir",
-    definition: "A part of a piece of furniture that slides out and is used to store things.",
-    contextExample: "Il a trouvé une petite clé dans un tiroir.",
-    synonyme: "compartiment"
-  },
-  {
-    mot: "ancienne",
-    definition: "Something that has existed or been used for a long time.",
-    contextExample: "La clé était ancienne et avait une petite étiquette avec un numéro.",
-    synonyme: "vieille"
-  },
-  {
-    mot: "étiquette",
-    definition: "A small piece of paper or material attached to something with information on it.",
-    contextExample: "La clé était ancienne et avait une petite étiquette avec un numéro.",
-    synonyme: "label"
-  },
-  {
-    mot: "servir",
-    definition: "To be useful for a particular purpose.",
-    contextExample: "Il ne savait pas à quoi elle servait.",
-    synonyme: "être utile"
-  },
-  {
-    mot: "garder",
-    definition: "To keep something instead of giving it away or throwing it away.",
-    contextExample: "Il a donc décidé de garder la clé dans un endroit sûr.",
-    synonyme: "conserver"
-  },
-  {
-    mot: "sûr",
-    definition: "A place where something is protected from danger or loss.",
-    contextExample: "Il a donc décidé de garder la clé dans un endroit sûr.",
-    synonyme: "sécurisé"
-  },
-  {
-    mot: "réceptionniste",
-    definition: "A person who works at the reception of a hotel or other place.",
-    contextExample: "Oui. J’étais réceptionniste.",
-    synonyme: "agent d’accueil"
-  },
-  {
-    mot: "remarquer",
-    definition: "To notice or see something that you did not notice before.",
-    contextExample: "Derrière, il a découvert un petit meuble qu’il n’avait jamais remarqué.",
-    synonyme: "observer"
-  },
-  {
-    mot: "déplacer",
-    definition: "To move something from one place to another.",
-    contextExample: "Karim a déplacé une vieille armoire qui se trouvait contre le mur.",
-    synonyme: "bouger"
-  },
-  {
-    mot: "armoire",
-    definition: "A large piece of furniture used to store clothes or other objects.",
-    contextExample: "Karim a déplacé une vieille armoire qui se trouvait contre le mur.",
-    synonyme: "meuble"
-  },
-  {
-    mot: "découvrir",
-    definition: "To find something that you did not know was there.",
-    contextExample: "Derrière, il a découvert un petit meuble qu’il n’avait jamais remarqué.",
-    synonyme: "trouver"
-  },
-  {
-    mot: "prévoir",
-    definition: "To plan or decide to do something in the future.",
-    contextExample: "Ils avaient prévu de voyager ensemble.",
-    synonyme: "planifier"
-  },
-  {
-    mot: "voyager",
-    definition: "To go from one place to another, especially to another city or country.",
-    contextExample: "Ils avaient prévu de voyager ensemble.",
-    synonyme: "se déplacer"
-  },
-  {
-    mot: "contact",
-    definition: "Communication or connection between people.",
-    contextExample: "Ils avaient gardé contact pendant quelques années.",
-    synonyme: "communication"
-  },
-  {
-    mot: "perdre contact",
-    definition: "To stop communicating with someone.",
-    contextExample: "Puis ils avaient perdu le contact.",
-    synonyme: "ne plus avoir de nouvelles"
-  },
-  {
-    mot: "souvenir",
-    definition: "Something from the past that a person remembers.",
-    contextExample: "Elle a retrouvé son histoire grâce à vous.",
-    synonyme: "mémoire"
-  },
-  {
-    mot: "précieux",
-    definition: "Very important or valuable to someone.",
-    contextExample: "Une chose qui semble sans importance peut parfois cacher un souvenir très précieux.",
-    synonyme: "important"
-  },
-  {
-    mot: "sans importance",
-    definition: "Not important or not considered valuable.",
-    contextExample: "Une chose qui semble sans importance peut parfois cacher un souvenir très précieux.",
-    synonyme: "insignifiant"
-  }
-],
-      txt: `La clé dans le tiroir
+  wordef: [
+    {
+      mot: "portefeuille",
+      definition: "A small case used to carry money, cards, and personal documents.",
+      contextExample: "Il a trouvé un vieux portefeuille noir sous une chaise.",
+      synonyme: "porte-monnaie"
+    },
+    {
+      mot: "pièce d’identité",
+      definition: "An official document that proves who a person is.",
+      contextExample: "Il l’a ouvert pour chercher une pièce d’identité.",
+      synonyme: "document d’identité"
+    },
+    {
+      mot: "familier",
+      definition: "Something that seems known because you have seen it before.",
+      contextExample: "Quelque chose dans cette image lui semblait familier.",
+      synonyme: "connu"
+    },
+    {
+      mot: "propriétaire",
+      definition: "The person who owns something.",
+      contextExample: "Le lendemain, il a décidé de chercher le propriétaire du portefeuille.",
+      synonyme: "possesseur"
+    },
+    {
+      mot: "se trouver",
+      definition: "To be located in a particular place.",
+      contextExample: "L’adresse se trouvait à seulement quinze minutes du café.",
+      synonyme: "être situé"
+    },
+    {
+      mot: "frapper",
+      definition: "To hit a door with your hand to get someone's attention.",
+      contextExample: "Il a frappé à la porte.",
+      synonyme: "taper"
+    },
+    {
+      mot: "immédiatement",
+      definition: "Right away, without waiting.",
+      contextExample: "Son visage a immédiatement changé.",
+      synonyme: "aussitôt"
+    },
+    {
+      mot: "dispute",
+      definition: "An argument or disagreement between people.",
+      contextExample: "Nous nous sommes disputés quand elle était jeune.",
+      synonyme: "conflit"
+    },
+    {
+      mot: "perdre contact",
+      definition: "To stop communicating with someone.",
+      contextExample: "Avec le temps, nous avons perdu contact.",
+      synonyme: "ne plus avoir de nouvelles"
+    },
+    {
+      mot: "secouer la tête",
+      definition: "To move your head from side to side to show disagreement or refusal.",
+      contextExample: "L’homme a secoué la tête.",
+      synonyme: "faire non de la tête"
+    },
+    {
+      mot: "ressembler",
+      definition: "To look similar to another person or thing.",
+      contextExample: "La ressemblance était incroyable.",
+      synonyme: "être similaire"
+    },
+    {
+      mot: "incroyable",
+      definition: "Very surprising or difficult to believe.",
+      contextExample: "La ressemblance était incroyable.",
+      synonyme: "étonnant"
+    },
+    {
+      mot: "ressemblance",
+      definition: "A similarity between two people or things.",
+      contextExample: "La ressemblance entre les deux personnes était incroyable.",
+      synonyme: "similarité"
+    },
+    {
+      mot: "silencieux",
+      definition: "Not speaking or making any sound.",
+      contextExample: "La femme est devenue silencieuse.",
+      synonyme: "muet"
+    },
+    {
+      mot: "intéresser",
+      definition: "To make someone curious or want to know more.",
+      contextExample: "Je crois que j’ai quelque chose qui pourrait vous intéresser.",
+      synonyme: "attirer l’attention"
+    },
+    {
+      mot: "retourner",
+      definition: "To go back to a place.",
+      contextExample: "Sami est retourné au café avec cette histoire dans la tête.",
+      synonyme: "revenir"
+    },
+    {
+      mot: "oublier",
+      definition: "To fail to remember something or leave something somewhere by accident.",
+      contextExample: "Chaque fois qu’il voit quelqu’un oublier un objet dans le café.",
+      synonyme: "laisser par mégarde"
+    },
+    {
+      mot: "mettre de côté",
+      definition: "To put something somewhere safe instead of using or throwing it away.",
+      contextExample: "Il vérifie toujours deux fois avant de le mettre de côté.",
+      synonyme: "conserver"
+    },
+    {
+      mot: "contenir",
+      definition: "To have something inside.",
+      contextExample: "Un simple portefeuille peut parfois contenir bien plus que de l’argent.",
+      synonyme: "renfermer"
+    },
+    {
+      mot: "se disputer",
+      definition: "To have an argument or disagreement with someone.",
+      contextExample: "Nous nous sommes disputés quand elle était jeune.",
+      synonyme: "se quereller"
+    }
+  ]
+}, {
+  id: 6,
+  date: 6,
+  wordef: [
+    {
+      mot: "habituels",
+      definition: "People who regularly visit or use the same place.",
+      contextExample: "Il connaissait presque tous les clients habituels et aimait beaucoup son travail.",
+      synonyme: "réguliers"
+    },
+    {
+      mot: "réception",
+      definition: "The place in a hotel where guests arrive and receive help.",
+      contextExample: "Alors qu’il nettoyait la réception, il a trouvé une petite clé dans un tiroir.",
+      synonyme: "accueil"
+    },
+    {
+      mot: "tiroir",
+      definition: "A part of a piece of furniture that slides out and is used to store things.",
+      contextExample: "Il a trouvé une petite clé dans un tiroir.",
+      synonyme: "compartiment"
+    },
+    {
+      mot: "ancienne",
+      definition: "Something that has existed or been used for a long time.",
+      contextExample: "La clé était ancienne et avait une petite étiquette avec un numéro.",
+      synonyme: "vieille"
+    },
+    {
+      mot: "étiquette",
+      definition: "A small piece of paper or material attached to something with information on it.",
+      contextExample: "La clé était ancienne et avait une petite étiquette avec un numéro.",
+      synonyme: "label"
+    },
+    {
+      mot: "servir",
+      definition: "To be useful for a particular purpose.",
+      contextExample: "Il ne savait pas à quoi elle servait.",
+      synonyme: "être utile"
+    },
+    {
+      mot: "garder",
+      definition: "To keep something instead of giving it away or throwing it away.",
+      contextExample: "Il a donc décidé de garder la clé dans un endroit sûr.",
+      synonyme: "conserver"
+    },
+    {
+      mot: "sûr",
+      definition: "A place where something is protected from danger or loss.",
+      contextExample: "Il a donc décidé de garder la clé dans un endroit sûr.",
+      synonyme: "sécurisé"
+    },
+    {
+      mot: "réceptionniste",
+      definition: "A person who works at the reception of a hotel or other place.",
+      contextExample: "Oui. J’étais réceptionniste.",
+      synonyme: "agent d’accueil"
+    },
+    {
+      mot: "remarquer",
+      definition: "To notice or see something that you did not notice before.",
+      contextExample: "Derrière, il a découvert un petit meuble qu’il n’avait jamais remarqué.",
+      synonyme: "observer"
+    },
+    {
+      mot: "déplacer",
+      definition: "To move something from one place to another.",
+      contextExample: "Karim a déplacé une vieille armoire qui se trouvait contre le mur.",
+      synonyme: "bouger"
+    },
+    {
+      mot: "armoire",
+      definition: "A large piece of furniture used to store clothes or other objects.",
+      contextExample: "Karim a déplacé une vieille armoire qui se trouvait contre le mur.",
+      synonyme: "meuble"
+    },
+    {
+      mot: "découvrir",
+      definition: "To find something that you did not know was there.",
+      contextExample: "Derrière, il a découvert un petit meuble qu’il n’avait jamais remarqué.",
+      synonyme: "trouver"
+    },
+    {
+      mot: "prévoir",
+      definition: "To plan or decide to do something in the future.",
+      contextExample: "Ils avaient prévu de voyager ensemble.",
+      synonyme: "planifier"
+    },
+    {
+      mot: "voyager",
+      definition: "To go from one place to another, especially to another city or country.",
+      contextExample: "Ils avaient prévu de voyager ensemble.",
+      synonyme: "se déplacer"
+    },
+    {
+      mot: "contact",
+      definition: "Communication or connection between people.",
+      contextExample: "Ils avaient gardé contact pendant quelques années.",
+      synonyme: "communication"
+    },
+    {
+      mot: "perdre contact",
+      definition: "To stop communicating with someone.",
+      contextExample: "Puis ils avaient perdu le contact.",
+      synonyme: "ne plus avoir de nouvelles"
+    },
+    {
+      mot: "souvenir",
+      definition: "Something from the past that a person remembers.",
+      contextExample: "Elle a retrouvé son histoire grâce à vous.",
+      synonyme: "mémoire"
+    },
+    {
+      mot: "précieux",
+      definition: "Very important or valuable to someone.",
+      contextExample: "Une chose qui semble sans importance peut parfois cacher un souvenir très précieux.",
+      synonyme: "important"
+    },
+    {
+      mot: "sans importance",
+      definition: "Not important or not considered valuable.",
+      contextExample: "Une chose qui semble sans importance peut parfois cacher un souvenir très précieux.",
+      synonyme: "insignifiant"
+    }
+  ],
+  txt: `La clé dans le tiroir
 
 Depuis plusieurs années, Karim travaillait dans un petit hôtel près de la mer. Il connaissait presque tous les clients habituels et aimait beaucoup son travail. Il commençait à huit heures du matin et terminait souvent vers dix-huit heures.
 
@@ -1520,132 +1520,132 @@ Karim a souri.
 Depuis ce jour, il fait toujours attention aux vieux objets qu’il trouve dans l’hôtel.
 
 Parce qu’une chose qui semble sans importance peut parfois cacher un souvenir très précieux.`
-     },{
-      id: 7,
-      date: 7,
-      wordef: [
-  {
-    mot: "habituels",
-    definition: "People who regularly visit or use the same place.",
-    contextExample: "Il connaissait presque tous les clients habituels et aimait beaucoup son travail.",
-    synonyme: "réguliers"
-  },
-  {
-    mot: "voyageurs",
-    definition: "People who are traveling from one place to another.",
-    contextExample: "Chaque matin, il arrivait avant les premiers voyageurs.",
-    synonyme: "passagers"
-  },
-  {
-    mot: "vérifier",
-    definition: "To check that something is correct or safe.",
-    contextExample: "Il nettoyait la salle d’attente, vérifiait les portes et aidait les personnes.",
-    synonyme: "contrôler"
-  },
-  {
-    mot: "remarquer",
-    definition: "To notice or see something.",
-    contextExample: "Il a remarqué un petit sac bleu sous un banc.",
-    synonyme: "observer"
-  },
-  {
-    mot: "propriétaire",
-    definition: "The person who owns something.",
-    contextExample: "Il voulait attendre avant de l’ouvrir, au cas où son propriétaire reviendrait.",
-    synonyme: "possesseur"
-  },
-  {
-    mot: "enveloppe",
-    definition: "A paper container used for a letter or document.",
-    contextExample: "À l’intérieur, il y avait un livre, une bouteille d’eau, quelques photos et une enveloppe blanche.",
-    synonyme: "pochette"
-  },
-  {
-    mot: "uniforme",
-    definition: "Special clothes worn by members of a school, company, or group.",
-    contextExample: "Sur une autre, le garçon était plus grand et portait un uniforme scolaire.",
-    synonyme: "tenue"
-  },
-  {
-    mot: "se demander",
-    definition: "To think about something because you want to know the answer.",
-    contextExample: "Youssef a commencé à se demander pourquoi quelqu’un avait laissé ce sac dans la gare.",
-    synonyme: "s’interroger"
-  },
-  {
-    mot: "rapidement",
-    definition: "Very quickly.",
-    contextExample: "Le lendemain matin, une femme est arrivée rapidement dans la salle d’attente.",
-    synonyme: "vite"
-  },
-  {
-    mot: "contenir",
-    definition: "To have something inside.",
-    contextExample: "Est-ce que votre sac contenait un livre et des photos ?",
-    synonyme: "renfermer"
-  },
-  {
-    mot: "imaginer",
-    definition: "To form an idea or picture in your mind.",
-    contextExample: "Vous ne pouvez pas imaginer à quel point il est important pour moi.",
-    synonyme: "se représenter"
-  },
-  {
-    mot: "important",
-    definition: "Having a lot of value or meaning.",
-    contextExample: "Vous ne pouvez pas imaginer à quel point il est important pour moi.",
-    synonyme: "essentiel"
-  },
-  {
-    mot: "à cause de",
-    definition: "Because of something, usually something negative.",
-    contextExample: "Ils ne s’étaient pas vus depuis plusieurs années à cause d’un problème familial.",
-    synonyme: "en raison de"
-  },
-  {
-    mot: "familial",
-    definition: "Related to a family.",
-    contextExample: "Ils ne s’étaient pas vus depuis plusieurs années à cause d’un problème familial.",
-    synonyme: "de famille"
-  },
-  {
-    mot: "garder contact",
-    definition: "To continue communicating with someone.",
-    contextExample: "Ils avaient gardé contact pendant quelques années.",
-    synonyme: "rester en contact"
-  },
-  {
-    mot: "perdre contact",
-    definition: "To stop communicating with someone.",
-    contextExample: "Puis ils avaient perdu le contact.",
-    synonyme: "ne plus avoir de nouvelles"
-  },
-  {
-    mot: "souvenir",
-    definition: "Something from the past that a person remembers.",
-    contextExample: "Parfois, derrière un simple sac, il y avait une famille, des souvenirs et une histoire.",
-    synonyme: "mémoire"
-  },
-  {
-    mot: "objet",
-    definition: "A thing that can be seen or touched.",
-    contextExample: "Il a compris qu’un objet oublié n’était pas toujours un objet sans valeur.",
-    synonyme: "chose"
-  },
-  {
-    mot: "sans valeur",
-    definition: "Not considered important or worth much.",
-    contextExample: "Il a compris qu’un objet oublié n’était pas toujours un objet sans valeur.",
-    synonyme: "insignifiant"
-  },
-  {
-    mot: "avoir l’air",
-    definition: "To seem or appear to be a certain way.",
-    contextExample: "Certaines choses sont beaucoup plus importantes qu’elles n’en ont l’air.",
-    synonyme: "sembler"
-  }
-],
-      txt: `Le sac oublié
+}, {
+  id: 7,
+  date: 7,
+  wordef: [
+    {
+      mot: "habituels",
+      definition: "People who regularly visit or use the same place.",
+      contextExample: "Il connaissait presque tous les clients habituels et aimait beaucoup son travail.",
+      synonyme: "réguliers"
+    },
+    {
+      mot: "voyageurs",
+      definition: "People who are traveling from one place to another.",
+      contextExample: "Chaque matin, il arrivait avant les premiers voyageurs.",
+      synonyme: "passagers"
+    },
+    {
+      mot: "vérifier",
+      definition: "To check that something is correct or safe.",
+      contextExample: "Il nettoyait la salle d’attente, vérifiait les portes et aidait les personnes.",
+      synonyme: "contrôler"
+    },
+    {
+      mot: "remarquer",
+      definition: "To notice or see something.",
+      contextExample: "Il a remarqué un petit sac bleu sous un banc.",
+      synonyme: "observer"
+    },
+    {
+      mot: "propriétaire",
+      definition: "The person who owns something.",
+      contextExample: "Il voulait attendre avant de l’ouvrir, au cas où son propriétaire reviendrait.",
+      synonyme: "possesseur"
+    },
+    {
+      mot: "enveloppe",
+      definition: "A paper container used for a letter or document.",
+      contextExample: "À l’intérieur, il y avait un livre, une bouteille d’eau, quelques photos et une enveloppe blanche.",
+      synonyme: "pochette"
+    },
+    {
+      mot: "uniforme",
+      definition: "Special clothes worn by members of a school, company, or group.",
+      contextExample: "Sur une autre, le garçon était plus grand et portait un uniforme scolaire.",
+      synonyme: "tenue"
+    },
+    {
+      mot: "se demander",
+      definition: "To think about something because you want to know the answer.",
+      contextExample: "Youssef a commencé à se demander pourquoi quelqu’un avait laissé ce sac dans la gare.",
+      synonyme: "s’interroger"
+    },
+    {
+      mot: "rapidement",
+      definition: "Very quickly.",
+      contextExample: "Le lendemain matin, une femme est arrivée rapidement dans la salle d’attente.",
+      synonyme: "vite"
+    },
+    {
+      mot: "contenir",
+      definition: "To have something inside.",
+      contextExample: "Est-ce que votre sac contenait un livre et des photos ?",
+      synonyme: "renfermer"
+    },
+    {
+      mot: "imaginer",
+      definition: "To form an idea or picture in your mind.",
+      contextExample: "Vous ne pouvez pas imaginer à quel point il est important pour moi.",
+      synonyme: "se représenter"
+    },
+    {
+      mot: "important",
+      definition: "Having a lot of value or meaning.",
+      contextExample: "Vous ne pouvez pas imaginer à quel point il est important pour moi.",
+      synonyme: "essentiel"
+    },
+    {
+      mot: "à cause de",
+      definition: "Because of something, usually something negative.",
+      contextExample: "Ils ne s’étaient pas vus depuis plusieurs années à cause d’un problème familial.",
+      synonyme: "en raison de"
+    },
+    {
+      mot: "familial",
+      definition: "Related to a family.",
+      contextExample: "Ils ne s’étaient pas vus depuis plusieurs années à cause d’un problème familial.",
+      synonyme: "de famille"
+    },
+    {
+      mot: "garder contact",
+      definition: "To continue communicating with someone.",
+      contextExample: "Ils avaient gardé contact pendant quelques années.",
+      synonyme: "rester en contact"
+    },
+    {
+      mot: "perdre contact",
+      definition: "To stop communicating with someone.",
+      contextExample: "Puis ils avaient perdu le contact.",
+      synonyme: "ne plus avoir de nouvelles"
+    },
+    {
+      mot: "souvenir",
+      definition: "Something from the past that a person remembers.",
+      contextExample: "Parfois, derrière un simple sac, il y avait une famille, des souvenirs et une histoire.",
+      synonyme: "mémoire"
+    },
+    {
+      mot: "objet",
+      definition: "A thing that can be seen or touched.",
+      contextExample: "Il a compris qu’un objet oublié n’était pas toujours un objet sans valeur.",
+      synonyme: "chose"
+    },
+    {
+      mot: "sans valeur",
+      definition: "Not considered important or worth much.",
+      contextExample: "Il a compris qu’un objet oublié n’était pas toujours un objet sans valeur.",
+      synonyme: "insignifiant"
+    },
+    {
+      mot: "avoir l’air",
+      definition: "To seem or appear to be a certain way.",
+      contextExample: "Certaines choses sont beaucoup plus importantes qu’elles n’en ont l’air.",
+      synonyme: "sembler"
+    }
+  ],
+  txt: `Le sac oublié
 
 Depuis quelques semaines, Youssef travaillait dans une petite gare. Chaque matin, il arrivait avant les premiers voyageurs. Il nettoyait la salle d’attente, vérifiait les portes et aidait les personnes qui avaient besoin d’informations.
 
@@ -1726,10 +1726,10 @@ Depuis ce jour, Youssef fait toujours attention aux objets laissés dans la gare
 Pas seulement parce que c’est son travail.
 
 Mais parce qu’il sait maintenant que certaines choses sont beaucoup plus importantes qu’elles n’en ont l’air.`
-     },{
-      id: 8,
-      date: 8,
-      txt: `La lettre dans le bus
+}, {
+  id: 8,
+  date: 8,
+  txt: `La lettre dans le bus
 
 Chaque matin, Nora prenait le même bus pour aller travailler. Le trajet durait environ trente minutes. Elle s’asseyait toujours près de la fenêtre et regardait les rues passer.
 
@@ -1828,133 +1828,133 @@ Depuis ce jour, elle fait toujours attention aux objets laissés dans le bus.
 Et chaque fois qu’elle trouve quelque chose, elle pense à cette petite enveloppe.
 
 Elle sait maintenant qu’un objet très simple peut parfois avoir une grande importance pour quelqu’un.`,
-wordef: [
-  {
-    mot: "trajet",
-    definition: "The journey from one place to another.",
-    contextExample: "Le trajet durait environ trente minutes.",
-    synonyme: "voyage"
-  },
-  {
-    mot: "s’installer",
-    definition: "To sit or stay comfortably in a place.",
-    contextExample: "Nora est montée et s’est installée à sa place habituelle.",
-    synonyme: "prendre place"
-  },
-  {
-    mot: "enveloppe",
-    definition: "A paper container used for a letter.",
-    contextExample: "Elle a remarqué une petite enveloppe sur le siège devant elle.",
-    synonyme: "pochette"
-  },
-  {
-    mot: "chauffeur",
-    definition: "A person who drives a bus, taxi, or other vehicle.",
-    contextExample: "Nora a donné l’enveloppe au chauffeur.",
-    synonyme: "conducteur"
-  },
-  {
-    mot: "revenir",
-    definition: "To come back to a place.",
-    contextExample: "Si quelqu’un revient la chercher, vous pourrez lui donner.",
-    synonyme: "retourner"
-  },
-  {
-    mot: "complètement",
-    definition: "Totally or entirely.",
-    contextExample: "Le soir, en rentrant chez elle, elle a complètement oublié l’enveloppe.",
-    synonyme: "entièrement"
-  },
-  {
-    mot: "inquiet",
-    definition: "Worried or nervous about something.",
-    contextExample: "Il semblait inquiet.",
-    synonyme: "préoccupé"
-  },
-  {
-    mot: "chercher",
-    definition: "To try to find someone or something.",
-    contextExample: "Vous cherchez quelque chose ?",
-    synonyme: "rechercher"
-  },
-  {
-    mot: "important",
-    definition: "Having a lot of value or meaning.",
-    contextExample: "Elle est très importante.",
-    synonyme: "essentiel"
-  },
-  {
-    mot: "immédiatement",
-    definition: "Right away, without waiting.",
-    contextExample: "L’homme a immédiatement souri.",
-    synonyme: "aussitôt"
-  },
-  {
-    mot: "précaution",
-    definition: "Care taken to avoid a problem or damage.",
-    contextExample: "Il l’a prise avec beaucoup de précaution.",
-    synonyme: "attention"
-  },
-  {
-    mot: "retrouver",
-    definition: "To find something or someone again after losing them.",
-    contextExample: "Je pensais ne jamais la retrouver.",
-    synonyme: "récupérer"
-  },
-  {
-    mot: "âgé",
-    definition: "Old; having lived for many years.",
-    contextExample: "Sa mère était âgée et vivait dans une autre ville.",
-    synonyme: "vieux"
-  },
-  {
-    mot: "hôpital",
-    definition: "A place where sick or injured people receive medical care.",
-    contextExample: "Elle lui avait écrit cette lettre avant de partir à l’hôpital.",
-    synonyme: "établissement médical"
-  },
-  {
-    mot: "oublier",
-    definition: "To fail to remember something or leave something somewhere by accident.",
-    contextExample: "J’ai oublié l’enveloppe dans le bus.",
-    synonyme: "ne plus se souvenir"
-  },
-  {
-    mot: "donner",
-    definition: "To give something to another person.",
-    contextExample: "Je devais la donner à ma sœur.",
-    synonyme: "remettre"
-  },
-  {
-    mot: "heureusement",
-    definition: "Used to say that something good happened despite a possible problem.",
-    contextExample: "Heureusement que je l’ai trouvée.",
-    synonyme: "par chance"
-  },
-  {
-    mot: "brillant",
-    definition: "Shining or showing strong emotion, especially when talking about someone's eyes.",
-    contextExample: "Ses yeux sont devenus brillants.",
-    synonyme: "lumineux"
-  },
-  {
-    mot: "simple",
-    definition: "Not complicated or difficult.",
-    contextExample: "Un objet très simple peut parfois avoir une grande importance pour quelqu’un.",
-    synonyme: "facile"
-  },
-  {
-    mot: "importance",
-    definition: "The quality of being valuable or meaningful.",
-    contextExample: "Un objet très simple peut parfois avoir une grande importance pour quelqu’un.",
-    synonyme: "valeur"
-  }
-]
-     },{
-      id: 9,
-      date: 9,
-        
-      txt: `Le téléphone sur le banc...
+  wordef: [
+    {
+      mot: "trajet",
+      definition: "The journey from one place to another.",
+      contextExample: "Le trajet durait environ trente minutes.",
+      synonyme: "voyage"
+    },
+    {
+      mot: "s’installer",
+      definition: "To sit or stay comfortably in a place.",
+      contextExample: "Nora est montée et s’est installée à sa place habituelle.",
+      synonyme: "prendre place"
+    },
+    {
+      mot: "enveloppe",
+      definition: "A paper container used for a letter.",
+      contextExample: "Elle a remarqué une petite enveloppe sur le siège devant elle.",
+      synonyme: "pochette"
+    },
+    {
+      mot: "chauffeur",
+      definition: "A person who drives a bus, taxi, or other vehicle.",
+      contextExample: "Nora a donné l’enveloppe au chauffeur.",
+      synonyme: "conducteur"
+    },
+    {
+      mot: "revenir",
+      definition: "To come back to a place.",
+      contextExample: "Si quelqu’un revient la chercher, vous pourrez lui donner.",
+      synonyme: "retourner"
+    },
+    {
+      mot: "complètement",
+      definition: "Totally or entirely.",
+      contextExample: "Le soir, en rentrant chez elle, elle a complètement oublié l’enveloppe.",
+      synonyme: "entièrement"
+    },
+    {
+      mot: "inquiet",
+      definition: "Worried or nervous about something.",
+      contextExample: "Il semblait inquiet.",
+      synonyme: "préoccupé"
+    },
+    {
+      mot: "chercher",
+      definition: "To try to find someone or something.",
+      contextExample: "Vous cherchez quelque chose ?",
+      synonyme: "rechercher"
+    },
+    {
+      mot: "important",
+      definition: "Having a lot of value or meaning.",
+      contextExample: "Elle est très importante.",
+      synonyme: "essentiel"
+    },
+    {
+      mot: "immédiatement",
+      definition: "Right away, without waiting.",
+      contextExample: "L’homme a immédiatement souri.",
+      synonyme: "aussitôt"
+    },
+    {
+      mot: "précaution",
+      definition: "Care taken to avoid a problem or damage.",
+      contextExample: "Il l’a prise avec beaucoup de précaution.",
+      synonyme: "attention"
+    },
+    {
+      mot: "retrouver",
+      definition: "To find something or someone again after losing them.",
+      contextExample: "Je pensais ne jamais la retrouver.",
+      synonyme: "récupérer"
+    },
+    {
+      mot: "âgé",
+      definition: "Old; having lived for many years.",
+      contextExample: "Sa mère était âgée et vivait dans une autre ville.",
+      synonyme: "vieux"
+    },
+    {
+      mot: "hôpital",
+      definition: "A place where sick or injured people receive medical care.",
+      contextExample: "Elle lui avait écrit cette lettre avant de partir à l’hôpital.",
+      synonyme: "établissement médical"
+    },
+    {
+      mot: "oublier",
+      definition: "To fail to remember something or leave something somewhere by accident.",
+      contextExample: "J’ai oublié l’enveloppe dans le bus.",
+      synonyme: "ne plus se souvenir"
+    },
+    {
+      mot: "donner",
+      definition: "To give something to another person.",
+      contextExample: "Je devais la donner à ma sœur.",
+      synonyme: "remettre"
+    },
+    {
+      mot: "heureusement",
+      definition: "Used to say that something good happened despite a possible problem.",
+      contextExample: "Heureusement que je l’ai trouvée.",
+      synonyme: "par chance"
+    },
+    {
+      mot: "brillant",
+      definition: "Shining or showing strong emotion, especially when talking about someone's eyes.",
+      contextExample: "Ses yeux sont devenus brillants.",
+      synonyme: "lumineux"
+    },
+    {
+      mot: "simple",
+      definition: "Not complicated or difficult.",
+      contextExample: "Un objet très simple peut parfois avoir une grande importance pour quelqu’un.",
+      synonyme: "facile"
+    },
+    {
+      mot: "importance",
+      definition: "The quality of being valuable or meaningful.",
+      contextExample: "Un objet très simple peut parfois avoir une grande importance pour quelqu’un.",
+      synonyme: "valeur"
+    }
+  ]
+}, {
+  id: 9,
+  date: 9,
+
+  txt: `Le téléphone sur le banc...
 
 Chaque samedi matin, Adam allait courir dans un grand parc près de chez lui. Il aimait cet endroit parce qu’il était calme et qu’il y avait beaucoup d’arbres.
 
@@ -2035,133 +2035,133 @@ Il vérifie qu’il n’a rien oublié.
 Et quand il voit un objet laissé seul, il pense toujours à cette histoire.
 
 Parce qu’un objet qui semble ordinaire peut parfois avoir une valeur énorme pour quelqu’un.`,
-wordef: [
-  {
-    mot: "parc",
-    definition: "A large public area with trees, grass, and places where people can walk or relax.",
-    contextExample: "Chaque samedi matin, Adam allait courir dans un grand parc près de chez lui.",
-    synonyme: "jardin public"
-  },
-  {
-    mot: "se reposer",
-    definition: "To stop an activity for a while to relax and recover energy.",
-    contextExample: "Adam s’est assis sur un banc pour se reposer.",
-    synonyme: "récupérer"
-  },
-  {
-    mot: "remarquer",
-    definition: "To notice or see something.",
-    contextExample: "Il a alors remarqué un téléphone posé à côté de lui.",
-    synonyme: "observer"
-  },
-  {
-    mot: "posé",
-    definition: "Placed somewhere, usually on a surface.",
-    contextExample: "Il a alors remarqué un téléphone posé à côté de lui.",
-    synonyme: "déposé"
-  },
-  {
-    mot: "appareil",
-    definition: "A machine or electronic object used for a particular purpose.",
-    contextExample: "Adam a pris l’appareil.",
-    synonyme: "dispositif"
-  },
-  {
-    mot: "inquiétude",
-    definition: "A feeling of worry or fear about something.",
-    contextExample: "Elle regardait partout avec inquiétude.",
-    synonyme: "souci"
-  },
-  {
-    mot: "immédiatement",
-    definition: "Right away, without waiting.",
-    contextExample: "La petite fille a immédiatement souri.",
-    synonyme: "aussitôt"
-  },
-  {
-    mot: "partir",
-    definition: "To leave a place.",
-    contextExample: "Elle est partie chercher mon petit frère.",
-    synonyme: "s’en aller"
-  },
-  {
-    mot: "chercher",
-    definition: "To try to find someone or something.",
-    contextExample: "Elle est partie chercher mon petit frère.",
-    synonyme: "rechercher"
-  },
-  {
-    mot: "inquiet",
-    definition: "Worried or nervous because of a possible problem.",
-    contextExample: "Elle semblait très inquiète.",
-    synonyme: "préoccupé"
-  },
-  {
-    mot: "perdre",
-    definition: "To no longer have something because you do not know where it is.",
-    contextExample: "Je pensais avoir perdu le téléphone pour toujours.",
-    synonyme: "égarer"
-  },
-  {
-    mot: "naissance",
-    definition: "The moment when a baby is born.",
-    contextExample: "Ce téléphone contient toutes les photos de mes enfants depuis leur naissance.",
-    synonyme: "venue au monde"
-  },
-  {
-    mot: "souvenir",
-    definition: "Something from the past that a person remembers.",
-    contextExample: "Il avait peut-être retrouvé plusieurs années de souvenirs.",
-    synonyme: "mémoire"
-  },
-  {
-    mot: "retrouver",
-    definition: "To find something or someone again after losing them.",
-    contextExample: "Vous avez vraiment eu de la chance de le retrouver.",
-    synonyme: "récupérer"
-  },
-  {
-    mot: "chance",
-    definition: "A situation in which something good happens by accident.",
-    contextExample: "Vous avez vraiment eu de la chance de le retrouver.",
-    synonyme: "bonne fortune"
-  },
-  {
-    mot: "promenade",
-    definition: "A walk taken for pleasure or relaxation.",
-    contextExample: "Adam a continué sa promenade avec un grand sourire.",
-    synonyme: "balade"
-  },
-  {
-    mot: "chemin",
-    definition: "A route or way from one place to another.",
-    contextExample: "Sur le chemin du retour, il a pensé à cette petite famille.",
-    synonyme: "route"
-  },
-  {
-    mot: "ordinaire",
-    definition: "Normal and not special or unusual.",
-    contextExample: "Un objet qui semble ordinaire peut parfois avoir une valeur énorme pour quelqu’un.",
-    synonyme: "normal"
-  },
-  {
-    mot: "valeur",
-    definition: "The importance or worth that something has.",
-    contextExample: "Un objet qui semble ordinaire peut parfois avoir une valeur énorme pour quelqu’un.",
-    synonyme: "importance"
-  },
-  {
-    mot: "énorme",
-    definition: "Very large or very important.",
-    contextExample: "Un objet qui semble ordinaire peut parfois avoir une valeur énorme pour quelqu’un.",
-    synonyme: "immense"
-  }
-]
-     },{
-      id: 10,
-      date: 10,
-      
-      txt: `La montre de son père...
+  wordef: [
+    {
+      mot: "parc",
+      definition: "A large public area with trees, grass, and places where people can walk or relax.",
+      contextExample: "Chaque samedi matin, Adam allait courir dans un grand parc près de chez lui.",
+      synonyme: "jardin public"
+    },
+    {
+      mot: "se reposer",
+      definition: "To stop an activity for a while to relax and recover energy.",
+      contextExample: "Adam s’est assis sur un banc pour se reposer.",
+      synonyme: "récupérer"
+    },
+    {
+      mot: "remarquer",
+      definition: "To notice or see something.",
+      contextExample: "Il a alors remarqué un téléphone posé à côté de lui.",
+      synonyme: "observer"
+    },
+    {
+      mot: "posé",
+      definition: "Placed somewhere, usually on a surface.",
+      contextExample: "Il a alors remarqué un téléphone posé à côté de lui.",
+      synonyme: "déposé"
+    },
+    {
+      mot: "appareil",
+      definition: "A machine or electronic object used for a particular purpose.",
+      contextExample: "Adam a pris l’appareil.",
+      synonyme: "dispositif"
+    },
+    {
+      mot: "inquiétude",
+      definition: "A feeling of worry or fear about something.",
+      contextExample: "Elle regardait partout avec inquiétude.",
+      synonyme: "souci"
+    },
+    {
+      mot: "immédiatement",
+      definition: "Right away, without waiting.",
+      contextExample: "La petite fille a immédiatement souri.",
+      synonyme: "aussitôt"
+    },
+    {
+      mot: "partir",
+      definition: "To leave a place.",
+      contextExample: "Elle est partie chercher mon petit frère.",
+      synonyme: "s’en aller"
+    },
+    {
+      mot: "chercher",
+      definition: "To try to find someone or something.",
+      contextExample: "Elle est partie chercher mon petit frère.",
+      synonyme: "rechercher"
+    },
+    {
+      mot: "inquiet",
+      definition: "Worried or nervous because of a possible problem.",
+      contextExample: "Elle semblait très inquiète.",
+      synonyme: "préoccupé"
+    },
+    {
+      mot: "perdre",
+      definition: "To no longer have something because you do not know where it is.",
+      contextExample: "Je pensais avoir perdu le téléphone pour toujours.",
+      synonyme: "égarer"
+    },
+    {
+      mot: "naissance",
+      definition: "The moment when a baby is born.",
+      contextExample: "Ce téléphone contient toutes les photos de mes enfants depuis leur naissance.",
+      synonyme: "venue au monde"
+    },
+    {
+      mot: "souvenir",
+      definition: "Something from the past that a person remembers.",
+      contextExample: "Il avait peut-être retrouvé plusieurs années de souvenirs.",
+      synonyme: "mémoire"
+    },
+    {
+      mot: "retrouver",
+      definition: "To find something or someone again after losing them.",
+      contextExample: "Vous avez vraiment eu de la chance de le retrouver.",
+      synonyme: "récupérer"
+    },
+    {
+      mot: "chance",
+      definition: "A situation in which something good happens by accident.",
+      contextExample: "Vous avez vraiment eu de la chance de le retrouver.",
+      synonyme: "bonne fortune"
+    },
+    {
+      mot: "promenade",
+      definition: "A walk taken for pleasure or relaxation.",
+      contextExample: "Adam a continué sa promenade avec un grand sourire.",
+      synonyme: "balade"
+    },
+    {
+      mot: "chemin",
+      definition: "A route or way from one place to another.",
+      contextExample: "Sur le chemin du retour, il a pensé à cette petite famille.",
+      synonyme: "route"
+    },
+    {
+      mot: "ordinaire",
+      definition: "Normal and not special or unusual.",
+      contextExample: "Un objet qui semble ordinaire peut parfois avoir une valeur énorme pour quelqu’un.",
+      synonyme: "normal"
+    },
+    {
+      mot: "valeur",
+      definition: "The importance or worth that something has.",
+      contextExample: "Un objet qui semble ordinaire peut parfois avoir une valeur énorme pour quelqu’un.",
+      synonyme: "importance"
+    },
+    {
+      mot: "énorme",
+      definition: "Very large or very important.",
+      contextExample: "Un objet qui semble ordinaire peut parfois avoir une valeur énorme pour quelqu’un.",
+      synonyme: "immense"
+    }
+  ]
+}, {
+  id: 10,
+  date: 10,
+
+  txt: `La montre de son père...
 
 Depuis plusieurs années, Mehdi travaillait dans un petit magasin de vêtements. Il connaissait bien les clients et aimait parler avec eux pendant les moments calmes.
 
@@ -2260,254 +2260,254 @@ Depuis ce jour, chaque fois qu’il trouve un objet perdu dans le magasin, Mehdi
 Parce qu’un objet peut être vieux, simple ou sans grande valeur.
 
 Mais pour quelqu’un, il peut représenter toute une histoire.`,
-wordef: [
-  {
-    mot: "magasin",
-    definition: "A shop or store where people buy things.",
-    contextExample: "Mehdi travaillait dans un petit magasin de vêtements.",
-    synonyme: "boutique"
-  },
-  {
-    mot: "vêtements",
-    definition: "Clothes that people wear.",
-    contextExample: "Mehdi travaillait dans un petit magasin de vêtements.",
-    synonyme: "habits"
-  },
-  {
-    mot: "caisse",
-    definition: "The place in a shop where customers pay.",
-    contextExample: "Alors qu’il rangeait des vêtements près de la caisse, il a vu quelque chose sous une étagère.",
-    synonyme: "comptoir"
-  },
-  {
-    mot: "étagère",
-    definition: "A shelf used to put or store objects.",
-    contextExample: "Alors qu’il rangeait des vêtements près de la caisse, il a vu quelque chose sous une étagère.",
-    synonyme: "rayon"
-  },
-  {
-    mot: "montre",
-    definition: "A small object worn on the wrist that shows the time.",
-    contextExample: "C’était une vieille montre avec un bracelet en cuir.",
-    synonyme: "horloge"
-  },
-  {
-    mot: "bracelet",
-    definition: "The part of a watch that goes around the wrist.",
-    contextExample: "C’était une vieille montre avec un bracelet en cuir.",
-    synonyme: "lien"
-  },
-  {
-    mot: "décrire",
-    definition: "To explain what someone or something looks like.",
-    contextExample: "Pouvez-vous me la décrire ?",
-    synonyme: "présenter"
-  },
-  {
-    mot: "boîte",
-    definition: "A container used to keep or protect something.",
-    contextExample: "Dans la boîte, il y avait une vieille montre.",
-    synonyme: "coffret"
-  },
-  {
-    mot: "garder",
-    definition: "To keep something and not give it away.",
-    contextExample: "Il voulait la garder comme souvenir.",
-    synonyme: "conserver"
-  },
-  {
-    mot: "propriétaire",
-    definition: "The person who owns something.",
-    contextExample: "Il cherchait le propriétaire de la montre.",
-    synonyme: "possesseur"
-  },
-  {
-    mot: "inquiet",
-    definition: "Worried because something may be wrong.",
-    contextExample: "L’homme semblait très inquiet.",
-    synonyme: "préoccupé"
-  },
-  {
-    mot: "appartenir",
-    definition: "To be owned by someone.",
-    contextExample: "Cette montre appartenait à mon père.",
-    synonyme: "être à"
-  },
-  {
-    mot: "poignet",
-    definition: "The part of the body between the hand and the arm.",
-    contextExample: "Il portait cette montre à son poignet.",
-    synonyme: "articulation"
-  },
-  {
-    mot: "décès",
-    definition: "The death of a person.",
-    contextExample: "Après son décès, la montre était restée dans une boîte.",
-    synonyme: "mort"
-  },
-  {
-    mot: "remercier",
-    definition: "To show someone that you are grateful to them.",
-    contextExample: "L’homme a voulu le remercier.",
-    synonyme: "gratifier"
-  },
-  {
-    mot: "refuser",
-    definition: "To say no to something that someone offers or asks.",
-    contextExample: "Mais Mehdi a refusé l’argent.",
-    synonyme: "décliner"
-  },
-  {
-    mot: "serrer la main",
-    definition: "To take someone's hand as a greeting or to show respect.",
-    contextExample: "L’homme lui a simplement serré la main.",
-    synonyme: "saluer"
-  },
-  {
-    mot: "retrouver",
-    definition: "To find someone or something again after losing it.",
-    contextExample: "Grâce à Mehdi, il avait retrouvé un petit morceau de son passé.",
-    synonyme: "récupérer"
-  },
-  {
-    mot: "passé",
-    definition: "The time that has already happened.",
-    contextExample: "Il avait retrouvé un petit morceau de son passé.",
-    synonyme: "histoire"
-  },
-  {
-    mot: "représenter",
-    definition: "To have a particular meaning or importance for someone.",
-    contextExample: "Cette montre représentait beaucoup pour lui.",
-    synonyme: "symboliser"
-  }
-]
-     },{
-      id: 11,
-      date: 11,
-     wordef: [
-  {
-    mot: "boulangerie",
-    definition: "A shop where people buy bread, pastries, and other baked foods.",
-    contextExample: "Karim travaillait dans une petite boulangerie près de chez lui.",
-    synonyme: "commerce"
-  },
-  {
-    mot: "client",
-    definition: "A person who buys something from a shop or uses a service.",
-    contextExample: "Karim connaissait presque tous les clients.",
-    synonyme: "acheteur"
-  },
-  {
-    mot: "pressé",
-    definition: "In a hurry and needing to do something quickly.",
-    contextExample: "Elle semblait pressée.",
-    synonyme: "hâtif"
-  },
-  {
-    mot: "commande",
-    definition: "The food or products that someone asks for in a shop or restaurant.",
-    contextExample: "Karim lui a préparé sa commande.",
-    synonyme: "demande"
-  },
-  {
-    mot: "répondre",
-    definition: "To speak or react when someone calls or asks you something.",
-    contextExample: "Personne ne répondait.",
-    synonyme: "réagir"
-  },
-  {
-    mot: "appareil",
-    definition: "An object or machine made for a particular purpose.",
-    contextExample: "Karim a regardé le téléphone dans sa main.",
-    synonyme: "dispositif"
-  },
-  {
-    mot: "fissure",
-    definition: "A thin crack or line on the surface of something.",
-    contextExample: "Mon téléphone est noir et il a une petite fissure sur l’écran.",
-    synonyme: "craquelure"
-  },
-  {
-    mot: "écran",
-    definition: "The flat part of a phone, computer, or television where you see images and information.",
-    contextExample: "Il a une petite fissure sur l’écran.",
-    synonyme: "affichage"
-  },
-  {
-    mot: "éclater de rire",
-    definition: "To suddenly start laughing a lot.",
-    contextExample: "Karim a éclaté de rire.",
-    synonyme: "rire"
-  },
-  {
-    mot: "fouiller",
-    definition: "To look carefully inside something to find an object.",
-    contextExample: "Elle a fouillé dans son sac.",
-    synonyme: "chercher"
-  },
-  {
-    mot: "poche",
-    definition: "A small part of clothing or a bag used to carry things.",
-    contextExample: "Il était dans une petite poche de mon sac.",
-    synonyme: "compartiment"
-  },
-  {
-    mot: "inquiet",
-    definition: "Worried because something may be wrong or missing.",
-    contextExample: "Elle a commencé à devenir inquiète.",
-    synonyme: "préoccupé"
-  },
-  {
-    mot: "réfléchir",
-    definition: "To think carefully before answering or making a decision.",
-    contextExample: "La femme a réfléchi.",
-    synonyme: "penser"
-  },
-  {
-    mot: "organiser",
-    definition: "To arrange things in a clear and practical way.",
-    contextExample: "Je crois que je dois mieux organiser mon sac.",
-    synonyme: "arranger"
-  },
-  {
-    mot: "enquête",
-    definition: "A search or investigation to discover what happened or find something.",
-    contextExample: "Au moins, aujourd’hui, j’ai vendu des croissants et j’ai fait une enquête.",
-    synonyme: "investigation"
-  },
-  {
-    mot: "oublier",
-    definition: "To leave something somewhere because you do not remember to take it.",
-    contextExample: "Quand un client oublie quelque chose dans la boulangerie, Karim regarde toujours autour de lui.",
-    synonyme: "négliger"
-  },
-  {
-    mot: "retrouver",
-    definition: "To find someone or something again after losing it.",
-    contextExample: "Je l’ai retrouvé !",
-    synonyme: "récupérer"
-  },
-  {
-    mot: "vérifier",
-    definition: "To look at something carefully to make sure that it is correct or present.",
-    contextExample: "Mais surtout, il vérifie les sacs.",
-    synonyme: "contrôler"
-  },
-  {
-    mot: "valeur",
-    definition: "The importance or worth that something has.",
-    contextExample: "Parce qu’après cette histoire, il a compris une chose.",
-    synonyme: "importance"
-  },
-  {
-    mot: "devant",
-    definition: "In a position that is directly in front of someone or something.",
-    contextExample: "Parfois, ce qu’on cherche est juste devant nous.",
-    synonyme: "en face"
-  }
-],
-      txt: `Le mauvais téléphone
+  wordef: [
+    {
+      mot: "magasin",
+      definition: "A shop or store where people buy things.",
+      contextExample: "Mehdi travaillait dans un petit magasin de vêtements.",
+      synonyme: "boutique"
+    },
+    {
+      mot: "vêtements",
+      definition: "Clothes that people wear.",
+      contextExample: "Mehdi travaillait dans un petit magasin de vêtements.",
+      synonyme: "habits"
+    },
+    {
+      mot: "caisse",
+      definition: "The place in a shop where customers pay.",
+      contextExample: "Alors qu’il rangeait des vêtements près de la caisse, il a vu quelque chose sous une étagère.",
+      synonyme: "comptoir"
+    },
+    {
+      mot: "étagère",
+      definition: "A shelf used to put or store objects.",
+      contextExample: "Alors qu’il rangeait des vêtements près de la caisse, il a vu quelque chose sous une étagère.",
+      synonyme: "rayon"
+    },
+    {
+      mot: "montre",
+      definition: "A small object worn on the wrist that shows the time.",
+      contextExample: "C’était une vieille montre avec un bracelet en cuir.",
+      synonyme: "horloge"
+    },
+    {
+      mot: "bracelet",
+      definition: "The part of a watch that goes around the wrist.",
+      contextExample: "C’était une vieille montre avec un bracelet en cuir.",
+      synonyme: "lien"
+    },
+    {
+      mot: "décrire",
+      definition: "To explain what someone or something looks like.",
+      contextExample: "Pouvez-vous me la décrire ?",
+      synonyme: "présenter"
+    },
+    {
+      mot: "boîte",
+      definition: "A container used to keep or protect something.",
+      contextExample: "Dans la boîte, il y avait une vieille montre.",
+      synonyme: "coffret"
+    },
+    {
+      mot: "garder",
+      definition: "To keep something and not give it away.",
+      contextExample: "Il voulait la garder comme souvenir.",
+      synonyme: "conserver"
+    },
+    {
+      mot: "propriétaire",
+      definition: "The person who owns something.",
+      contextExample: "Il cherchait le propriétaire de la montre.",
+      synonyme: "possesseur"
+    },
+    {
+      mot: "inquiet",
+      definition: "Worried because something may be wrong.",
+      contextExample: "L’homme semblait très inquiet.",
+      synonyme: "préoccupé"
+    },
+    {
+      mot: "appartenir",
+      definition: "To be owned by someone.",
+      contextExample: "Cette montre appartenait à mon père.",
+      synonyme: "être à"
+    },
+    {
+      mot: "poignet",
+      definition: "The part of the body between the hand and the arm.",
+      contextExample: "Il portait cette montre à son poignet.",
+      synonyme: "articulation"
+    },
+    {
+      mot: "décès",
+      definition: "The death of a person.",
+      contextExample: "Après son décès, la montre était restée dans une boîte.",
+      synonyme: "mort"
+    },
+    {
+      mot: "remercier",
+      definition: "To show someone that you are grateful to them.",
+      contextExample: "L’homme a voulu le remercier.",
+      synonyme: "gratifier"
+    },
+    {
+      mot: "refuser",
+      definition: "To say no to something that someone offers or asks.",
+      contextExample: "Mais Mehdi a refusé l’argent.",
+      synonyme: "décliner"
+    },
+    {
+      mot: "serrer la main",
+      definition: "To take someone's hand as a greeting or to show respect.",
+      contextExample: "L’homme lui a simplement serré la main.",
+      synonyme: "saluer"
+    },
+    {
+      mot: "retrouver",
+      definition: "To find someone or something again after losing it.",
+      contextExample: "Grâce à Mehdi, il avait retrouvé un petit morceau de son passé.",
+      synonyme: "récupérer"
+    },
+    {
+      mot: "passé",
+      definition: "The time that has already happened.",
+      contextExample: "Il avait retrouvé un petit morceau de son passé.",
+      synonyme: "histoire"
+    },
+    {
+      mot: "représenter",
+      definition: "To have a particular meaning or importance for someone.",
+      contextExample: "Cette montre représentait beaucoup pour lui.",
+      synonyme: "symboliser"
+    }
+  ]
+}, {
+  id: 11,
+  date: 11,
+  wordef: [
+    {
+      mot: "boulangerie",
+      definition: "A shop where people buy bread, pastries, and other baked foods.",
+      contextExample: "Karim travaillait dans une petite boulangerie près de chez lui.",
+      synonyme: "commerce"
+    },
+    {
+      mot: "client",
+      definition: "A person who buys something from a shop or uses a service.",
+      contextExample: "Karim connaissait presque tous les clients.",
+      synonyme: "acheteur"
+    },
+    {
+      mot: "pressé",
+      definition: "In a hurry and needing to do something quickly.",
+      contextExample: "Elle semblait pressée.",
+      synonyme: "hâtif"
+    },
+    {
+      mot: "commande",
+      definition: "The food or products that someone asks for in a shop or restaurant.",
+      contextExample: "Karim lui a préparé sa commande.",
+      synonyme: "demande"
+    },
+    {
+      mot: "répondre",
+      definition: "To speak or react when someone calls or asks you something.",
+      contextExample: "Personne ne répondait.",
+      synonyme: "réagir"
+    },
+    {
+      mot: "appareil",
+      definition: "An object or machine made for a particular purpose.",
+      contextExample: "Karim a regardé le téléphone dans sa main.",
+      synonyme: "dispositif"
+    },
+    {
+      mot: "fissure",
+      definition: "A thin crack or line on the surface of something.",
+      contextExample: "Mon téléphone est noir et il a une petite fissure sur l’écran.",
+      synonyme: "craquelure"
+    },
+    {
+      mot: "écran",
+      definition: "The flat part of a phone, computer, or television where you see images and information.",
+      contextExample: "Il a une petite fissure sur l’écran.",
+      synonyme: "affichage"
+    },
+    {
+      mot: "éclater de rire",
+      definition: "To suddenly start laughing a lot.",
+      contextExample: "Karim a éclaté de rire.",
+      synonyme: "rire"
+    },
+    {
+      mot: "fouiller",
+      definition: "To look carefully inside something to find an object.",
+      contextExample: "Elle a fouillé dans son sac.",
+      synonyme: "chercher"
+    },
+    {
+      mot: "poche",
+      definition: "A small part of clothing or a bag used to carry things.",
+      contextExample: "Il était dans une petite poche de mon sac.",
+      synonyme: "compartiment"
+    },
+    {
+      mot: "inquiet",
+      definition: "Worried because something may be wrong or missing.",
+      contextExample: "Elle a commencé à devenir inquiète.",
+      synonyme: "préoccupé"
+    },
+    {
+      mot: "réfléchir",
+      definition: "To think carefully before answering or making a decision.",
+      contextExample: "La femme a réfléchi.",
+      synonyme: "penser"
+    },
+    {
+      mot: "organiser",
+      definition: "To arrange things in a clear and practical way.",
+      contextExample: "Je crois que je dois mieux organiser mon sac.",
+      synonyme: "arranger"
+    },
+    {
+      mot: "enquête",
+      definition: "A search or investigation to discover what happened or find something.",
+      contextExample: "Au moins, aujourd’hui, j’ai vendu des croissants et j’ai fait une enquête.",
+      synonyme: "investigation"
+    },
+    {
+      mot: "oublier",
+      definition: "To leave something somewhere because you do not remember to take it.",
+      contextExample: "Quand un client oublie quelque chose dans la boulangerie, Karim regarde toujours autour de lui.",
+      synonyme: "négliger"
+    },
+    {
+      mot: "retrouver",
+      definition: "To find someone or something again after losing it.",
+      contextExample: "Je l’ai retrouvé !",
+      synonyme: "récupérer"
+    },
+    {
+      mot: "vérifier",
+      definition: "To look at something carefully to make sure that it is correct or present.",
+      contextExample: "Mais surtout, il vérifie les sacs.",
+      synonyme: "contrôler"
+    },
+    {
+      mot: "valeur",
+      definition: "The importance or worth that something has.",
+      contextExample: "Parce qu’après cette histoire, il a compris une chose.",
+      synonyme: "importance"
+    },
+    {
+      mot: "devant",
+      definition: "In a position that is directly in front of someone or something.",
+      contextExample: "Parfois, ce qu’on cherche est juste devant nous.",
+      synonyme: "en face"
+    }
+  ],
+  txt: `Le mauvais téléphone
 
 Depuis quelques mois, Karim travaillait dans une petite boulangerie près de chez lui. Il commençait tôt le matin et connaissait presque tous les clients.
 
@@ -2660,132 +2660,132 @@ Mais surtout, il vérifie les sacs.
 Parce qu’après cette histoire, il a compris une chose :
 
 parfois, ce qu’on cherche est juste devant nous.`
-     },{
-      id: 12,
-      date: 12,
-      wordef: [
-  {
-    mot: "station",
-    definition: "A place where a bus stops so passengers can get on or off.",
-    contextExample: "Il montait toujours à la même station.",
-    synonyme: "arrêt"
-  },
-  {
-    mot: "passager",
-    definition: "A person who travels in a bus, train, plane, or other vehicle.",
-    contextExample: "Il connaissait même certains passagers.",
-    synonyme: "voyageur"
-  },
-  {
-    mot: "trajet",
-    definition: "The journey from one place to another.",
-    contextExample: "Il a presque dormi pendant tout le trajet.",
-    synonyme: "voyage"
-  },
-  {
-    mot: "fatigué",
-    definition: "Having little energy and needing to rest or sleep.",
-    contextExample: "Yassine était particulièrement fatigué.",
-    synonyme: "épuisé"
-  },
-  {
-    mot: "habituel",
-    definition: "Something that happens regularly or is done in the usual way.",
-    contextExample: "Il s’est assis à sa place habituelle.",
-    synonyme: "ordinaire"
-  },
-  {
-    mot: "rapidement",
-    definition: "In a quick way, without taking much time.",
-    contextExample: "Il a pris le sac qui était à côté de lui et est descendu rapidement.",
-    synonyme: "vite"
-  },
-  {
-    mot: "immédiatement",
-    definition: "At once, without waiting.",
-    contextExample: "Il a immédiatement compris qu’il y avait un problème.",
-    synonyme: "aussitôt"
-  },
-  {
-    mot: "affaire",
-    definition: "An object or personal thing that belongs to someone.",
-    contextExample: "Son ordinateur était là et tout était à sa place.",
-    synonyme: "objet"
-  },
-  {
-    mot: "trousse",
-    definition: "A small bag used to keep things such as pens or personal objects.",
-    contextExample: "Il y avait des vêtements, un livre, une petite trousse et un sandwich.",
-    synonyme: "pochette"
-  },
-  {
-    mot: "hésiter",
-    definition: "To be unsure about what to say or do.",
-    contextExample: "Yassine a hésité.",
-    synonyme: "douter"
-  },
-  {
-    mot: "voler",
-    definition: "To take something that belongs to another person without permission.",
-    contextExample: "Tu as volé un sac maintenant ?",
-    synonyme: "dérober"
-  },
-  {
-    mot: "erreur",
-    definition: "Something that is incorrect or something done by mistake.",
-    contextExample: "C’était une erreur !",
-    synonyme: "faute"
-  },
-  {
-    mot: "terminus",
-    definition: "The final stop of a bus, train, or other transport service.",
-    contextExample: "Le bus précédent est déjà arrivé au terminus ?",
-    synonyme: "destination"
-  },
-  {
-    mot: "soupirer",
-    definition: "To breathe out slowly, often because of tiredness, worry, or disappointment.",
-    contextExample: "Il a soupiré.",
-    synonyme: "souffler"
-  },
-  {
-    mot: "disparaître",
-    definition: "To stop being visible or to no longer be somewhere.",
-    contextExample: "Si la dame a vu que son sac avait disparu.",
-    synonyme: "s’évanouir"
-  },
-  {
-    mot: "retrouver",
-    definition: "To find someone or something again after losing it.",
-    contextExample: "Je ne vais jamais la retrouver.",
-    synonyme: "récupérer"
-  },
-  {
-    mot: "objet trouvé",
-    definition: "An object that someone has lost and another person has found.",
-    contextExample: "Il pouvait déposer le sac au bureau des objets trouvés.",
-    synonyme: "objet perdu"
-  },
-  {
-    mot: "portefeuille",
-    definition: "A small case used for carrying money and cards.",
-    contextExample: "Il a trouvé un petit portefeuille avec une carte.",
-    synonyme: "porte-monnaie"
-  },
-  {
-    mot: "tenté",
-    definition: "Having the desire to do something, especially something you should not do.",
-    contextExample: "Non, mais j’ai été tenté.",
-    synonyme: "attiré"
-  },
-  {
-    mot: "habitude",
-    definition: "Something that a person does regularly and almost automatically.",
-    contextExample: "C’est une bonne habitude.",
-    synonyme: "coutume"
-  }
-],
-      txt: `Le sac qui n’était pas à lui
+}, {
+  id: 12,
+  date: 12,
+  wordef: [
+    {
+      mot: "station",
+      definition: "A place where a bus stops so passengers can get on or off.",
+      contextExample: "Il montait toujours à la même station.",
+      synonyme: "arrêt"
+    },
+    {
+      mot: "passager",
+      definition: "A person who travels in a bus, train, plane, or other vehicle.",
+      contextExample: "Il connaissait même certains passagers.",
+      synonyme: "voyageur"
+    },
+    {
+      mot: "trajet",
+      definition: "The journey from one place to another.",
+      contextExample: "Il a presque dormi pendant tout le trajet.",
+      synonyme: "voyage"
+    },
+    {
+      mot: "fatigué",
+      definition: "Having little energy and needing to rest or sleep.",
+      contextExample: "Yassine était particulièrement fatigué.",
+      synonyme: "épuisé"
+    },
+    {
+      mot: "habituel",
+      definition: "Something that happens regularly or is done in the usual way.",
+      contextExample: "Il s’est assis à sa place habituelle.",
+      synonyme: "ordinaire"
+    },
+    {
+      mot: "rapidement",
+      definition: "In a quick way, without taking much time.",
+      contextExample: "Il a pris le sac qui était à côté de lui et est descendu rapidement.",
+      synonyme: "vite"
+    },
+    {
+      mot: "immédiatement",
+      definition: "At once, without waiting.",
+      contextExample: "Il a immédiatement compris qu’il y avait un problème.",
+      synonyme: "aussitôt"
+    },
+    {
+      mot: "affaire",
+      definition: "An object or personal thing that belongs to someone.",
+      contextExample: "Son ordinateur était là et tout était à sa place.",
+      synonyme: "objet"
+    },
+    {
+      mot: "trousse",
+      definition: "A small bag used to keep things such as pens or personal objects.",
+      contextExample: "Il y avait des vêtements, un livre, une petite trousse et un sandwich.",
+      synonyme: "pochette"
+    },
+    {
+      mot: "hésiter",
+      definition: "To be unsure about what to say or do.",
+      contextExample: "Yassine a hésité.",
+      synonyme: "douter"
+    },
+    {
+      mot: "voler",
+      definition: "To take something that belongs to another person without permission.",
+      contextExample: "Tu as volé un sac maintenant ?",
+      synonyme: "dérober"
+    },
+    {
+      mot: "erreur",
+      definition: "Something that is incorrect or something done by mistake.",
+      contextExample: "C’était une erreur !",
+      synonyme: "faute"
+    },
+    {
+      mot: "terminus",
+      definition: "The final stop of a bus, train, or other transport service.",
+      contextExample: "Le bus précédent est déjà arrivé au terminus ?",
+      synonyme: "destination"
+    },
+    {
+      mot: "soupirer",
+      definition: "To breathe out slowly, often because of tiredness, worry, or disappointment.",
+      contextExample: "Il a soupiré.",
+      synonyme: "souffler"
+    },
+    {
+      mot: "disparaître",
+      definition: "To stop being visible or to no longer be somewhere.",
+      contextExample: "Si la dame a vu que son sac avait disparu.",
+      synonyme: "s’évanouir"
+    },
+    {
+      mot: "retrouver",
+      definition: "To find someone or something again after losing it.",
+      contextExample: "Je ne vais jamais la retrouver.",
+      synonyme: "récupérer"
+    },
+    {
+      mot: "objet trouvé",
+      definition: "An object that someone has lost and another person has found.",
+      contextExample: "Il pouvait déposer le sac au bureau des objets trouvés.",
+      synonyme: "objet perdu"
+    },
+    {
+      mot: "portefeuille",
+      definition: "A small case used for carrying money and cards.",
+      contextExample: "Il a trouvé un petit portefeuille avec une carte.",
+      synonyme: "porte-monnaie"
+    },
+    {
+      mot: "tenté",
+      definition: "Having the desire to do something, especially something you should not do.",
+      contextExample: "Non, mais j’ai été tenté.",
+      synonyme: "attiré"
+    },
+    {
+      mot: "habitude",
+      definition: "Something that a person does regularly and almost automatically.",
+      contextExample: "C’est une bonne habitude.",
+      synonyme: "coutume"
+    }
+  ],
+  txt: `Le sac qui n’était pas à lui
 
 Depuis quelques semaines, Yassine prenait le même bus chaque matin pour aller travailler. Il montait toujours à la même station, s’asseyait près de la fenêtre et mettait ses écouteurs.
 
@@ -3044,132 +3044,132 @@ Parce qu’il a compris qu’une petite erreur peut facilement créer une grande
 Et surtout, il a appris une chose importante :
 
 quand deux sacs se ressemblent, il vaut mieux vérifier avant de partir.`
-     },{
-      id: 13,
-      date: 13,
-wordef: [
-  {
-    mot: "anniversaire",
-    definition: "The day when someone celebrates the date they were born.",
-    contextExample: "Samir voulait préparer un gâteau pour l’anniversaire de sa sœur.",
-    synonyme: "fête"
-  },
-  {
-    mot: "doué",
-    definition: "Naturally good at doing something.",
-    contextExample: "Il n’était pas vraiment doué en cuisine.",
-    synonyme: "talentueux"
-  },
-  {
-    mot: "supermarché",
-    definition: "A large shop where people buy food and other everyday products.",
-    contextExample: "Il est allé au supermarché et a acheté tout ce dont il avait besoin.",
-    synonyme: "grande surface"
-  },
-  {
-    mot: "ingrédient",
-    definition: "One of the foods used to prepare a dish or recipe.",
-    contextExample: "Il a posé tous les ingrédients sur la table.",
-    synonyme: "composant"
-  },
-  {
-    mot: "farine",
-    definition: "A white powder made from grains and used to make bread, cakes, and other foods.",
-    contextExample: "Il a ajouté le sucre, la farine et le beurre.",
-    synonyme: "poudre de blé"
-  },
-  {
-    mot: "recette",
-    definition: "Instructions that explain how to prepare a particular dish.",
-    contextExample: "Il a regardé une recette sur son téléphone.",
-    synonyme: "préparation"
-  },
-  {
-    mot: "casser",
-    definition: "To break something into pieces or open it by breaking its shell.",
-    contextExample: "Il a commencé par casser les œufs.",
-    synonyme: "briser"
-  },
-  {
-    mot: "quantité",
-    definition: "The amount of something that you need or have.",
-    contextExample: "Il vérifie toujours les quantités.",
-    synonyme: "dose"
-  },
-  {
-    mot: "pâte",
-    definition: "A soft mixture used to make bread, cakes, or other foods.",
-    contextExample: "Après quelques minutes, la pâte était prête.",
-    synonyme: "mélange"
-  },
-  {
-    mot: "moule",
-    definition: "A container with a particular shape used for cooking or baking food.",
-    contextExample: "Il a versé la pâte dans un moule.",
-    synonyme: "récipient"
-  },
-  {
-    mot: "four",
-    definition: "A kitchen appliance used to cook or bake food.",
-    contextExample: "Samir a mis le gâteau dans le four.",
-    synonyme: "appareil de cuisson"
-  },
-  {
-    mot: "odeur",
-    definition: "The quality of something that you can notice with your nose.",
-    contextExample: "Il a senti une odeur étrange.",
-    synonyme: "parfum"
-  },
-  {
-    mot: "fumée",
-    definition: "The grey or white substance that comes from something burning.",
-    contextExample: "Une petite fumée sortait du four.",
-    synonyme: "vapeur"
-  },
-  {
-    mot: "complètement",
-    definition: "In a total or complete way.",
-    contextExample: "Le gâteau était complètement noir.",
-    synonyme: "entièrement"
-  },
-  {
-    mot: "hésiter",
-    definition: "To pause because you are not sure what to say or do.",
-    contextExample: "Karim a hésité.",
-    synonyme: "douter"
-  },
-  {
-    mot: "surveiller",
-    definition: "To watch something carefully for a period of time.",
-    contextExample: "Ils sont restés dans la cuisine pour surveiller la cuisson.",
-    synonyme: "observer"
-  },
-  {
-    mot: "doré",
-    definition: "Having a light brown or golden color, especially after cooking.",
-    contextExample: "Le gâteau était doré et sentait très bon.",
-    synonyme: "bruni"
-  },
-  {
-    mot: "délicieux",
-    definition: "Having a very pleasant and enjoyable taste.",
-    contextExample: "Ils ont goûté le gâteau. Il était délicieux.",
-    synonyme: "savoureux"
-  },
-  {
-    mot: "magnifique",
-    definition: "Very beautiful or impressive.",
-    contextExample: "Elle a regardé le gâteau et a dit : « Il est magnifique ! »",
-    synonyme: "superbe"
-  },
-  {
-    mot: "expérience",
-    definition: "Something that you do in order to learn, test, or discover something.",
-    contextExample: "C’est le premier gâteau. Une expérience scientifique.",
-    synonyme: "essai"
-  }
-],
-      txt: `Le voisin et le gâteau
+}, {
+  id: 13,
+  date: 13,
+  wordef: [
+    {
+      mot: "anniversaire",
+      definition: "The day when someone celebrates the date they were born.",
+      contextExample: "Samir voulait préparer un gâteau pour l’anniversaire de sa sœur.",
+      synonyme: "fête"
+    },
+    {
+      mot: "doué",
+      definition: "Naturally good at doing something.",
+      contextExample: "Il n’était pas vraiment doué en cuisine.",
+      synonyme: "talentueux"
+    },
+    {
+      mot: "supermarché",
+      definition: "A large shop where people buy food and other everyday products.",
+      contextExample: "Il est allé au supermarché et a acheté tout ce dont il avait besoin.",
+      synonyme: "grande surface"
+    },
+    {
+      mot: "ingrédient",
+      definition: "One of the foods used to prepare a dish or recipe.",
+      contextExample: "Il a posé tous les ingrédients sur la table.",
+      synonyme: "composant"
+    },
+    {
+      mot: "farine",
+      definition: "A white powder made from grains and used to make bread, cakes, and other foods.",
+      contextExample: "Il a ajouté le sucre, la farine et le beurre.",
+      synonyme: "poudre de blé"
+    },
+    {
+      mot: "recette",
+      definition: "Instructions that explain how to prepare a particular dish.",
+      contextExample: "Il a regardé une recette sur son téléphone.",
+      synonyme: "préparation"
+    },
+    {
+      mot: "casser",
+      definition: "To break something into pieces or open it by breaking its shell.",
+      contextExample: "Il a commencé par casser les œufs.",
+      synonyme: "briser"
+    },
+    {
+      mot: "quantité",
+      definition: "The amount of something that you need or have.",
+      contextExample: "Il vérifie toujours les quantités.",
+      synonyme: "dose"
+    },
+    {
+      mot: "pâte",
+      definition: "A soft mixture used to make bread, cakes, or other foods.",
+      contextExample: "Après quelques minutes, la pâte était prête.",
+      synonyme: "mélange"
+    },
+    {
+      mot: "moule",
+      definition: "A container with a particular shape used for cooking or baking food.",
+      contextExample: "Il a versé la pâte dans un moule.",
+      synonyme: "récipient"
+    },
+    {
+      mot: "four",
+      definition: "A kitchen appliance used to cook or bake food.",
+      contextExample: "Samir a mis le gâteau dans le four.",
+      synonyme: "appareil de cuisson"
+    },
+    {
+      mot: "odeur",
+      definition: "The quality of something that you can notice with your nose.",
+      contextExample: "Il a senti une odeur étrange.",
+      synonyme: "parfum"
+    },
+    {
+      mot: "fumée",
+      definition: "The grey or white substance that comes from something burning.",
+      contextExample: "Une petite fumée sortait du four.",
+      synonyme: "vapeur"
+    },
+    {
+      mot: "complètement",
+      definition: "In a total or complete way.",
+      contextExample: "Le gâteau était complètement noir.",
+      synonyme: "entièrement"
+    },
+    {
+      mot: "hésiter",
+      definition: "To pause because you are not sure what to say or do.",
+      contextExample: "Karim a hésité.",
+      synonyme: "douter"
+    },
+    {
+      mot: "surveiller",
+      definition: "To watch something carefully for a period of time.",
+      contextExample: "Ils sont restés dans la cuisine pour surveiller la cuisson.",
+      synonyme: "observer"
+    },
+    {
+      mot: "doré",
+      definition: "Having a light brown or golden color, especially after cooking.",
+      contextExample: "Le gâteau était doré et sentait très bon.",
+      synonyme: "bruni"
+    },
+    {
+      mot: "délicieux",
+      definition: "Having a very pleasant and enjoyable taste.",
+      contextExample: "Ils ont goûté le gâteau. Il était délicieux.",
+      synonyme: "savoureux"
+    },
+    {
+      mot: "magnifique",
+      definition: "Very beautiful or impressive.",
+      contextExample: "Elle a regardé le gâteau et a dit : « Il est magnifique ! »",
+      synonyme: "superbe"
+    },
+    {
+      mot: "expérience",
+      definition: "Something that you do in order to learn, test, or discover something.",
+      contextExample: "C’est le premier gâteau. Une expérience scientifique.",
+      synonyme: "essai"
+    }
+  ],
+  txt: `Le voisin et le gâteau
 
 Depuis quelques jours, Samir voulait préparer un gâteau pour l’anniversaire de sa sœur.
 
@@ -3356,12 +3356,12 @@ Mais avant de commencer une recette, il vérifie toujours les quantités.
 Et surtout, il ne met plus jamais tout le paquet de chocolat dans un gâteau.
 
 Parce qu’en cuisine, quelques grammes peuvent faire une grande différence.`,
-      
-      
-     },{
-      id: 14,
-      date: 14,
-      txt: `Le téléphone dans le frigo
+
+
+}, {
+  id: 14,
+  date: 14,
+  txt: `Le téléphone dans le frigo
 
 Depuis quelques jours, Nadia était très occupée au travail. Elle avait beaucoup de choses à faire et pensait souvent à plusieurs problèmes en même temps.
 
@@ -3578,132 +3578,132 @@ Et surtout, elle vérifie toujours le réfrigérateur avant de fermer la porte.
 Parce qu’avec la fatigue, même les choses les plus simples peuvent devenir très compliquées.
 
 Et parfois, il suffit d’un petit moment d’inattention pour mettre son téléphone à côté des yaourts.`,
-wordef: [
-  {
-    mot: "occupé",
-    definition: "Having a lot of things to do and not having much free time.",
-    contextExample: "Depuis quelques jours, Nadia était très occupée au travail.",
-    synonyme: "débordé"
-  },
-  {
-    mot: "course",
-    definition: "Food or other products bought from a shop or supermarket.",
-    contextExample: "Elle est rentrée chez elle avec deux sacs de courses.",
-    synonyme: "achat"
-  },
-  {
-    mot: "réfrigérateur",
-    definition: "An electrical appliance used to keep food and drinks cold.",
-    contextExample: "Les yaourts dans le réfrigérateur.",
-    synonyme: "frigo"
-  },
-  {
-    mot: "tiroir",
-    definition: "A part of a piece of furniture that you can pull out to put things inside.",
-    contextExample: "Les légumes dans un tiroir.",
-    synonyme: "compartiment"
-  },
-  {
-    mot: "message",
-    definition: "A short piece of information sent to someone by phone or another way.",
-    contextExample: "Puis elle a pris son téléphone pour regarder un message.",
-    synonyme: "note"
-  },
-  {
-    mot: "coussin",
-    definition: "A soft object used on a sofa or chair to make it more comfortable.",
-    contextExample: "Elle a regardé sous les coussins du canapé.",
-    synonyme: "oreiller"
-  },
-  {
-    mot: "se souvenir",
-    definition: "To remember something that happened before.",
-    contextExample: "Elle a essayé de se souvenir de ce qu’elle avait fait depuis son arrivée.",
-    synonyme: "rappeler"
-  },
-  {
-    mot: "arrivée",
-    definition: "The moment when someone reaches a place.",
-    contextExample: "Elle avait posé ses clés depuis son arrivée.",
-    synonyme: "venue"
-  },
-  {
-    mot: "s’arrêter",
-    definition: "To stop moving or stop doing something.",
-    contextExample: "Elle s’est arrêtée.",
-    synonyme: "cesser"
-  },
-  {
-    mot: "éclater de rire",
-    definition: "To suddenly start laughing a lot.",
-    contextExample: "Puis elle a éclaté de rire.",
-    synonyme: "rire"
-  },
-  {
-    mot: "fonctionner",
-    definition: "To work correctly as expected.",
-    contextExample: "Heureusement, il fonctionnait encore.",
-    synonyme: "marcher"
-  },
-  {
-    mot: "effectivement",
-    definition: "In fact; used to confirm that something is true.",
-    contextExample: "Elle avait effectivement dix appels manqués.",
-    synonyme: "réellement"
-  },
-  {
-    mot: "appel manqué",
-    definition: "A phone call that you did not answer.",
-    contextExample: "Elle avait effectivement dix appels manqués.",
-    synonyme: "appel absent"
-  },
-  {
-    mot: "tellement",
-    definition: "To such a great degree or amount.",
-    contextExample: "Sa sœur a commencé à rire tellement fort.",
-    synonyme: "beaucoup"
-  },
-  {
-    mot: "éloigner",
-    definition: "To move something or someone farther away.",
-    contextExample: "Nadia a dû éloigner le téléphone de son oreille.",
-    synonyme: "écarter"
-  },
-  {
-    mot: "collègue",
-    definition: "A person who works with you.",
-    contextExample: "Nadia a raconté l’histoire à ses collègues.",
-    synonyme: "compagnon de travail"
-  },
-  {
-    mot: "inverser",
-    definition: "To put two things in the opposite order or position.",
-    contextExample: "Elle avait simplement inversé les deux objets.",
-    synonyme: "échanger"
-  },
-  {
-    mot: "inattention",
-    definition: "A moment when you are not paying enough attention.",
-    contextExample: "Il suffit d’un petit moment d’inattention.",
-    synonyme: "distraction"
-  },
-  {
-    mot: "fatigue",
-    definition: "A feeling of having little energy and needing to rest.",
-    contextExample: "Avec la fatigue, même les choses les plus simples peuvent devenir compliquées.",
-    synonyme: "épuisement"
-  },
-  {
-    mot: "compliqué",
-    definition: "Difficult to understand, do, or manage.",
-    contextExample: "Avec la fatigue, même les choses les plus simples peuvent devenir très compliquées.",
-    synonyme: "difficile"
-  }
-]
-     },{
-      id: 15,
-      date: 15,
-      txt: `Le mauvais rendez-vous
+  wordef: [
+    {
+      mot: "occupé",
+      definition: "Having a lot of things to do and not having much free time.",
+      contextExample: "Depuis quelques jours, Nadia était très occupée au travail.",
+      synonyme: "débordé"
+    },
+    {
+      mot: "course",
+      definition: "Food or other products bought from a shop or supermarket.",
+      contextExample: "Elle est rentrée chez elle avec deux sacs de courses.",
+      synonyme: "achat"
+    },
+    {
+      mot: "réfrigérateur",
+      definition: "An electrical appliance used to keep food and drinks cold.",
+      contextExample: "Les yaourts dans le réfrigérateur.",
+      synonyme: "frigo"
+    },
+    {
+      mot: "tiroir",
+      definition: "A part of a piece of furniture that you can pull out to put things inside.",
+      contextExample: "Les légumes dans un tiroir.",
+      synonyme: "compartiment"
+    },
+    {
+      mot: "message",
+      definition: "A short piece of information sent to someone by phone or another way.",
+      contextExample: "Puis elle a pris son téléphone pour regarder un message.",
+      synonyme: "note"
+    },
+    {
+      mot: "coussin",
+      definition: "A soft object used on a sofa or chair to make it more comfortable.",
+      contextExample: "Elle a regardé sous les coussins du canapé.",
+      synonyme: "oreiller"
+    },
+    {
+      mot: "se souvenir",
+      definition: "To remember something that happened before.",
+      contextExample: "Elle a essayé de se souvenir de ce qu’elle avait fait depuis son arrivée.",
+      synonyme: "rappeler"
+    },
+    {
+      mot: "arrivée",
+      definition: "The moment when someone reaches a place.",
+      contextExample: "Elle avait posé ses clés depuis son arrivée.",
+      synonyme: "venue"
+    },
+    {
+      mot: "s’arrêter",
+      definition: "To stop moving or stop doing something.",
+      contextExample: "Elle s’est arrêtée.",
+      synonyme: "cesser"
+    },
+    {
+      mot: "éclater de rire",
+      definition: "To suddenly start laughing a lot.",
+      contextExample: "Puis elle a éclaté de rire.",
+      synonyme: "rire"
+    },
+    {
+      mot: "fonctionner",
+      definition: "To work correctly as expected.",
+      contextExample: "Heureusement, il fonctionnait encore.",
+      synonyme: "marcher"
+    },
+    {
+      mot: "effectivement",
+      definition: "In fact; used to confirm that something is true.",
+      contextExample: "Elle avait effectivement dix appels manqués.",
+      synonyme: "réellement"
+    },
+    {
+      mot: "appel manqué",
+      definition: "A phone call that you did not answer.",
+      contextExample: "Elle avait effectivement dix appels manqués.",
+      synonyme: "appel absent"
+    },
+    {
+      mot: "tellement",
+      definition: "To such a great degree or amount.",
+      contextExample: "Sa sœur a commencé à rire tellement fort.",
+      synonyme: "beaucoup"
+    },
+    {
+      mot: "éloigner",
+      definition: "To move something or someone farther away.",
+      contextExample: "Nadia a dû éloigner le téléphone de son oreille.",
+      synonyme: "écarter"
+    },
+    {
+      mot: "collègue",
+      definition: "A person who works with you.",
+      contextExample: "Nadia a raconté l’histoire à ses collègues.",
+      synonyme: "compagnon de travail"
+    },
+    {
+      mot: "inverser",
+      definition: "To put two things in the opposite order or position.",
+      contextExample: "Elle avait simplement inversé les deux objets.",
+      synonyme: "échanger"
+    },
+    {
+      mot: "inattention",
+      definition: "A moment when you are not paying enough attention.",
+      contextExample: "Il suffit d’un petit moment d’inattention.",
+      synonyme: "distraction"
+    },
+    {
+      mot: "fatigue",
+      definition: "A feeling of having little energy and needing to rest.",
+      contextExample: "Avec la fatigue, même les choses les plus simples peuvent devenir compliquées.",
+      synonyme: "épuisement"
+    },
+    {
+      mot: "compliqué",
+      definition: "Difficult to understand, do, or manage.",
+      contextExample: "Avec la fatigue, même les choses les plus simples peuvent devenir très compliquées.",
+      synonyme: "difficile"
+    }
+  ]
+}, {
+  id: 15,
+  date: 15,
+  txt: `Le mauvais rendez-vous
 
 Depuis plusieurs jours, Thomas attendait avec impatience le samedi.
 
@@ -3944,133 +3944,133 @@ Depuis ce jour, il fait toujours très attention avant de reconnaître quelqu’
 Parce qu’une veste rouge peut sembler être un détail sans importance.
 
 Mais parfois, un petit détail peut complètement changer une rencontre.`,
-wordef: [
-  {
-    mot: "impatience",
-    definition: "A strong feeling of wanting something to happen soon.",
-    contextExample: "Depuis plusieurs jours, Thomas attendait avec impatience le samedi.",
-    synonyme: "hâte"
-  },
-  {
-    mot: "prévoir",
-    definition: "To decide or plan to do something in the future.",
-    contextExample: "Il avait prévu de rencontrer une ancienne amie.",
-    synonyme: "planifier"
-  },
-  {
-    mot: "ancienne",
-    definition: "Someone or something that existed or was known a long time ago.",
-    contextExample: "Il avait prévu de rencontrer une ancienne amie.",
-    synonyme: "d’autrefois"
-  },
-  {
-    mot: "rendez-vous",
-    definition: "An arranged meeting with someone at a particular time and place.",
-    contextExample: "Ils avaient décidé de prendre un café dans un petit restaurant du centre-ville.",
-    synonyme: "rencontre"
-  },
-  {
-    mot: "tranquillement",
-    definition: "In a calm and relaxed way, without rushing.",
-    contextExample: "Le samedi après-midi, Thomas s’est préparé tranquillement.",
-    synonyme: "calmement"
-  },
-  {
-    mot: "apercevoir",
-    definition: "To see someone or something for a short moment or from a distance.",
-    contextExample: "Puis il a aperçu une femme avec une veste rouge.",
-    synonyme: "voir"
-  },
-  {
-    mot: "confus",
-    definition: "Unable to understand clearly what is happening.",
-    contextExample: "La femme semblait un peu confuse.",
-    synonyme: "perdu"
-  },
-  {
-    mot: "hésiter",
-    definition: "To pause because you are not sure what to say or do.",
-    contextExample: "La femme a hésité.",
-    synonyme: "douter"
-  },
-  {
-    mot: "étrange",
-    definition: "Unusual or different in a way that seems surprising.",
-    contextExample: "Elle a regardé Thomas avec un air étrange.",
-    synonyme: "bizarre"
-  },
-  {
-    mot: "apparemment",
-    definition: "According to what you can see or understand.",
-    contextExample: "Apparemment, je ne suis pas la seule femme avec une veste rouge aujourd’hui.",
-    synonyme: "visiblement"
-  },
-  {
-    mot: "apercevoir",
-    definition: "To notice or see someone or something briefly.",
-    contextExample: "Il a aperçu une femme avec une veste rouge.",
-    synonyme: "remarquer"
-  },
-  {
-    mot: "s’approcher",
-    definition: "To move closer to someone or something.",
-    contextExample: "Thomas s’est approché.",
-    synonyme: "avancer"
-  },
-  {
-    mot: "confondre",
-    definition: "To think that one person or thing is another because they look similar.",
-    contextExample: "Pour être sûr que personne ne me confonde avec quelqu’un d’autre.",
-    synonyme: "mélanger"
-  },
-  {
-    mot: "continuer",
-    definition: "To keep doing something or keep moving without stopping.",
-    contextExample: "Claire a continué son chemin.",
-    synonyme: "poursuivre"
-  },
-  {
-    mot: "décidément",
-    definition: "Used to express surprise about something that keeps happening.",
-    contextExample: "Décidément, aujourd’hui, nous n’arrêtons pas de nous rencontrer.",
-    synonyme: "vraiment"
-  },
-  {
-    mot: "reconnaître",
-    definition: "To know who someone is because you have seen or met them before.",
-    contextExample: "Il fait toujours très attention avant de reconnaître quelqu’un.",
-    synonyme: "identifier"
-  },
-  {
-    mot: "rencontre",
-    definition: "A situation in which you meet someone, often unexpectedly.",
-    contextExample: "Un petit détail peut complètement changer une rencontre.",
-    synonyme: "réunion"
-  },
-  {
-    mot: "détail",
-    definition: "A small part or piece of information about something.",
-    contextExample: "Une veste rouge peut sembler être un détail sans importance.",
-    synonyme: "élément"
-  },
-  {
-    mot: "importance",
-    definition: "The quality of being important or having a significant effect.",
-    contextExample: "Une veste rouge peut sembler être un détail sans importance.",
-    synonyme: "valeur"
-  },
-  {
-    mot: "complètement",
-    definition: "In a total or complete way.",
-    contextExample: "Un petit détail peut complètement changer une rencontre.",
-    synonyme: "entièrement"
-  }
-]
+  wordef: [
+    {
+      mot: "impatience",
+      definition: "A strong feeling of wanting something to happen soon.",
+      contextExample: "Depuis plusieurs jours, Thomas attendait avec impatience le samedi.",
+      synonyme: "hâte"
+    },
+    {
+      mot: "prévoir",
+      definition: "To decide or plan to do something in the future.",
+      contextExample: "Il avait prévu de rencontrer une ancienne amie.",
+      synonyme: "planifier"
+    },
+    {
+      mot: "ancienne",
+      definition: "Someone or something that existed or was known a long time ago.",
+      contextExample: "Il avait prévu de rencontrer une ancienne amie.",
+      synonyme: "d’autrefois"
+    },
+    {
+      mot: "rendez-vous",
+      definition: "An arranged meeting with someone at a particular time and place.",
+      contextExample: "Ils avaient décidé de prendre un café dans un petit restaurant du centre-ville.",
+      synonyme: "rencontre"
+    },
+    {
+      mot: "tranquillement",
+      definition: "In a calm and relaxed way, without rushing.",
+      contextExample: "Le samedi après-midi, Thomas s’est préparé tranquillement.",
+      synonyme: "calmement"
+    },
+    {
+      mot: "apercevoir",
+      definition: "To see someone or something for a short moment or from a distance.",
+      contextExample: "Puis il a aperçu une femme avec une veste rouge.",
+      synonyme: "voir"
+    },
+    {
+      mot: "confus",
+      definition: "Unable to understand clearly what is happening.",
+      contextExample: "La femme semblait un peu confuse.",
+      synonyme: "perdu"
+    },
+    {
+      mot: "hésiter",
+      definition: "To pause because you are not sure what to say or do.",
+      contextExample: "La femme a hésité.",
+      synonyme: "douter"
+    },
+    {
+      mot: "étrange",
+      definition: "Unusual or different in a way that seems surprising.",
+      contextExample: "Elle a regardé Thomas avec un air étrange.",
+      synonyme: "bizarre"
+    },
+    {
+      mot: "apparemment",
+      definition: "According to what you can see or understand.",
+      contextExample: "Apparemment, je ne suis pas la seule femme avec une veste rouge aujourd’hui.",
+      synonyme: "visiblement"
+    },
+    {
+      mot: "apercevoir",
+      definition: "To notice or see someone or something briefly.",
+      contextExample: "Il a aperçu une femme avec une veste rouge.",
+      synonyme: "remarquer"
+    },
+    {
+      mot: "s’approcher",
+      definition: "To move closer to someone or something.",
+      contextExample: "Thomas s’est approché.",
+      synonyme: "avancer"
+    },
+    {
+      mot: "confondre",
+      definition: "To think that one person or thing is another because they look similar.",
+      contextExample: "Pour être sûr que personne ne me confonde avec quelqu’un d’autre.",
+      synonyme: "mélanger"
+    },
+    {
+      mot: "continuer",
+      definition: "To keep doing something or keep moving without stopping.",
+      contextExample: "Claire a continué son chemin.",
+      synonyme: "poursuivre"
+    },
+    {
+      mot: "décidément",
+      definition: "Used to express surprise about something that keeps happening.",
+      contextExample: "Décidément, aujourd’hui, nous n’arrêtons pas de nous rencontrer.",
+      synonyme: "vraiment"
+    },
+    {
+      mot: "reconnaître",
+      definition: "To know who someone is because you have seen or met them before.",
+      contextExample: "Il fait toujours très attention avant de reconnaître quelqu’un.",
+      synonyme: "identifier"
+    },
+    {
+      mot: "rencontre",
+      definition: "A situation in which you meet someone, often unexpectedly.",
+      contextExample: "Un petit détail peut complètement changer une rencontre.",
+      synonyme: "réunion"
+    },
+    {
+      mot: "détail",
+      definition: "A small part or piece of information about something.",
+      contextExample: "Une veste rouge peut sembler être un détail sans importance.",
+      synonyme: "élément"
+    },
+    {
+      mot: "importance",
+      definition: "The quality of being important or having a significant effect.",
+      contextExample: "Une veste rouge peut sembler être un détail sans importance.",
+      synonyme: "valeur"
+    },
+    {
+      mot: "complètement",
+      definition: "In a total or complete way.",
+      contextExample: "Un petit détail peut complètement changer une rencontre.",
+      synonyme: "entièrement"
+    }
+  ]
 
-     },{
-      id: 16,
-      date: 16,
-      txt: `Le chien qui prenait le bus
+}, {
+  id: 16,
+  date: 16,
+  txt: `Le chien qui prenait le bus
 
 Depuis plusieurs semaines, les habitants d’un petit quartier remarquaient quelque chose d’étrange.
 
@@ -4275,132 +4275,132 @@ Quant aux habitants du quartier, ils parlent encore de cette histoire.
 Parce qu’ils ont découvert quelque chose d’assez incroyable :
 
 même un chien peut avoir ses petites habitudes… surtout quand il y a des biscuits à la fin du trajet.`,
-wordef: [
-  {
-    mot: "habitants",
-    definition: "People who live in a particular place.",
-    contextExample: "Les habitants d’un petit quartier remarquaient quelque chose d’étrange.",
-    synonyme: "résidents"
-  },
-  {
-    mot: "remarquer",
-    definition: "To notice or see something that attracts your attention.",
-    contextExample: "Les habitants remarquaient quelque chose d’étrange.",
-    synonyme: "observer"
-  },
-  {
-    mot: "étrange",
-    definition: "Unusual or surprising because it is different from what is normal.",
-    contextExample: "Les habitants remarquaient quelque chose d’étrange.",
-    synonyme: "bizarre"
-  },
-  {
-    mot: "propriétaire",
-    definition: "A person who owns something or an animal.",
-    contextExample: "Les gens pensaient simplement qu’il attendait son propriétaire.",
-    synonyme: "maître"
-  },
-  {
-    mot: "panneau",
-    definition: "A sign that gives information or shows something in a public place.",
-    contextExample: "Le chien s’asseyait près du panneau et attendait tranquillement.",
-    synonyme: "signal"
-  },
-  {
-    mot: "passager",
-    definition: "A person who travels in a bus, train, plane, or other vehicle.",
-    contextExample: "Le chien a attendu que les passagers montent.",
-    synonyme: "voyageur"
-  },
-  {
-    mot: "déranger",
-    definition: "To disturb someone or cause a problem for them.",
-    contextExample: "Il ne faisait aucun bruit et ne dérangeait personne.",
-    synonyme: "gêner"
-  },
-  {
-    mot: "disparaître",
-    definition: "To go away or stop being visible.",
-    contextExample: "Puis il a marché dans une rue et a disparu.",
-    synonyme: "partir"
-  },
-  {
-    mot: "quartier",
-    definition: "A part of a town or city where people live.",
-    contextExample: "Les habitants d’un petit quartier remarquaient quelque chose d’étrange.",
-    synonyme: "secteur"
-  },
-  {
-    mot: "remuer",
-    definition: "To move something, especially a part of the body.",
-    contextExample: "Le chien a remué la queue.",
-    synonyme: "bouger"
-  },
-  {
-    mot: "traverser",
-    definition: "To go from one side of a place to the other.",
-    contextExample: "Le chien a traversé la rue.",
-    synonyme: "passer"
-  },
-  {
-    mot: "boulangerie",
-    definition: "A shop where people buy bread, pastries, and other baked foods.",
-    contextExample: "Le chien s’est arrêté devant une petite boulangerie.",
-    synonyme: "commerce"
-  },
-  {
-    mot: "régulièrement",
-    definition: "In a repeated or usual way, at regular times.",
-    contextExample: "Depuis ce jour, le chien venait régulièrement devant le magasin.",
-    synonyme: "souvent"
-  },
-  {
-    mot: "habitude",
-    definition: "Something that a person or animal does regularly.",
-    contextExample: "Le chien avait découvert une nouvelle habitude.",
-    synonyme: "routine"
-  },
-  {
-    mot: "assiette",
-    definition: "A flat dish used for serving or eating food.",
-    contextExample: "La femme lui a montré une petite assiette.",
-    synonyme: "plat"
-  },
-  {
-    mot: "aboyer",
-    definition: "To make the typical sound of a dog.",
-    contextExample: "À ce moment-là, le chien a commencé à aboyer.",
-    synonyme: "japper"
-  },
-  {
-    mot: "boulangère",
-    definition: "A woman who works in or owns a bakery.",
-    contextExample: "La boulangère lui donnait toujours un petit biscuit.",
-    synonyme: "vendeuse"
-  },
-  {
-    mot: "secouer",
-    definition: "To move something from one side to another, often quickly.",
-    contextExample: "La boulangère a secoué la tête.",
-    synonyme: "agiter"
-  },
-  {
-    mot: "s’inquiéter",
-    definition: "To feel worried about someone or something.",
-    contextExample: "Ne vous inquiétez pas. Il est très calme.",
-    synonyme: "se préoccuper"
-  },
-  {
-    mot: "incroyable",
-    definition: "Very surprising or difficult to believe.",
-    contextExample: "L’étudiant n’arrivait pas à le croire. C’était incroyable.",
-    synonyme: "étonnant"
-  }
-]
-     },{
-      id: 17,
-      date: 17,
-      txt: `La valise qui n’était pas la sienne
+  wordef: [
+    {
+      mot: "habitants",
+      definition: "People who live in a particular place.",
+      contextExample: "Les habitants d’un petit quartier remarquaient quelque chose d’étrange.",
+      synonyme: "résidents"
+    },
+    {
+      mot: "remarquer",
+      definition: "To notice or see something that attracts your attention.",
+      contextExample: "Les habitants remarquaient quelque chose d’étrange.",
+      synonyme: "observer"
+    },
+    {
+      mot: "étrange",
+      definition: "Unusual or surprising because it is different from what is normal.",
+      contextExample: "Les habitants remarquaient quelque chose d’étrange.",
+      synonyme: "bizarre"
+    },
+    {
+      mot: "propriétaire",
+      definition: "A person who owns something or an animal.",
+      contextExample: "Les gens pensaient simplement qu’il attendait son propriétaire.",
+      synonyme: "maître"
+    },
+    {
+      mot: "panneau",
+      definition: "A sign that gives information or shows something in a public place.",
+      contextExample: "Le chien s’asseyait près du panneau et attendait tranquillement.",
+      synonyme: "signal"
+    },
+    {
+      mot: "passager",
+      definition: "A person who travels in a bus, train, plane, or other vehicle.",
+      contextExample: "Le chien a attendu que les passagers montent.",
+      synonyme: "voyageur"
+    },
+    {
+      mot: "déranger",
+      definition: "To disturb someone or cause a problem for them.",
+      contextExample: "Il ne faisait aucun bruit et ne dérangeait personne.",
+      synonyme: "gêner"
+    },
+    {
+      mot: "disparaître",
+      definition: "To go away or stop being visible.",
+      contextExample: "Puis il a marché dans une rue et a disparu.",
+      synonyme: "partir"
+    },
+    {
+      mot: "quartier",
+      definition: "A part of a town or city where people live.",
+      contextExample: "Les habitants d’un petit quartier remarquaient quelque chose d’étrange.",
+      synonyme: "secteur"
+    },
+    {
+      mot: "remuer",
+      definition: "To move something, especially a part of the body.",
+      contextExample: "Le chien a remué la queue.",
+      synonyme: "bouger"
+    },
+    {
+      mot: "traverser",
+      definition: "To go from one side of a place to the other.",
+      contextExample: "Le chien a traversé la rue.",
+      synonyme: "passer"
+    },
+    {
+      mot: "boulangerie",
+      definition: "A shop where people buy bread, pastries, and other baked foods.",
+      contextExample: "Le chien s’est arrêté devant une petite boulangerie.",
+      synonyme: "commerce"
+    },
+    {
+      mot: "régulièrement",
+      definition: "In a repeated or usual way, at regular times.",
+      contextExample: "Depuis ce jour, le chien venait régulièrement devant le magasin.",
+      synonyme: "souvent"
+    },
+    {
+      mot: "habitude",
+      definition: "Something that a person or animal does regularly.",
+      contextExample: "Le chien avait découvert une nouvelle habitude.",
+      synonyme: "routine"
+    },
+    {
+      mot: "assiette",
+      definition: "A flat dish used for serving or eating food.",
+      contextExample: "La femme lui a montré une petite assiette.",
+      synonyme: "plat"
+    },
+    {
+      mot: "aboyer",
+      definition: "To make the typical sound of a dog.",
+      contextExample: "À ce moment-là, le chien a commencé à aboyer.",
+      synonyme: "japper"
+    },
+    {
+      mot: "boulangère",
+      definition: "A woman who works in or owns a bakery.",
+      contextExample: "La boulangère lui donnait toujours un petit biscuit.",
+      synonyme: "vendeuse"
+    },
+    {
+      mot: "secouer",
+      definition: "To move something from one side to another, often quickly.",
+      contextExample: "La boulangère a secoué la tête.",
+      synonyme: "agiter"
+    },
+    {
+      mot: "s’inquiéter",
+      definition: "To feel worried about someone or something.",
+      contextExample: "Ne vous inquiétez pas. Il est très calme.",
+      synonyme: "se préoccuper"
+    },
+    {
+      mot: "incroyable",
+      definition: "Very surprising or difficult to believe.",
+      contextExample: "L’étudiant n’arrivait pas à le croire. C’était incroyable.",
+      synonyme: "étonnant"
+    }
+  ]
+}, {
+  id: 17,
+  date: 17,
+  txt: `La valise qui n’était pas la sienne
 
 Un vendredi soir, Lina devait prendre le train pour aller passer quelques jours chez sa tante.
 
@@ -4675,132 +4675,132 @@ la couleur de la valise et surtout le nom sur l’étiquette.
 Parce qu’une valise peut ressembler exactement à une autre.
 
 Mais à l’intérieur, l’histoire est souvent complètement différente.`,
-wordef: [
-  {
-    mot: "valise",
-    definition: "A large bag used to carry clothes and personal things when traveling.",
-    contextExample: "Elle avait préparé sa valise la veille.",
-    synonyme: "bagage"
-  },
-  {
-    mot: "trousse",
-    definition: "A small bag used to keep personal objects or other small things.",
-    contextExample: "Elle avait mis une paire de chaussures, une trousse de toilette et son chargeur.",
-    synonyme: "pochette"
-  },
-  {
-    mot: "gare",
-    definition: "A place where trains arrive and leave and where passengers can get on or off.",
-    contextExample: "Elle est partie tranquillement à la gare.",
-    synonyme: "station"
-  },
-  {
-    mot: "quai",
-    definition: "The area next to a railway track where passengers wait for a train.",
-    contextExample: "Lina a trouvé son quai et s’est assise sur un banc.",
-    synonyme: "plateforme"
-  },
-  {
-    mot: "bagage",
-    definition: "A bag or other object that you take with you when traveling.",
-    contextExample: "Elle a placé sa valise dans l’espace prévu pour les bagages.",
-    synonyme: "valise"
-  },
-  {
-    mot: "espace",
-    definition: "An available area where something can be placed or used.",
-    contextExample: "Elle a placé sa valise dans l’espace prévu pour les bagages.",
-    synonyme: "zone"
-  },
-  {
-    mot: "prévu",
-    definition: "Planned or arranged for a particular purpose.",
-    contextExample: "Elle a placé sa valise dans l’espace prévu pour les bagages.",
-    synonyme: "destiné"
-  },
-  {
-    mot: "s’arrêter",
-    definition: "To stop moving or to stop at a particular place.",
-    contextExample: "Le train s’est arrêté dans une petite ville.",
-    synonyme: "stopper"
-  },
-  {
-    mot: "passager",
-    definition: "A person who travels in a bus, train, plane, or other vehicle.",
-    contextExample: "Plusieurs passagers sont descendus.",
-    synonyme: "voyageur"
-  },
-  {
-    mot: "étiquette",
-    definition: "A small piece of paper or material with information written on it.",
-    contextExample: "Mais avant de l’ouvrir, elle a regardé l’étiquette.",
-    synonyme: "label"
-  },
-  {
-    mot: "immédiatement",
-    definition: "At once, without waiting.",
-    contextExample: "Elle a immédiatement compris qu’il y avait un problème.",
-    synonyme: "aussitôt"
-  },
-  {
-    mot: "inquiet",
-    definition: "Worried because something may be wrong or missing.",
-    contextExample: "L’homme semblait très inquiet.",
-    synonyme: "préoccupé"
-  },
-  {
-    mot: "accélérer",
-    definition: "To become faster or make something happen faster.",
-    contextExample: "Lina a senti son cœur accélérer.",
-    synonyme: "hâter"
-  },
-  {
-    mot: "ressembler",
-    definition: "To look similar to someone or something.",
-    contextExample: "Votre valise ressemble à celle-ci ?",
-    synonyme: "être similaire"
-  },
-  {
-    mot: "vérifier",
-    definition: "To look at something carefully to make sure it is correct.",
-    contextExample: "L’homme a commencé à vérifier les étiquettes une par une.",
-    synonyme: "contrôler"
-  },
-  {
-    mot: "caché",
-    definition: "Placed somewhere where it cannot easily be seen.",
-    contextExample: "Elle était cachée derrière deux autres bagages.",
-    synonyme: "dissimulé"
-  },
-  {
-    mot: "destination",
-    definition: "The place where someone is going to arrive.",
-    contextExample: "Quand le train est arrivé à destination, Lina est descendue.",
-    synonyme: "arrivée"
-  },
-  {
-    mot: "récupérer",
-    definition: "To get something back after leaving it or losing it.",
-    contextExample: "Elle a récupéré sa valise et a vérifié son nom.",
-    synonyme: "retrouver"
-  },
-  {
-    mot: "confondre",
-    definition: "To mistake one person or thing for another because they look similar.",
-    contextExample: "Comme ça, je ne pourrai plus me confondre avec une autre valise.",
-    synonyme: "mélanger"
-  },
-  {
-    mot: "affaires",
-    definition: "Personal objects and things that belong to someone.",
-    contextExample: "Heureusement que vous n’êtes pas partis avec les affaires de quelqu’un d’autre !",
-    synonyme: "objets"
-  }
-]
-     },{
-      id: 18,
-      date: 18,
-      txt: `Le client qui avait oublié son nom
+  wordef: [
+    {
+      mot: "valise",
+      definition: "A large bag used to carry clothes and personal things when traveling.",
+      contextExample: "Elle avait préparé sa valise la veille.",
+      synonyme: "bagage"
+    },
+    {
+      mot: "trousse",
+      definition: "A small bag used to keep personal objects or other small things.",
+      contextExample: "Elle avait mis une paire de chaussures, une trousse de toilette et son chargeur.",
+      synonyme: "pochette"
+    },
+    {
+      mot: "gare",
+      definition: "A place where trains arrive and leave and where passengers can get on or off.",
+      contextExample: "Elle est partie tranquillement à la gare.",
+      synonyme: "station"
+    },
+    {
+      mot: "quai",
+      definition: "The area next to a railway track where passengers wait for a train.",
+      contextExample: "Lina a trouvé son quai et s’est assise sur un banc.",
+      synonyme: "plateforme"
+    },
+    {
+      mot: "bagage",
+      definition: "A bag or other object that you take with you when traveling.",
+      contextExample: "Elle a placé sa valise dans l’espace prévu pour les bagages.",
+      synonyme: "valise"
+    },
+    {
+      mot: "espace",
+      definition: "An available area where something can be placed or used.",
+      contextExample: "Elle a placé sa valise dans l’espace prévu pour les bagages.",
+      synonyme: "zone"
+    },
+    {
+      mot: "prévu",
+      definition: "Planned or arranged for a particular purpose.",
+      contextExample: "Elle a placé sa valise dans l’espace prévu pour les bagages.",
+      synonyme: "destiné"
+    },
+    {
+      mot: "s’arrêter",
+      definition: "To stop moving or to stop at a particular place.",
+      contextExample: "Le train s’est arrêté dans une petite ville.",
+      synonyme: "stopper"
+    },
+    {
+      mot: "passager",
+      definition: "A person who travels in a bus, train, plane, or other vehicle.",
+      contextExample: "Plusieurs passagers sont descendus.",
+      synonyme: "voyageur"
+    },
+    {
+      mot: "étiquette",
+      definition: "A small piece of paper or material with information written on it.",
+      contextExample: "Mais avant de l’ouvrir, elle a regardé l’étiquette.",
+      synonyme: "label"
+    },
+    {
+      mot: "immédiatement",
+      definition: "At once, without waiting.",
+      contextExample: "Elle a immédiatement compris qu’il y avait un problème.",
+      synonyme: "aussitôt"
+    },
+    {
+      mot: "inquiet",
+      definition: "Worried because something may be wrong or missing.",
+      contextExample: "L’homme semblait très inquiet.",
+      synonyme: "préoccupé"
+    },
+    {
+      mot: "accélérer",
+      definition: "To become faster or make something happen faster.",
+      contextExample: "Lina a senti son cœur accélérer.",
+      synonyme: "hâter"
+    },
+    {
+      mot: "ressembler",
+      definition: "To look similar to someone or something.",
+      contextExample: "Votre valise ressemble à celle-ci ?",
+      synonyme: "être similaire"
+    },
+    {
+      mot: "vérifier",
+      definition: "To look at something carefully to make sure it is correct.",
+      contextExample: "L’homme a commencé à vérifier les étiquettes une par une.",
+      synonyme: "contrôler"
+    },
+    {
+      mot: "caché",
+      definition: "Placed somewhere where it cannot easily be seen.",
+      contextExample: "Elle était cachée derrière deux autres bagages.",
+      synonyme: "dissimulé"
+    },
+    {
+      mot: "destination",
+      definition: "The place where someone is going to arrive.",
+      contextExample: "Quand le train est arrivé à destination, Lina est descendue.",
+      synonyme: "arrivée"
+    },
+    {
+      mot: "récupérer",
+      definition: "To get something back after leaving it or losing it.",
+      contextExample: "Elle a récupéré sa valise et a vérifié son nom.",
+      synonyme: "retrouver"
+    },
+    {
+      mot: "confondre",
+      definition: "To mistake one person or thing for another because they look similar.",
+      contextExample: "Comme ça, je ne pourrai plus me confondre avec une autre valise.",
+      synonyme: "mélanger"
+    },
+    {
+      mot: "affaires",
+      definition: "Personal objects and things that belong to someone.",
+      contextExample: "Heureusement que vous n’êtes pas partis avec les affaires de quelqu’un d’autre !",
+      synonyme: "objets"
+    }
+  ]
+}, {
+  id: 18,
+  date: 18,
+  txt: `Le client qui avait oublié son nom
 
 Depuis plusieurs années, Karim travaillait dans une petite agence de location de voitures.
 
@@ -5136,132 +5136,132 @@ Depuis ce jour, Karim raconte souvent cette histoire à ses collègues.
 Et quand un client cherche quelque chose dans son sac pendant plusieurs minutes, il lui dit toujours en plaisantant :
 
 — Prenez votre temps. Au moins, vous n’avez pas encore oublié votre nom.`,
-wordef: [
-  {
-    mot: "agence",
-    definition: "A business or office that provides a particular service.",
-    contextExample: "Karim travaillait dans une petite agence de location de voitures.",
-    synonyme: "bureau"
-  },
-  {
-    mot: "location",
-    definition: "The act of paying to use something, such as a car, for a period of time.",
-    contextExample: "Karim travaillait dans une petite agence de location de voitures.",
-    synonyme: "loyer"
-  },
-  {
-    mot: "réservation",
-    definition: "An arrangement made in advance to have something available at a certain time.",
-    contextExample: "Vous avez une réservation ?",
-    synonyme: "réserve"
-  },
-  {
-    mot: "froncer les sourcils",
-    definition: "To move your eyebrows together, often because you are confused or worried.",
-    contextExample: "Il a regardé son écran puis il a froncé les sourcils.",
-    synonyme: "se concentrer"
-  },
-  {
-    mot: "capture d’écran",
-    definition: "A picture taken of what is shown on a phone or computer screen.",
-    contextExample: "Il a enfin trouvé une capture d’écran.",
-    synonyme: "image d’écran"
-  },
-  {
-    mot: "silencieux",
-    definition: "Not speaking or making any sound.",
-    contextExample: "L’homme est resté silencieux.",
-    synonyme: "muet"
-  },
-  {
-    mot: "douter",
-    definition: "To feel unsure about whether something is true or correct.",
-    contextExample: "Je n’en doute pas.",
-    synonyme: "hésiter"
-  },
-  {
-    mot: "fouiller",
-    definition: "To look carefully through a place or group of things to find something.",
-    contextExample: "L’homme a fouillé encore une fois dans son téléphone.",
-    synonyme: "chercher"
-  },
-  {
-    mot: "galerie",
-    definition: "The part of a phone where saved photos and videos can be viewed.",
-    contextExample: "Il a ouvert sa galerie.",
-    synonyme: "album"
-  },
-  {
-    mot: "panique",
-    definition: "A sudden feeling of strong fear or worry that makes it difficult to think calmly.",
-    contextExample: "Marc a commencé à paniquer.",
-    synonyme: "angoisse"
-  },
-  {
-    mot: "adresse",
-    definition: "The information that tells where a person lives or where a place is located.",
-    contextExample: "Votre adresse ?",
-    synonyme: "domicile"
-  },
-  {
-    mot: "soupir",
-    definition: "A long breath that you make when you feel relief, tiredness, or worry.",
-    contextExample: "Il a poussé un grand soupir.",
-    synonyme: "respiration"
-  },
-  {
-    mot: "contrat",
-    definition: "An official written agreement between two or more people or organizations.",
-    contextExample: "Karim a préparé le contrat.",
-    synonyme: "accord"
-  },
-  {
-    mot: "document",
-    definition: "An official paper or file that contains information.",
-    contextExample: "Après avoir signé les documents, Karim lui a donné les clés.",
-    synonyme: "papier"
-  },
-  {
-    mot: "coffre",
-    definition: "The closed storage space at the back of a car where you can put bags and other objects.",
-    contextExample: "Il a ouvert le coffre et a posé sa valise à l’intérieur.",
-    synonyme: "compartiment"
-  },
-  {
-    mot: "récupérer",
-    definition: "To get something back after leaving it somewhere or losing it.",
-    contextExample: "Il a récupéré son téléphone.",
-    synonyme: "retrouver"
-  },
-  {
-    mot: "confirmer",
-    definition: "To say or show that something is correct or true.",
-    contextExample: "Je voulais être sûr que je m’appelle bien Bernard.",
-    synonyme: "valider"
-  },
-  {
-    mot: "rendre",
-    definition: "To give something back to the person or place it belongs to.",
-    contextExample: "Quelques jours plus tard, il est revenu rendre la voiture.",
-    synonyme: "restituer"
-  },
-  {
-    mot: "progrès",
-    definition: "An improvement or a change that shows that someone is doing better.",
-    contextExample: "Vous avez fait beaucoup de progrès.",
-    synonyme: "amélioration"
-  },
-  {
-    mot: "finalement",
-    definition: "In the end, after everything has happened.",
-    contextExample: "Finalement, je vais vraiment avoir besoin de ce carnet.",
-    synonyme: "enfin"
-  }
-]
-    },{
-      id: 19,
-      date: 19,
-      txt: `Le colis du voisin
+  wordef: [
+    {
+      mot: "agence",
+      definition: "A business or office that provides a particular service.",
+      contextExample: "Karim travaillait dans une petite agence de location de voitures.",
+      synonyme: "bureau"
+    },
+    {
+      mot: "location",
+      definition: "The act of paying to use something, such as a car, for a period of time.",
+      contextExample: "Karim travaillait dans une petite agence de location de voitures.",
+      synonyme: "loyer"
+    },
+    {
+      mot: "réservation",
+      definition: "An arrangement made in advance to have something available at a certain time.",
+      contextExample: "Vous avez une réservation ?",
+      synonyme: "réserve"
+    },
+    {
+      mot: "froncer les sourcils",
+      definition: "To move your eyebrows together, often because you are confused or worried.",
+      contextExample: "Il a regardé son écran puis il a froncé les sourcils.",
+      synonyme: "se concentrer"
+    },
+    {
+      mot: "capture d’écran",
+      definition: "A picture taken of what is shown on a phone or computer screen.",
+      contextExample: "Il a enfin trouvé une capture d’écran.",
+      synonyme: "image d’écran"
+    },
+    {
+      mot: "silencieux",
+      definition: "Not speaking or making any sound.",
+      contextExample: "L’homme est resté silencieux.",
+      synonyme: "muet"
+    },
+    {
+      mot: "douter",
+      definition: "To feel unsure about whether something is true or correct.",
+      contextExample: "Je n’en doute pas.",
+      synonyme: "hésiter"
+    },
+    {
+      mot: "fouiller",
+      definition: "To look carefully through a place or group of things to find something.",
+      contextExample: "L’homme a fouillé encore une fois dans son téléphone.",
+      synonyme: "chercher"
+    },
+    {
+      mot: "galerie",
+      definition: "The part of a phone where saved photos and videos can be viewed.",
+      contextExample: "Il a ouvert sa galerie.",
+      synonyme: "album"
+    },
+    {
+      mot: "panique",
+      definition: "A sudden feeling of strong fear or worry that makes it difficult to think calmly.",
+      contextExample: "Marc a commencé à paniquer.",
+      synonyme: "angoisse"
+    },
+    {
+      mot: "adresse",
+      definition: "The information that tells where a person lives or where a place is located.",
+      contextExample: "Votre adresse ?",
+      synonyme: "domicile"
+    },
+    {
+      mot: "soupir",
+      definition: "A long breath that you make when you feel relief, tiredness, or worry.",
+      contextExample: "Il a poussé un grand soupir.",
+      synonyme: "respiration"
+    },
+    {
+      mot: "contrat",
+      definition: "An official written agreement between two or more people or organizations.",
+      contextExample: "Karim a préparé le contrat.",
+      synonyme: "accord"
+    },
+    {
+      mot: "document",
+      definition: "An official paper or file that contains information.",
+      contextExample: "Après avoir signé les documents, Karim lui a donné les clés.",
+      synonyme: "papier"
+    },
+    {
+      mot: "coffre",
+      definition: "The closed storage space at the back of a car where you can put bags and other objects.",
+      contextExample: "Il a ouvert le coffre et a posé sa valise à l’intérieur.",
+      synonyme: "compartiment"
+    },
+    {
+      mot: "récupérer",
+      definition: "To get something back after leaving it somewhere or losing it.",
+      contextExample: "Il a récupéré son téléphone.",
+      synonyme: "retrouver"
+    },
+    {
+      mot: "confirmer",
+      definition: "To say or show that something is correct or true.",
+      contextExample: "Je voulais être sûr que je m’appelle bien Bernard.",
+      synonyme: "valider"
+    },
+    {
+      mot: "rendre",
+      definition: "To give something back to the person or place it belongs to.",
+      contextExample: "Quelques jours plus tard, il est revenu rendre la voiture.",
+      synonyme: "restituer"
+    },
+    {
+      mot: "progrès",
+      definition: "An improvement or a change that shows that someone is doing better.",
+      contextExample: "Vous avez fait beaucoup de progrès.",
+      synonyme: "amélioration"
+    },
+    {
+      mot: "finalement",
+      definition: "In the end, after everything has happened.",
+      contextExample: "Finalement, je vais vraiment avoir besoin de ce carnet.",
+      synonyme: "enfin"
+    }
+  ]
+}, {
+  id: 19,
+  date: 19,
+  txt: `Le colis du voisin
 
 Depuis quelques semaines, Amine recevait beaucoup de colis parce qu’il avait commencé à acheter plusieurs choses sur Internet.
 
@@ -5536,132 +5536,132 @@ Et chaque fois qu’Amine reçoit un colis, il regarde l’adresse deux fois ava
 Parce qu’un simple numéro mal lu peut parfois créer une drôle d’histoire.
 
 Et parfois, un colis qui n’est pas vraiment le vôtre peut vous apporter quelque chose de beaucoup plus important qu’une paire de chaussures : une nouvelle amitié.`,
-wordef: [
-  {
-    mot: "colis",
-    definition: "A package containing something that is sent or delivered to someone.",
-    contextExample: "Il a trouvé un petit colis devant sa porte.",
-    synonyme: "paquet"
-  },
-  {
-    mot: "étiquette",
-    definition: "A piece of paper or material attached to something that gives information about it.",
-    contextExample: "Il a regardé l’étiquette.",
-    synonyme: "label"
-  },
-  {
-    mot: "enceinte",
-    definition: "A device that produces sound from a phone, computer, or other audio source.",
-    contextExample: "Il avait commandé une lampe, un livre et une petite enceinte.",
-    synonyme: "haut-parleur"
-  },
-  {
-    mot: "commander",
-    definition: "To ask a shop or website to send you something that you want to buy.",
-    contextExample: "Je n’ai jamais commandé ça.",
-    synonyme: "acheter"
-  },
-  {
-    mot: "erreur",
-    definition: "Something that is incorrect or happens because of a mistake.",
-    contextExample: "Peut-être que le magasin avait fait une erreur.",
-    synonyme: "faute"
-  },
-  {
-    mot: "confortable",
-    definition: "Pleasant to wear, sit on, or use because it feels good.",
-    contextExample: "Elles étaient très confortables.",
-    synonyme: "agréable"
-  },
-  {
-    mot: "appartenir",
-    definition: "To be owned by someone.",
-    contextExample: "Je ne veux pas garder quelque chose qui ne m’appartient pas.",
-    synonyme: "être à"
-  },
-  {
-    mot: "facteur",
-    definition: "A person whose job is to deliver letters and packages.",
-    contextExample: "Le lendemain matin, il est allé voir le facteur.",
-    synonyme: "postier"
-  },
-  {
-    mot: "enregistrer",
-    definition: "To put information into a computer or system so that it is saved.",
-    contextExample: "Le colis est bien enregistré à votre adresse.",
-    synonyme: "inscrire"
-  },
-  {
-    mot: "adresse",
-    definition: "The information that shows where a person lives or where something should be delivered.",
-    contextExample: "Son adresse aussi.",
-    synonyme: "domicile"
-  },
-  {
-    mot: "récupérer",
-    definition: "To get something back after it has been left somewhere or delivered somewhere else.",
-    contextExample: "Passez le récupérer quand vous êtes disponible.",
-    synonyme: "reprendre"
-  },
-  {
-    mot: "disponible",
-    definition: "Free and able to do something at a particular time.",
-    contextExample: "Passez le récupérer quand vous êtes disponible.",
-    synonyme: "libre"
-  },
-  {
-    mot: "gêné",
-    definition: "Feeling uncomfortable or embarrassed because of a situation.",
-    contextExample: "Amine est devenu un peu gêné.",
-    synonyme: "embarrassé"
-  },
-  {
-    mot: "condition",
-    definition: "Something that must happen or be accepted before an agreement is made.",
-    contextExample: "Mais j’ai une condition.",
-    synonyme: "exigence"
-  },
-  {
-    mot: "hésiter",
-    definition: "To pause because you are not sure what to say or do.",
-    contextExample: "Amine a hésité.",
-    synonyme: "douter"
-  },
-  {
-    mot: "marché conclu",
-    definition: "An expression used when two people agree to a deal or proposal.",
-    contextExample: "D’accord. Marché conclu.",
-    synonyme: "accord"
-  },
-  {
-    mot: "passion",
-    definition: "A strong interest or love for an activity or subject.",
-    contextExample: "Ils avaient plusieurs passions en commun.",
-    synonyme: "intérêt"
-  },
-  {
-    mot: "s’entraider",
-    definition: "To help each other when someone needs help.",
-    contextExample: "Ils s’entraident quand ils ont besoin de quelque chose.",
-    synonyme: "se soutenir"
-  },
-  {
-    mot: "affaire",
-    definition: "A situation, agreement, or deal between people.",
-    contextExample: "J’ai fait une très bonne affaire.",
-    synonyme: "marché"
-  },
-  {
-    mot: "amitié",
-    definition: "A relationship between people who like and care about each other.",
-    contextExample: "Une nouvelle amitié.",
-    synonyme: "relation"
-  }
-]
-     },{
-      id: 20,
-      date: 20,
-      txt: `Le billet dans la poche
+  wordef: [
+    {
+      mot: "colis",
+      definition: "A package containing something that is sent or delivered to someone.",
+      contextExample: "Il a trouvé un petit colis devant sa porte.",
+      synonyme: "paquet"
+    },
+    {
+      mot: "étiquette",
+      definition: "A piece of paper or material attached to something that gives information about it.",
+      contextExample: "Il a regardé l’étiquette.",
+      synonyme: "label"
+    },
+    {
+      mot: "enceinte",
+      definition: "A device that produces sound from a phone, computer, or other audio source.",
+      contextExample: "Il avait commandé une lampe, un livre et une petite enceinte.",
+      synonyme: "haut-parleur"
+    },
+    {
+      mot: "commander",
+      definition: "To ask a shop or website to send you something that you want to buy.",
+      contextExample: "Je n’ai jamais commandé ça.",
+      synonyme: "acheter"
+    },
+    {
+      mot: "erreur",
+      definition: "Something that is incorrect or happens because of a mistake.",
+      contextExample: "Peut-être que le magasin avait fait une erreur.",
+      synonyme: "faute"
+    },
+    {
+      mot: "confortable",
+      definition: "Pleasant to wear, sit on, or use because it feels good.",
+      contextExample: "Elles étaient très confortables.",
+      synonyme: "agréable"
+    },
+    {
+      mot: "appartenir",
+      definition: "To be owned by someone.",
+      contextExample: "Je ne veux pas garder quelque chose qui ne m’appartient pas.",
+      synonyme: "être à"
+    },
+    {
+      mot: "facteur",
+      definition: "A person whose job is to deliver letters and packages.",
+      contextExample: "Le lendemain matin, il est allé voir le facteur.",
+      synonyme: "postier"
+    },
+    {
+      mot: "enregistrer",
+      definition: "To put information into a computer or system so that it is saved.",
+      contextExample: "Le colis est bien enregistré à votre adresse.",
+      synonyme: "inscrire"
+    },
+    {
+      mot: "adresse",
+      definition: "The information that shows where a person lives or where something should be delivered.",
+      contextExample: "Son adresse aussi.",
+      synonyme: "domicile"
+    },
+    {
+      mot: "récupérer",
+      definition: "To get something back after it has been left somewhere or delivered somewhere else.",
+      contextExample: "Passez le récupérer quand vous êtes disponible.",
+      synonyme: "reprendre"
+    },
+    {
+      mot: "disponible",
+      definition: "Free and able to do something at a particular time.",
+      contextExample: "Passez le récupérer quand vous êtes disponible.",
+      synonyme: "libre"
+    },
+    {
+      mot: "gêné",
+      definition: "Feeling uncomfortable or embarrassed because of a situation.",
+      contextExample: "Amine est devenu un peu gêné.",
+      synonyme: "embarrassé"
+    },
+    {
+      mot: "condition",
+      definition: "Something that must happen or be accepted before an agreement is made.",
+      contextExample: "Mais j’ai une condition.",
+      synonyme: "exigence"
+    },
+    {
+      mot: "hésiter",
+      definition: "To pause because you are not sure what to say or do.",
+      contextExample: "Amine a hésité.",
+      synonyme: "douter"
+    },
+    {
+      mot: "marché conclu",
+      definition: "An expression used when two people agree to a deal or proposal.",
+      contextExample: "D’accord. Marché conclu.",
+      synonyme: "accord"
+    },
+    {
+      mot: "passion",
+      definition: "A strong interest or love for an activity or subject.",
+      contextExample: "Ils avaient plusieurs passions en commun.",
+      synonyme: "intérêt"
+    },
+    {
+      mot: "s’entraider",
+      definition: "To help each other when someone needs help.",
+      contextExample: "Ils s’entraident quand ils ont besoin de quelque chose.",
+      synonyme: "se soutenir"
+    },
+    {
+      mot: "affaire",
+      definition: "A situation, agreement, or deal between people.",
+      contextExample: "J’ai fait une très bonne affaire.",
+      synonyme: "marché"
+    },
+    {
+      mot: "amitié",
+      definition: "A relationship between people who like and care about each other.",
+      contextExample: "Une nouvelle amitié.",
+      synonyme: "relation"
+    }
+  ]
+}, {
+  id: 20,
+  date: 20,
+  txt: `Le billet dans la poche
 
 Depuis plusieurs années, Rachid avait l’habitude de prendre un café dans le même petit café près de son travail.
 
@@ -5962,132 +5962,132 @@ Rachid répond toujours :
 Parce qu’il a appris une chose simple :
 
 parfois, on cherche quelque chose partout alors que cette chose est juste à quelques centimètres de nous.`,
-wordef: [
-  {
-    mot: "habitude",
-    definition: "Something that a person does regularly or often.",
-    contextExample: "Depuis plusieurs années, Rachid avait l’habitude de prendre un café dans le même petit café.",
-    synonyme: "routine"
-  },
-  {
-    mot: "serveur",
-    definition: "A person whose job is to serve food and drinks in a restaurant or café.",
-    contextExample: "Le serveur le connaissait bien.",
-    synonyme: "garçon"
-  },
-  {
-    mot: "préféré",
-    definition: "The one that you like more than the others.",
-    contextExample: "Il s’est assis à sa table préférée.",
-    synonyme: "favori"
-  },
-  {
-    mot: "retard",
-    definition: "A situation where someone arrives later than planned.",
-    contextExample: "Il était déjà en retard.",
-    synonyme: "délai"
-  },
-  {
-    mot: "portefeuille",
-    definition: "A small case used for carrying money, cards, and personal documents.",
-    contextExample: "Il a cherché son portefeuille.",
-    synonyme: "porte-monnaie"
-  },
-  {
-    mot: "poche",
-    definition: "A small part of clothing or a bag used to carry things.",
-    contextExample: "Il a vérifié l’autre poche.",
-    synonyme: "compartiment"
-  },
-  {
-    mot: "vérifier",
-    definition: "To look at something carefully to make sure it is correct or present.",
-    contextExample: "Il a commencé à vérifier toutes ses poches.",
-    synonyme: "contrôler"
-  },
-  {
-    mot: "désolé",
-    definition: "Feeling sorry because something has gone wrong or because you have caused a problem.",
-    contextExample: "Je suis vraiment désolé.",
-    synonyme: "navré"
-  },
-  {
-    mot: "réfléchir",
-    definition: "To think carefully about something.",
-    contextExample: "Rachid a réfléchi.",
-    synonyme: "penser"
-  },
-  {
-    mot: "réponse",
-    definition: "Something that you say or write after someone asks you a question.",
-    contextExample: "Il ne trouvait aucune réponse.",
-    synonyme: "solution"
-  },
-  {
-    mot: "raccrocher",
-    definition: "To end a telephone conversation by putting down or closing the phone.",
-    contextExample: "Rachid a raccroché.",
-    synonyme: "terminer l’appel"
-  },
-  {
-    mot: "soupirer",
-    definition: "To breathe out slowly, often because you are tired, worried, or disappointed.",
-    contextExample: "Rachid a soupiré.",
-    synonyme: "souffler"
-  },
-  {
-    mot: "intérieur",
-    definition: "The part that is inside something.",
-    contextExample: "Il a mis la main dans la poche intérieure de sa veste.",
-    synonyme: "dedans"
-  },
-  {
-    mot: "sentir",
-    definition: "To notice something through your senses, especially by touching or smelling.",
-    contextExample: "Il a senti quelque chose dans sa poche.",
-    synonyme: "percevoir"
-  },
-  {
-    mot: "silencieux",
-    definition: "Not speaking or making any sound.",
-    contextExample: "Il est resté silencieux pendant quelques secondes.",
-    synonyme: "muet"
-  },
-  {
-    mot: "éclater de rire",
-    definition: "To suddenly start laughing loudly.",
-    contextExample: "Puis il a éclaté de rire.",
-    synonyme: "rire"
-  },
-  {
-    mot: "absolument",
-    definition: "Completely or certainly; used to strongly confirm something.",
-    contextExample: "— Vous êtes sûr ? — Absolument.",
-    synonyme: "certainement"
-  },
-  {
-    mot: "tapoter",
-    definition: "To touch or hit something lightly several times.",
-    contextExample: "Rachid a tapoté sa poche.",
-    synonyme: "toucher"
-  },
-  {
-    mot: "offrir",
-    definition: "To give something to someone as a gift or present.",
-    contextExample: "Je sais quoi vous offrir pour votre anniversaire.",
-    synonyme: "donner"
-  },
-  {
-    mot: "centimètre",
-    definition: "A small unit used to measure length; there are 100 centimeters in one meter.",
-    contextExample: "Cette chose est juste à quelques centimètres de nous.",
-    synonyme: "mesure"
-  }
-]
-     },{
-       id: 21,
-      date: 21,
-      txt: `Le parapluie rouge
+  wordef: [
+    {
+      mot: "habitude",
+      definition: "Something that a person does regularly or often.",
+      contextExample: "Depuis plusieurs années, Rachid avait l’habitude de prendre un café dans le même petit café.",
+      synonyme: "routine"
+    },
+    {
+      mot: "serveur",
+      definition: "A person whose job is to serve food and drinks in a restaurant or café.",
+      contextExample: "Le serveur le connaissait bien.",
+      synonyme: "garçon"
+    },
+    {
+      mot: "préféré",
+      definition: "The one that you like more than the others.",
+      contextExample: "Il s’est assis à sa table préférée.",
+      synonyme: "favori"
+    },
+    {
+      mot: "retard",
+      definition: "A situation where someone arrives later than planned.",
+      contextExample: "Il était déjà en retard.",
+      synonyme: "délai"
+    },
+    {
+      mot: "portefeuille",
+      definition: "A small case used for carrying money, cards, and personal documents.",
+      contextExample: "Il a cherché son portefeuille.",
+      synonyme: "porte-monnaie"
+    },
+    {
+      mot: "poche",
+      definition: "A small part of clothing or a bag used to carry things.",
+      contextExample: "Il a vérifié l’autre poche.",
+      synonyme: "compartiment"
+    },
+    {
+      mot: "vérifier",
+      definition: "To look at something carefully to make sure it is correct or present.",
+      contextExample: "Il a commencé à vérifier toutes ses poches.",
+      synonyme: "contrôler"
+    },
+    {
+      mot: "désolé",
+      definition: "Feeling sorry because something has gone wrong or because you have caused a problem.",
+      contextExample: "Je suis vraiment désolé.",
+      synonyme: "navré"
+    },
+    {
+      mot: "réfléchir",
+      definition: "To think carefully about something.",
+      contextExample: "Rachid a réfléchi.",
+      synonyme: "penser"
+    },
+    {
+      mot: "réponse",
+      definition: "Something that you say or write after someone asks you a question.",
+      contextExample: "Il ne trouvait aucune réponse.",
+      synonyme: "solution"
+    },
+    {
+      mot: "raccrocher",
+      definition: "To end a telephone conversation by putting down or closing the phone.",
+      contextExample: "Rachid a raccroché.",
+      synonyme: "terminer l’appel"
+    },
+    {
+      mot: "soupirer",
+      definition: "To breathe out slowly, often because you are tired, worried, or disappointed.",
+      contextExample: "Rachid a soupiré.",
+      synonyme: "souffler"
+    },
+    {
+      mot: "intérieur",
+      definition: "The part that is inside something.",
+      contextExample: "Il a mis la main dans la poche intérieure de sa veste.",
+      synonyme: "dedans"
+    },
+    {
+      mot: "sentir",
+      definition: "To notice something through your senses, especially by touching or smelling.",
+      contextExample: "Il a senti quelque chose dans sa poche.",
+      synonyme: "percevoir"
+    },
+    {
+      mot: "silencieux",
+      definition: "Not speaking or making any sound.",
+      contextExample: "Il est resté silencieux pendant quelques secondes.",
+      synonyme: "muet"
+    },
+    {
+      mot: "éclater de rire",
+      definition: "To suddenly start laughing loudly.",
+      contextExample: "Puis il a éclaté de rire.",
+      synonyme: "rire"
+    },
+    {
+      mot: "absolument",
+      definition: "Completely or certainly; used to strongly confirm something.",
+      contextExample: "— Vous êtes sûr ? — Absolument.",
+      synonyme: "certainement"
+    },
+    {
+      mot: "tapoter",
+      definition: "To touch or hit something lightly several times.",
+      contextExample: "Rachid a tapoté sa poche.",
+      synonyme: "toucher"
+    },
+    {
+      mot: "offrir",
+      definition: "To give something to someone as a gift or present.",
+      contextExample: "Je sais quoi vous offrir pour votre anniversaire.",
+      synonyme: "donner"
+    },
+    {
+      mot: "centimètre",
+      definition: "A small unit used to measure length; there are 100 centimeters in one meter.",
+      contextExample: "Cette chose est juste à quelques centimètres de nous.",
+      synonyme: "mesure"
+    }
+  ]
+}, {
+  id: 21,
+  date: 21,
+  txt: `Le parapluie rouge
 
 Depuis plusieurs années, Émilie travaillait dans une petite bibliothèque au centre de la ville.
 
@@ -6294,51 +6294,51 @@ Il avait commencé par protéger quelques personnes de la pluie.
 Sans que personne ne l'ait prévu, il avait fini par rappeler à tout un quartier une chose simple :
 
 on peut toujours transmettre quelque chose à quelqu'un, même lorsqu'on ne sait pas qui le recevra.`,
-wordef: [
-  { mot: "ouvrage", definition: "A book or other written work, especially when speaking about books in a formal way.", contextExample: "Émilie rangeait les ouvrages retournés par les lecteurs.", synonyme: "livre" },
+  wordef: [
+    { mot: "ouvrage", definition: "A book or other written work, especially when speaking about books in a formal way.", contextExample: "Émilie rangeait les ouvrages retournés par les lecteurs.", synonyme: "livre" },
 
-  { mot: "réclamer", definition: "To ask for something because it belongs to you or because you expect to receive it.", contextExample: "Personne n'est venu réclamer le parapluie.", synonyme: "demander" },
+    { mot: "réclamer", definition: "To ask for something because it belongs to you or because you expect to receive it.", contextExample: "Personne n'est venu réclamer le parapluie.", synonyme: "demander" },
 
-  { mot: "accrocher", definition: "To attach or hang something to a place or object.", contextExample: "Un petit morceau de papier était accroché à la poignée.", synonyme: "suspendre" },
+    { mot: "accrocher", definition: "To attach or hang something to a place or object.", contextExample: "Un petit morceau de papier était accroché à la poignée.", synonyme: "suspendre" },
 
-  { mot: "poignée", definition: "The part of an object that you hold with your hand in order to open, carry, or use it.", contextExample: "Il y avait un message accroché à la poignée.", synonyme: "manche" },
+    { mot: "poignée", definition: "The part of an object that you hold with your hand in order to open, carry, or use it.", contextExample: "Il y avait un message accroché à la poignée.", synonyme: "manche" },
 
-  { mot: "secouer", definition: "To move something or part of your body quickly from side to side.", contextExample: "L'étudiant a secoué la tête.", synonyme: "agiter" },
+    { mot: "secouer", definition: "To move something or part of your body quickly from side to side.", contextExample: "L'étudiant a secoué la tête.", synonyme: "agiter" },
 
-  { mot: "discrètement", definition: "In a quiet or careful way that does not attract attention.", contextExample: "Le parapluie circulait discrètement entre les habitants.", synonyme: "sans attirer l'attention" },
+    { mot: "discrètement", definition: "In a quiet or careful way that does not attract attention.", contextExample: "Le parapluie circulait discrètement entre les habitants.", synonyme: "sans attirer l'attention" },
 
-  { mot: "réellement", definition: "In a true or actual way; not only apparently.", contextExample: "D'autres messages racontaient réellement une histoire.", synonyme: "vraiment" },
+    { mot: "réellement", definition: "In a true or actual way; not only apparently.", contextExample: "D'autres messages racontaient réellement une histoire.", synonyme: "vraiment" },
 
-  { mot: "s'accumuler", definition: "To gradually increase in number or amount because more things are added.", contextExample: "Les petits messages se sont accumulés au fil des semaines.", synonyme: "s'entasser" },
+    { mot: "s'accumuler", definition: "To gradually increase in number or amount because more things are added.", contextExample: "Les petits messages se sont accumulés au fil des semaines.", synonyme: "s'entasser" },
 
-  { mot: "au fil de", definition: "Gradually as time passes or as something develops.", contextExample: "Au fil des semaines, les messages sont devenus plus nombreux.", synonyme: "avec le temps" },
+    { mot: "au fil de", definition: "Gradually as time passes or as something develops.", contextExample: "Au fil des semaines, les messages sont devenus plus nombreux.", synonyme: "avec le temps" },
 
-  { mot: "rater", definition: "To fail to catch, reach, or attend something at the right time.", contextExample: "Elle avait pu rentrer chez elle après avoir raté son bus.", synonyme: "manquer" },
+    { mot: "rater", definition: "To fail to catch, reach, or attend something at the right time.", contextExample: "Elle avait pu rentrer chez elle après avoir raté son bus.", synonyme: "manquer" },
 
-  { mot: "prêter", definition: "To let someone use something temporarily with the expectation that it will be returned.", contextExample: "Il avait prêté le parapluie à une inconnue.", synonyme: "donner temporairement" },
+    { mot: "prêter", definition: "To let someone use something temporarily with the expectation that it will be returned.", contextExample: "Il avait prêté le parapluie à une inconnue.", synonyme: "donner temporairement" },
 
-  { mot: "appartenir", definition: "To be owned by someone or to be considered someone's property.", contextExample: "Ce parapluie ne m'appartient pas vraiment.", synonyme: "être à" },
+    { mot: "appartenir", definition: "To be owned by someone or to be considered someone's property.", contextExample: "Ce parapluie ne m'appartient pas vraiment.", synonyme: "être à" },
 
-  { mot: "hésiter", definition: "To pause because you are uncertain about what to do or decide.", contextExample: "L'homme a hésité avant de répondre.", synonyme: "avoir un doute" },
+    { mot: "hésiter", definition: "To pause because you are uncertain about what to do or decide.", contextExample: "L'homme a hésité avant de répondre.", synonyme: "avoir un doute" },
 
-  { mot: "transmettre", definition: "To pass something from one person to another.", contextExample: "Les habitants se transmettaient cette habitude.", synonyme: "faire passer" },
+    { mot: "transmettre", definition: "To pass something from one person to another.", contextExample: "Les habitants se transmettaient cette habitude.", synonyme: "faire passer" },
 
-  { mot: "se contenter", definition: "To accept something as sufficient without asking for or expecting more.", contextExample: "Les habitants ne se contentaient plus de prendre.", synonyme: "se satisfaire de" },
+    { mot: "se contenter", definition: "To accept something as sufficient without asking for or expecting more.", contextExample: "Les habitants ne se contentaient plus de prendre.", synonyme: "se satisfaire de" },
 
-  { mot: "à son tour", definition: "After someone else has done something, doing the same thing next.", contextExample: "Elle a laissé quelque chose à son tour.", synonyme: "ensuite" },
+    { mot: "à son tour", definition: "After someone else has done something, doing the same thing next.", contextExample: "Elle a laissé quelque chose à son tour.", synonyme: "ensuite" },
 
-  { mot: "déposer", definition: "To put or leave something somewhere, usually carefully.", contextExample: "Une femme a déposé des vêtements pour enfants.", synonyme: "laisser" },
+    { mot: "déposer", definition: "To put or leave something somewhere, usually carefully.", contextExample: "Une femme a déposé des vêtements pour enfants.", synonyme: "laisser" },
 
-  { mot: "un échange", definition: "An act of giving something and receiving something in return.", contextExample: "Le petit espace est devenu un lieu d'échange.", synonyme: "partage" },
+    { mot: "un échange", definition: "An act of giving something and receiving something in return.", contextExample: "Le petit espace est devenu un lieu d'échange.", synonyme: "partage" },
 
-  { mot: "prévoir", definition: "To think about something in advance or expect that it will happen.", contextExample: "Sans que personne ne l'ait prévu, le parapluie a changé le quartier.", synonyme: "anticiper" },
+    { mot: "prévoir", definition: "To think about something in advance or expect that it will happen.", contextExample: "Sans que personne ne l'ait prévu, le parapluie a changé le quartier.", synonyme: "anticiper" },
 
-  { mot: "transmettre", definition: "To pass an idea, habit, object, or feeling from one person to another.", contextExample: "On peut toujours transmettre quelque chose à quelqu'un.", synonyme: "faire passer" }
-]
-     },{
-        id: 22,
-        date: 22,
-        txt: `La lumière du troisième étage
+    { mot: "transmettre", definition: "To pass an idea, habit, object, or feeling from one person to another.", contextExample: "On peut toujours transmettre quelque chose à quelqu'un.", synonyme: "faire passer" }
+  ]
+}, {
+  id: 22,
+  date: 22,
+  txt: `La lumière du troisième étage
 
 Chaque soir, en rentrant du travail, Nicolas passait devant le même immeuble.
 
@@ -6555,51 +6555,51 @@ Peut-être qu'il ne saurait pas qui l'allumait.
 Mais il comprendrait peut-être une chose :
 
 certaines habitudes semblent insignifiantes jusqu'au jour où l'on découvre l'histoire qui se cache derrière.`,
-wordef: [
-  { mot: "remarquer", definition: "To notice something or become aware of it.", contextExample: "Nicolas avait remarqué une lumière au troisième étage.", synonyme: "constater" },
+  wordef: [
+    { mot: "remarquer", definition: "To notice something or become aware of it.", contextExample: "Nicolas avait remarqué une lumière au troisième étage.", synonyme: "constater" },
 
-  { mot: "allumé", definition: "Lit or turned on, usually referring to a light or electrical device.", contextExample: "Une fenêtre restait allumée très tard dans la nuit.", synonyme: "éclairé" },
+    { mot: "allumé", definition: "Lit or turned on, usually referring to a light or electrical device.", contextExample: "Une fenêtre restait allumée très tard dans la nuit.", synonyme: "éclairé" },
 
-  { mot: "éteint", definition: "Not producing light because it has been switched off.", contextExample: "Le lendemain, la lumière était éteinte.", synonyme: "non allumé" },
+    { mot: "éteint", definition: "Not producing light because it has been switched off.", contextExample: "Le lendemain, la lumière était éteinte.", synonyme: "non allumé" },
 
-  { mot: "carton", definition: "A container made of thick paper, often used for moving or storing things.", contextExample: "La femme sortait avec plusieurs cartons.", synonyme: "boîte" },
+    { mot: "carton", definition: "A container made of thick paper, often used for moving or storing things.", contextExample: "La femme sortait avec plusieurs cartons.", synonyme: "boîte" },
 
-  { mot: "avoir du mal à", definition: "To find something difficult to do.", contextExample: "Elle avait du mal à porter les cartons.", synonyme: "éprouver des difficultés à" },
+    { mot: "avoir du mal à", definition: "To find something difficult to do.", contextExample: "Elle avait du mal à porter les cartons.", synonyme: "éprouver des difficultés à" },
 
-  { mot: "déménager", definition: "To leave one home and move to another.", contextExample: "Madeleine devait déménager le lendemain.", synonyme: "changer de logement" },
+    { mot: "déménager", definition: "To leave one home and move to another.", contextExample: "Madeleine devait déménager le lendemain.", synonyme: "changer de logement" },
 
-  { mot: "s'éveiller", definition: "To stop sleeping and become awake.", contextExample: "Elle restait souvent éveillée très tard.", synonyme: "se réveiller" },
+    { mot: "s'éveiller", definition: "To stop sleeping and become awake.", contextExample: "Elle restait souvent éveillée très tard.", synonyme: "se réveiller" },
 
-  { mot: "ajouter", definition: "To say or give something in addition to what has already been said or given.", contextExample: "Elle a ajouté qu'elle partait le lendemain.", synonyme: "préciser" },
+    { mot: "ajouter", definition: "To say or give something in addition to what has already been said or given.", contextExample: "Elle a ajouté qu'elle partait le lendemain.", synonyme: "préciser" },
 
-  { mot: "être prêt à", definition: "To be prepared or willing to do something.", contextExample: "Elle n'était pas encore prête à éteindre la lumière.", synonyme: "être disposé à" },
+    { mot: "être prêt à", definition: "To be prepared or willing to do something.", contextExample: "Elle n'était pas encore prête à éteindre la lumière.", synonyme: "être disposé à" },
 
-  { mot: "habitude", definition: "Something that a person regularly does, often without thinking about it.", contextExample: "Elle avait gardé cette habitude.", synonyme: "routine" },
+    { mot: "habitude", definition: "Something that a person regularly does, often without thinking about it.", contextExample: "Elle avait gardé cette habitude.", synonyme: "routine" },
 
-  { mot: "emménager", definition: "To move into a new home or place to live.", contextExample: "Une nouvelle personne a emménagé au troisième étage.", synonyme: "s'installer" },
+    { mot: "emménager", definition: "To move into a new home or place to live.", contextExample: "Une nouvelle personne a emménagé au troisième étage.", synonyme: "s'installer" },
 
-  { mot: "proposer", definition: "To suggest something or offer to do something.", contextExample: "Nicolas lui a proposé de lui montrer le quartier.", synonyme: "offrir" },
+    { mot: "proposer", definition: "To suggest something or offer to do something.", contextExample: "Nicolas lui a proposé de lui montrer le quartier.", synonyme: "offrir" },
 
-  { mot: "se rassurer", definition: "To become less worried or afraid.", contextExample: "La lumière le rassurait quand ses parents rentraient tard.", synonyme: "se calmer" },
+    { mot: "se rassurer", definition: "To become less worried or afraid.", contextExample: "La lumière le rassurait quand ses parents rentraient tard.", synonyme: "se calmer" },
 
-  { mot: "à l'étranger", definition: "In or to a foreign country.", contextExample: "Sa sœur vivait à l'étranger.", synonyme: "dans un autre pays" },
+    { mot: "à l'étranger", definition: "In or to a foreign country.", contextExample: "Sa sœur vivait à l'étranger.", synonyme: "dans un autre pays" },
 
-  { mot: "insignifiant", definition: "Not important or significant; seeming to have little value or meaning.", contextExample: "Certaines habitudes semblent insignifiantes.", synonyme: "sans importance" },
+    { mot: "insignifiant", definition: "Not important or significant; seeming to have little value or meaning.", contextExample: "Certaines habitudes semblent insignifiantes.", synonyme: "sans importance" },
 
-  { mot: "se cacher", definition: "To stay somewhere where you cannot easily be seen or found.", contextExample: "Une histoire se cachait derrière cette lumière.", synonyme: "être dissimulé" },
+    { mot: "se cacher", definition: "To stay somewhere where you cannot easily be seen or found.", contextExample: "Une histoire se cachait derrière cette lumière.", synonyme: "être dissimulé" },
 
-  { mot: "derrière", definition: "At or toward the back of something; on the other side of something.", contextExample: "Il voulait connaître l'histoire qui se cachait derrière cette habitude.", synonyme: "à l'arrière de" },
+    { mot: "derrière", definition: "At or toward the back of something; on the other side of something.", contextExample: "Il voulait connaître l'histoire qui se cachait derrière cette habitude.", synonyme: "à l'arrière de" },
 
-  { mot: "insignifiantes", definition: "Not seeming important, meaningful, or worth much attention.", contextExample: "Certaines habitudes semblent insignifiantes au début.", synonyme: "sans importance" },
+    { mot: "insignifiantes", definition: "Not seeming important, meaningful, or worth much attention.", contextExample: "Certaines habitudes semblent insignifiantes au début.", synonyme: "sans importance" },
 
-  { mot: "se demander", definition: "To think about something because you want to know or understand it.", contextExample: "Quelqu'un se demandera peut-être pourquoi la lumière reste allumée.", synonyme: "s'interroger" },
+    { mot: "se demander", definition: "To think about something because you want to know or understand it.", contextExample: "Quelqu'un se demandera peut-être pourquoi la lumière reste allumée.", synonyme: "s'interroger" },
 
-  { mot: "se cacher derrière", definition: "To have a deeper reason, meaning, or story that is not immediately visible.", contextExample: "Une histoire se cachait derrière cette simple lumière.", synonyme: "être derrière" }
-]
-      }, {
-        id: 23,
-        date: 23,
-        txt: `Le dernier ticket
+    { mot: "se cacher derrière", definition: "To have a deeper reason, meaning, or story that is not immediately visible.", contextExample: "Une histoire se cachait derrière cette simple lumière.", synonyme: "être derrière" }
+  ]
+}, {
+  id: 23,
+  date: 23,
+  txt: `Le dernier ticket
 
 Chaque samedi matin, Paul se rendait au même marché.
 
@@ -6814,51 +6814,51 @@ Puis il s'est arrêté devant la porte.
 Le boulanger a souri.
 
 — Alors cette fois, n'attendez pas vingt ans pour l'utiliser.`,
-wordef: [
-  { mot: "ambiance", definition: "The general feeling or atmosphere of a place or situation.", contextExample: "Paul aimait simplement l'ambiance du marché.", synonyme: "atmosphère" },
+  wordef: [
+    { mot: "ambiance", definition: "The general feeling or atmosphere of a place or situation.", contextExample: "Paul aimait simplement l'ambiance du marché.", synonyme: "atmosphère" },
 
-  { mot: "commerçant", definition: "A person who sells goods or services, especially as part of a local business.", contextExample: "Paul connaissait quelques commerçants du marché.", synonyme: "vendeur" },
+    { mot: "commerçant", definition: "A person who sells goods or services, especially as part of a local business.", contextExample: "Paul connaissait quelques commerçants du marché.", synonyme: "vendeur" },
 
-  { mot: "stand", definition: "A small structure or table where someone sells things, especially at a market.", contextExample: "Les commerçants installaient leurs stands très tôt.", synonyme: "étal" },
+    { mot: "stand", definition: "A small structure or table where someone sells things, especially at a market.", contextExample: "Les commerçants installaient leurs stands très tôt.", synonyme: "étal" },
 
-  { mot: "ramasser", definition: "To pick something up from the ground or from another low place.", contextExample: "Paul a ramassé le ticket sur le sol.", synonyme: "prendre" },
+    { mot: "ramasser", definition: "To pick something up from the ground or from another low place.", contextExample: "Paul a ramassé le ticket sur le sol.", synonyme: "prendre" },
 
-  { mot: "au dos", definition: "On the back or reverse side of something.", contextExample: "Une phrase était écrite au dos du ticket.", synonyme: "derrière" },
+    { mot: "au dos", definition: "On the back or reverse side of something.", contextExample: "Une phrase était écrite au dos du ticket.", synonyme: "derrière" },
 
-  { mot: "curieux", definition: "Strange or unusual in a way that makes you want to know more.", contextExample: "Paul a trouvé cela curieux.", synonyme: "étrange" },
+    { mot: "curieux", definition: "Strange or unusual in a way that makes you want to know more.", contextExample: "Paul a trouvé cela curieux.", synonyme: "étrange" },
 
-  { mot: "arrière-boutique", definition: "A room behind a shop where things are stored or where employees work.", contextExample: "Le propriétaire travaillait dans l'arrière-boutique.", synonyme: "pièce arrière" },
+    { mot: "arrière-boutique", definition: "A room behind a shop where things are stored or where employees work.", contextExample: "Le propriétaire travaillait dans l'arrière-boutique.", synonyme: "pièce arrière" },
 
-  { mot: "tomber gravement malade", definition: "To become seriously ill.", contextExample: "Son père est tombé gravement malade.", synonyme: "être très malade" },
+    { mot: "tomber gravement malade", definition: "To become seriously ill.", contextExample: "Son père est tombé gravement malade.", synonyme: "être très malade" },
 
-  { mot: "reprendre", definition: "To take control of a business, activity, or responsibility from someone else.", contextExample: "Il a repris la boulangerie de son père.", synonyme: "prendre la suite" },
+    { mot: "reprendre", definition: "To take control of a business, activity, or responsibility from someone else.", contextExample: "Il a repris la boulangerie de son père.", synonyme: "prendre la suite" },
 
-  { mot: "repousser", definition: "To delay doing something until a later time.", contextExample: "Paul avait souvent repoussé certaines décisions.", synonyme: "remettre à plus tard" },
+    { mot: "repousser", definition: "To delay doing something until a later time.", contextExample: "Paul avait souvent repoussé certaines décisions.", synonyme: "remettre à plus tard" },
 
-  { mot: "oser", definition: "To have enough courage to do something despite fear or uncertainty.", contextExample: "Il n'avait jamais osé prendre cette décision.", synonyme: "se risquer à" },
+    { mot: "oser", definition: "To have enough courage to do something despite fear or uncertainty.", contextExample: "Il n'avait jamais osé prendre cette décision.", synonyme: "se risquer à" },
 
-  { mot: "choix", definition: "A decision between two or more possibilities.", contextExample: "Chaque ticket représentait un choix.", synonyme: "décision" },
+    { mot: "choix", definition: "A decision between two or more possibilities.", contextExample: "Chaque ticket représentait un choix.", synonyme: "décision" },
 
-  { mot: "décision", definition: "A choice that you make after thinking about what you want to do.", contextExample: "Paul avait enfin pris une décision.", synonyme: "choix" },
+    { mot: "décision", definition: "A choice that you make after thinking about what you want to do.", contextExample: "Paul avait enfin pris une décision.", synonyme: "choix" },
 
-  { mot: "regretter", definition: "To feel sad or sorry about something you did or did not do.", contextExample: "Il ne regrettait pas vraiment sa décision.", synonyme: "déplorer" },
+    { mot: "regretter", definition: "To feel sad or sorry about something you did or did not do.", contextExample: "Il ne regrettait pas vraiment sa décision.", synonyme: "déplorer" },
 
-  { mot: "portefeuille", definition: "A small case used for carrying money, bank cards, and other small items.", contextExample: "Paul a gardé le ticket dans son portefeuille.", synonyme: "porte-monnaie" },
+    { mot: "portefeuille", definition: "A small case used for carrying money, bank cards, and other small items.", contextExample: "Paul a gardé le ticket dans son portefeuille.", synonyme: "porte-monnaie" },
 
-  { mot: "représenter", definition: "To have a particular meaning or importance for someone.", contextExample: "Chaque ticket représentait un choix.", synonyme: "symboliser" },
+    { mot: "représenter", definition: "To have a particular meaning or importance for someone.", contextExample: "Chaque ticket représentait un choix.", synonyme: "symboliser" },
 
-  { mot: "utiliser", definition: "To use something for a particular purpose.", contextExample: "Il avait acheté un ticket sans savoir quand il allait l'utiliser.", synonyme: "se servir de" },
+    { mot: "utiliser", definition: "To use something for a particular purpose.", contextExample: "Il avait acheté un ticket sans savoir quand il allait l'utiliser.", synonyme: "se servir de" },
 
-  { mot: "désormais", definition: "From this point forward; from now on.", contextExample: "Désormais, Paul voyageait plus souvent.", synonyme: "à partir de maintenant" },
+    { mot: "désormais", definition: "From this point forward; from now on.", contextExample: "Désormais, Paul voyageait plus souvent.", synonyme: "à partir de maintenant" },
 
-  { mot: "remettre à plus tard", definition: "To delay something instead of doing it now.", contextExample: "Il trouvait toujours une raison de remettre ses projets à plus tard.", synonyme: "repousser" },
+    { mot: "remettre à plus tard", definition: "To delay something instead of doing it now.", contextExample: "Il trouvait toujours une raison de remettre ses projets à plus tard.", synonyme: "repousser" },
 
-  { mot: "ne jamais oser", definition: "To never find enough courage to do something.", contextExample: "Certaines personnes regrettent les décisions qu'elles n'ont jamais osé prendre.", synonyme: "ne jamais se décider" }
-]
-      },{
-        id: 24,
-        date: 24,
-        txt: `La chaise devant la fenêtre
+    { mot: "ne jamais oser", definition: "To never find enough courage to do something.", contextExample: "Certaines personnes regrettent les décisions qu'elles n'ont jamais osé prendre.", synonyme: "ne jamais se décider" }
+  ]
+}, {
+  id: 24,
+  date: 24,
+  txt: `La chaise devant la fenêtre
 
 Tous les matins, avant d'aller travailler, Antoine ouvrait les volets de son appartement.
 
@@ -7061,52 +7061,52 @@ Il a souri.
 Il avait enfin compris quelque chose que Marguerite essayait de lui apprendre depuis le début :
 
 parfois, il suffit de regarder autour de soi pour découvrir que l'on n'est pas aussi seul qu'on le pensait.`,
-wordef: [
-  { mot: "volets", definition: "Wooden, metal, or plastic panels that cover a window and can be opened or closed.", contextExample: "Antoine ouvrait les volets de son appartement chaque matin.", synonyme: "panneaux de fenêtre" },
+  wordef: [
+    { mot: "volets", definition: "Wooden, metal, or plastic panels that cover a window and can be opened or closed.", contextExample: "Antoine ouvrait les volets de son appartement chaque matin.", synonyme: "panneaux de fenêtre" },
 
-  { mot: "rideau", definition: "A piece of cloth used to cover a window or separate a space.", contextExample: "La femme disparaissait derrière le rideau.", synonyme: "tenture" },
+    { mot: "rideau", definition: "A piece of cloth used to cover a window or separate a space.", contextExample: "La femme disparaissait derrière le rideau.", synonyme: "tenture" },
 
-  { mot: "absence", definition: "The fact that someone or something is not present where they are normally expected.", contextExample: "Son absence semblait inhabituelle.", synonyme: "manque" },
+    { mot: "absence", definition: "The fact that someone or something is not present where they are normally expected.", contextExample: "Son absence semblait inhabituelle.", synonyme: "manque" },
 
-  { mot: "inhabituel", definition: "Different from what normally happens or what is usual.", contextExample: "Son absence lui semblait inhabituelle.", synonyme: "anormal" },
+    { mot: "inhabituel", definition: "Different from what normally happens or what is usual.", contextExample: "Son absence lui semblait inhabituelle.", synonyme: "anormal" },
 
-  { mot: "tenir", definition: "To have or carry something in your hands.", contextExample: "La petite fille tenait un sac rempli de vêtements.", synonyme: "porter" },
+    { mot: "tenir", definition: "To have or carry something in your hands.", contextExample: "La petite fille tenait un sac rempli de vêtements.", synonyme: "porter" },
 
-  { mot: "baisser les yeux", definition: "To look downward, often because of shyness, sadness, or embarrassment.", contextExample: "La petite fille a baissé les yeux.", synonyme: "regarder vers le bas" },
+    { mot: "baisser les yeux", definition: "To look downward, often because of shyness, sadness, or embarrassment.", contextExample: "La petite fille a baissé les yeux.", synonyme: "regarder vers le bas" },
 
-  { mot: "hésiter", definition: "To pause because you are uncertain about what to say or do.", contextExample: "Antoine a hésité avant de poser sa question.", synonyme: "douter" },
+    { mot: "hésiter", definition: "To pause because you are uncertain about what to say or do.", contextExample: "Antoine a hésité avant de poser sa question.", synonyme: "douter" },
 
-  { mot: "aucun mot ne lui est venu", definition: "He could not think of anything to say at that moment.", contextExample: "Il a voulu lui répondre, mais aucun mot ne lui est venu.", synonyme: "ne pas savoir quoi dire" },
+    { mot: "aucun mot ne lui est venu", definition: "He could not think of anything to say at that moment.", contextExample: "Il a voulu lui répondre, mais aucun mot ne lui est venu.", synonyme: "ne pas savoir quoi dire" },
 
-  { mot: "ne pas avoir tort", definition: "To be correct about something, even if the statement may sound critical.", contextExample: "Elle a dit qu'il était toujours pressé. Il a reconnu qu'elle n'avait pas tort.", synonyme: "avoir raison" },
+    { mot: "ne pas avoir tort", definition: "To be correct about something, even if the statement may sound critical.", contextExample: "Elle a dit qu'il était toujours pressé. Il a reconnu qu'elle n'avait pas tort.", synonyme: "avoir raison" },
 
-  { mot: "remarquer", definition: "To notice something or become aware of it.", contextExample: "Antoine avait remarqué que la chaise était vide.", synonyme: "constater" },
+    { mot: "remarquer", definition: "To notice something or become aware of it.", contextExample: "Antoine avait remarqué que la chaise était vide.", synonyme: "constater" },
 
-  { mot: "faveur", definition: "A helpful action that someone asks another person to do for them.", contextExample: "Marguerite lui a demandé une faveur.", synonyme: "service" },
+    { mot: "faveur", definition: "A helpful action that someone asks another person to do for them.", contextExample: "Marguerite lui a demandé une faveur.", synonyme: "service" },
 
-  { mot: "rentrer", definition: "To return to a place, especially home.", contextExample: "Quelques jours plus tard, Marguerite est rentrée chez elle.", synonyme: "retourner" },
+    { mot: "rentrer", definition: "To return to a place, especially home.", contextExample: "Quelques jours plus tard, Marguerite est rentrée chez elle.", synonyme: "retourner" },
 
-  { mot: "faire un signe", definition: "To make a small movement with your hand, head, or another part of your body to communicate.", contextExample: "Marguerite lui a fait un signe de la main.", synonyme: "saluer" },
+    { mot: "faire un signe", definition: "To make a small movement with your hand, head, or another part of your body to communicate.", contextExample: "Marguerite lui a fait un signe de la main.", synonyme: "saluer" },
 
-  { mot: "se rendre compte", definition: "To realize or become aware of something.", contextExample: "Antoine s'est rendu compte qu'il connaissait très peu ses voisins.", synonyme: "réaliser" },
+    { mot: "se rendre compte", definition: "To realize or become aware of something.", contextExample: "Antoine s'est rendu compte qu'il connaissait très peu ses voisins.", synonyme: "réaliser" },
 
-  { mot: "proposer son aide", definition: "To offer to help someone with something.", contextExample: "Il a proposé son aide à un homme qui portait plusieurs sacs.", synonyme: "offrir son aide" },
+    { mot: "proposer son aide", definition: "To offer to help someone with something.", contextExample: "Il a proposé son aide à un homme qui portait plusieurs sacs.", synonyme: "offrir son aide" },
 
-  { mot: "avoir l'habitude de", definition: "To regularly do something because it has become a normal part of your life.", contextExample: "Ils avaient pris l'habitude de boire un café ensemble.", synonyme: "être habitué à" },
+    { mot: "avoir l'habitude de", definition: "To regularly do something because it has become a normal part of your life.", contextExample: "Ils avaient pris l'habitude de boire un café ensemble.", synonyme: "être habitué à" },
 
-  { mot: "peu à peu", definition: "Gradually, over a period of time.", contextExample: "Peu à peu, Antoine a commencé à connaître les habitants.", synonyme: "progressivement" },
+    { mot: "peu à peu", definition: "Gradually, over a period of time.", contextExample: "Peu à peu, Antoine a commencé à connaître les habitants.", synonyme: "progressivement" },
 
-  { mot: "descendre", definition: "To move from a higher place to a lower place.", contextExample: "Marguerite était simplement descendue chez une voisine.", synonyme: "aller en bas" },
+    { mot: "descendre", definition: "To move from a higher place to a lower place.", contextExample: "Marguerite était simplement descendue chez une voisine.", synonyme: "aller en bas" },
 
-  { mot: "regarder autour de soi", definition: "To look at the people or things surrounding you.", contextExample: "Il a compris qu'il suffisait de regarder autour de soi.", synonyme: "observer ce qui nous entoure" },
+    { mot: "regarder autour de soi", definition: "To look at the people or things surrounding you.", contextExample: "Il a compris qu'il suffisait de regarder autour de soi.", synonyme: "observer ce qui nous entoure" },
 
-  { mot: "aussi seul qu'on le pensait", definition: "Not as isolated or without company as one had believed.", contextExample: "Il a compris qu'il n'était pas aussi seul qu'il le pensait.", synonyme: "moins isolé qu'on ne le croyait" }
-]
-      }
-      ,{
-        id: 25,
-        date: 25,
-        txt: `Le manteau sur le dossier
+    { mot: "aussi seul qu'on le pensait", definition: "Not as isolated or without company as one had believed.", contextExample: "Il a compris qu'il n'était pas aussi seul qu'il le pensait.", synonyme: "moins isolé qu'on ne le croyait" }
+  ]
+}
+  , {
+  id: 25,
+  date: 25,
+  txt: `Le manteau sur le dossier
 
 Chaque matin, Sarah prenait son petit-déjeuner dans le même café avant d'aller travailler.
 
@@ -7303,52 +7303,52 @@ Pas parce qu'elle attend quelqu'un en particulier.
 Simplement parce qu'elle sait maintenant qu'une place libre peut parfois être une invitation.
 
 Et qu'un simple café peut suffire à commencer une conversation.`,
-wordef: [
-  { mot: "dossier", definition: "The back part of a chair that supports your back.", contextExample: "Il posait son manteau sur le dossier de la chaise.", synonyme: "partie arrière" },
+  wordef: [
+    { mot: "dossier", definition: "The back part of a chair that supports your back.", contextExample: "Il posait son manteau sur le dossier de la chaise.", synonyme: "partie arrière" },
 
-  { mot: "s'installer", definition: "To sit down or settle comfortably in a place.", contextExample: "Sarah s'installait toujours près de la fenêtre.", synonyme: "prendre place" },
+    { mot: "s'installer", definition: "To sit down or settle comfortably in a place.", contextExample: "Sarah s'installait toujours près de la fenêtre.", synonyme: "prendre place" },
 
-  { mot: "remarquer", definition: "To notice something or become aware of it.", contextExample: "Elle avait remarqué un homme qui venait presque tous les jours.", synonyme: "constater" },
+    { mot: "remarquer", definition: "To notice something or become aware of it.", contextExample: "Elle avait remarqué un homme qui venait presque tous les jours.", synonyme: "constater" },
 
-  { mot: "appartenir", definition: "To be owned by someone or to be someone's property.", contextExample: "Le manteau appartient à cet homme.", synonyme: "être à" },
+    { mot: "appartenir", definition: "To be owned by someone or to be someone's property.", contextExample: "Le manteau appartient à cet homme.", synonyme: "être à" },
 
-  { mot: "hésiter", definition: "To pause because you are uncertain about what to say or do.", contextExample: "Le serveur a hésité avant de répondre.", synonyme: "douter" },
+    { mot: "hésiter", definition: "To pause because you are uncertain about what to say or do.", contextExample: "Le serveur a hésité avant de répondre.", synonyme: "douter" },
 
-  { mot: "indiscret", definition: "Asking about something private or personal when it may not be appropriate to do so.", contextExample: "Je suis désolée si ma question est indiscrète.", synonyme: "trop curieux" },
+    { mot: "indiscret", definition: "Asking about something private or personal when it may not be appropriate to do so.", contextExample: "Je suis désolée si ma question est indiscrète.", synonyme: "trop curieux" },
 
-  { mot: "soulagé", definition: "Feeling less worried or anxious because a difficult situation has improved.", contextExample: "Sarah a été soulagée d'apprendre qu'Henri allait mieux.", synonyme: "rassuré" },
+    { mot: "soulagé", definition: "Feeling less worried or anxious because a difficult situation has improved.", contextExample: "Sarah a été soulagée d'apprendre qu'Henri allait mieux.", synonyme: "rassuré" },
 
-  { mot: "rituel", definition: "An action or series of actions that someone regularly does in the same way.", contextExample: "Prendre un café chaque matin était son petit rituel.", synonyme: "habitude" },
+    { mot: "rituel", definition: "An action or series of actions that someone regularly does in the same way.", contextExample: "Prendre un café chaque matin était son petit rituel.", synonyme: "habitude" },
 
-  { mot: "laisser sa place", definition: "To keep a place available for someone so that they can return to it.", contextExample: "Tant que son manteau était là, sa place l'attendait.", synonyme: "garder une place" },
+    { mot: "laisser sa place", definition: "To keep a place available for someone so that they can return to it.", contextExample: "Tant que son manteau était là, sa place l'attendait.", synonyme: "garder une place" },
 
-  { mot: "touchant", definition: "Causing strong feelings of emotion, sympathy, or affection.", contextExample: "Sarah a trouvé cette idée touchante.", synonyme: "émouvant" },
+    { mot: "touchant", definition: "Causing strong feelings of emotion, sympathy, or affection.", contextExample: "Sarah a trouvé cette idée touchante.", synonyme: "émouvant" },
 
-  { mot: "accueillir", definition: "To receive someone in a friendly or welcoming way.", contextExample: "Le serveur l'a accueilli avec un grand sourire.", synonyme: "recevoir" },
+    { mot: "accueillir", definition: "To receive someone in a friendly or welcoming way.", contextExample: "Le serveur l'a accueilli avec un grand sourire.", synonyme: "recevoir" },
 
-  { mot: "canne", definition: "A stick used to help a person walk when they have difficulty walking.", contextExample: "Henri marchait lentement avec une canne.", synonyme: "bâton de marche" },
+    { mot: "canne", definition: "A stick used to help a person walk when they have difficulty walking.", contextExample: "Henri marchait lentement avec une canne.", synonyme: "bâton de marche" },
 
-  { mot: "se tourner vers", definition: "To turn your body or attention toward a person or thing.", contextExample: "Henri s'est tourné vers Sarah.", synonyme: "se retourner vers" },
+    { mot: "se tourner vers", definition: "To turn your body or attention toward a person or thing.", contextExample: "Henri s'est tourné vers Sarah.", synonyme: "se retourner vers" },
 
-  { mot: "réaliser", definition: "To suddenly understand or become aware of something.", contextExample: "Sarah a réalisé qu'elle avait beaucoup remarqué Henri sans lui parler.", synonyme: "se rendre compte" },
+    { mot: "réaliser", definition: "To suddenly understand or become aware of something.", contextExample: "Sarah a réalisé qu'elle avait beaucoup remarqué Henri sans lui parler.", synonyme: "se rendre compte" },
 
-  { mot: "envie", definition: "A feeling of wanting to do or have something.", contextExample: "Sarah avait envie de changer de métier.", synonyme: "désir" },
+    { mot: "envie", definition: "A feeling of wanting to do or have something.", contextExample: "Sarah avait envie de changer de métier.", synonyme: "désir" },
 
-  { mot: "marquer une pause", definition: "To stop speaking or doing something briefly before continuing.", contextExample: "Henri a marqué une pause avant de répondre.", synonyme: "s'arrêter un instant" },
+    { mot: "marquer une pause", definition: "To stop speaking or doing something briefly before continuing.", contextExample: "Henri a marqué une pause avant de répondre.", synonyme: "s'arrêter un instant" },
 
-  { mot: "présence", definition: "The fact that someone or something is in a particular place.", contextExample: "La présence des autres lui faisait du bien.", synonyme: "fait d'être là" },
+    { mot: "présence", definition: "The fact that someone or something is in a particular place.", contextExample: "La présence des autres lui faisait du bien.", synonyme: "fait d'être là" },
 
-  { mot: "oser", definition: "To have enough courage to do something despite fear or uncertainty.", contextExample: "Sarah avait enfin osé changer de métier.", synonyme: "se risquer à" },
+    { mot: "oser", definition: "To have enough courage to do something despite fear or uncertainty.", contextExample: "Sarah avait enfin osé changer de métier.", synonyme: "se risquer à" },
 
-  { mot: "offrir", definition: "To give something to someone, often as a gesture of kindness or support.", contextExample: "Henri lui avait simplement offert un endroit où parler.", synonyme: "donner" },
+    { mot: "offrir", definition: "To give something to someone, often as a gesture of kindness or support.", contextExample: "Henri lui avait simplement offert un endroit où parler.", synonyme: "donner" },
 
-  { mot: "une invitation", definition: "Something that encourages or allows someone to come, join, or take part.", contextExample: "Une chaise libre peut parfois être une invitation.", synonyme: "proposition" }
-]
-      } 
-      ,{
-        id: 26,
-        date: 26,
-        txt: `La fenêtre éclairée
+    { mot: "une invitation", definition: "Something that encourages or allows someone to come, join, or take part.", contextExample: "Une chaise libre peut parfois être une invitation.", synonyme: "proposition" }
+  ]
+}
+  , {
+  id: 26,
+  date: 26,
+  txt: `La fenêtre éclairée
 
 Chaque soir, en rentrant du travail, Léa passait devant une petite maison située au bout de sa rue.
 
@@ -7589,52 +7589,52 @@ Elle avait compris que certaines lumières ne servent pas seulement à éclairer
 Elles disent simplement :
 
 « Quelqu'un est là. »`,
-wordef: [
-  { mot: "prêter attention à", definition: "To notice or pay attention to something.", contextExample: "Au début, elle n'y avait pas prêté attention.", synonyme: "faire attention à" },
+  wordef: [
+    { mot: "prêter attention à", definition: "To notice or pay attention to something.", contextExample: "Au début, elle n'y avait pas prêté attention.", synonyme: "faire attention à" },
 
-  { mot: "apercevoir", definition: "To see or notice someone or something, usually briefly or from a distance.", contextExample: "Elle a aperçu une vieille dame derrière la fenêtre.", synonyme: "voir" },
+    { mot: "apercevoir", definition: "To see or notice someone or something, usually briefly or from a distance.", contextExample: "Elle a aperçu une vieille dame derrière la fenêtre.", synonyme: "voir" },
 
-  { mot: "enveloppe", definition: "A paper container used for sending or holding a letter.", contextExample: "Léa a trouvé une petite enveloppe devant sa porte.", synonyme: "pochette" },
+    { mot: "enveloppe", definition: "A paper container used for sending or holding a letter.", contextExample: "Léa a trouvé une petite enveloppe devant sa porte.", synonyme: "pochette" },
 
-  { mot: "sonner", definition: "To press or use a bell to let someone know that you are at their door.", contextExample: "Léa a sonné chez Jeanne.", synonyme: "faire retentir la sonnette" },
+    { mot: "sonner", definition: "To press or use a bell to let someone know that you are at their door.", contextExample: "Léa a sonné chez Jeanne.", synonyme: "faire retentir la sonnette" },
 
-  { mot: "supposer", definition: "To believe that something is probably true, although you are not certain.", contextExample: "Je suppose que oui.", synonyme: "penser" },
+    { mot: "supposer", definition: "To believe that something is probably true, although you are not certain.", contextExample: "Je suppose que oui.", synonyme: "penser" },
 
-  { mot: "marquer une pause", definition: "To stop speaking or doing something for a short moment before continuing.", contextExample: "Jeanne a marqué une pause avant de répondre.", synonyme: "s'arrêter un instant" },
+    { mot: "marquer une pause", definition: "To stop speaking or doing something for a short moment before continuing.", contextExample: "Jeanne a marqué une pause avant de répondre.", synonyme: "s'arrêter un instant" },
 
-  { mot: "démarche", definition: "The particular way in which a person walks.", contextExample: "Jeanne reconnaissait certains habitants à leur démarche.", synonyme: "façon de marcher" },
+    { mot: "démarche", definition: "The particular way in which a person walks.", contextExample: "Jeanne reconnaissait certains habitants à leur démarche.", synonyme: "façon de marcher" },
 
-  { mot: "constater", definition: "To notice or discover a fact, especially after looking carefully.", contextExample: "Léa a constaté que la fenêtre était sombre.", synonyme: "remarquer" },
+    { mot: "constater", definition: "To notice or discover a fact, especially after looking carefully.", contextExample: "Léa a constaté que la fenêtre était sombre.", synonyme: "remarquer" },
 
-  { mot: "s'inquiéter", definition: "To become worried because you think something may be wrong.", contextExample: "Léa a commencé à s'inquiéter.", synonyme: "se faire du souci" },
+    { mot: "s'inquiéter", definition: "To become worried because you think something may be wrong.", contextExample: "Léa a commencé à s'inquiéter.", synonyme: "se faire du souci" },
 
-  { mot: "hospitaliser", definition: "To take someone to a hospital so that they can receive medical care.", contextExample: "Jeanne avait été hospitalisée pendant la nuit.", synonyme: "faire entrer à l'hôpital" },
+    { mot: "hospitaliser", definition: "To take someone to a hospital so that they can receive medical care.", contextExample: "Jeanne avait été hospitalisée pendant la nuit.", synonyme: "faire entrer à l'hôpital" },
 
-  { mot: "fatigué", definition: "Having little energy because of illness, effort, or lack of rest.", contextExample: "Jeanne était fatiguée, mais elle souriait.", synonyme: "épuisé" },
+    { mot: "fatigué", definition: "Having little energy because of illness, effort, or lack of rest.", contextExample: "Jeanne était fatiguée, mais elle souriait.", synonyme: "épuisé" },
 
-  { mot: "rentrer", definition: "To return to your home or another place where you normally stay.", contextExample: "Jeanne est rentrée chez elle quelques jours plus tard.", synonyme: "retourner" },
+    { mot: "rentrer", definition: "To return to your home or another place where you normally stay.", contextExample: "Jeanne est rentrée chez elle quelques jours plus tard.", synonyme: "retourner" },
 
-  { mot: "se faire un signe", definition: "To make a small movement with your hand or head to communicate with someone.", contextExample: "Elles se faisaient simplement un signe.", synonyme: "saluer" },
+    { mot: "se faire un signe", definition: "To make a small movement with your hand or head to communicate with someone.", contextExample: "Elles se faisaient simplement un signe.", synonyme: "saluer" },
 
-  { mot: "courrier", definition: "Letters and other items delivered by a postal service.", contextExample: "Léa pouvait aider Jeanne à prendre son courrier.", synonyme: "lettres" },
+    { mot: "courrier", definition: "Letters and other items delivered by a postal service.", contextExample: "Léa pouvait aider Jeanne à prendre son courrier.", synonyme: "lettres" },
 
-  { mot: "être pleine", definition: "To contain as much as it can hold, with no or very little space left.", contextExample: "Si la boîte aux lettres est pleine, vous pouvez m'aider.", synonyme: "remplie" },
+    { mot: "être pleine", definition: "To contain as much as it can hold, with no or very little space left.", contextExample: "Si la boîte aux lettres est pleine, vous pouvez m'aider.", synonyme: "remplie" },
 
-  { mot: "de tout et de rien", definition: "About many ordinary or unimportant subjects without a specific topic.", contextExample: "Elles parlaient de tout et de rien.", synonyme: "de choses diverses" },
+    { mot: "de tout et de rien", definition: "About many ordinary or unimportant subjects without a specific topic.", contextExample: "Elles parlaient de tout et de rien.", synonyme: "de choses diverses" },
 
-  { mot: "serrer dans ses bras", definition: "To hold someone closely with your arms as a sign of affection or comfort.", contextExample: "Léa l'a serrée dans ses bras.", synonyme: "prendre dans ses bras" },
+    { mot: "serrer dans ses bras", definition: "To hold someone closely with your arms as a sign of affection or comfort.", contextExample: "Léa l'a serrée dans ses bras.", synonyme: "prendre dans ses bras" },
 
-  { mot: "manquer à quelqu'un", definition: "To be missed by someone because your absence makes them feel your absence.", contextExample: "Vous allez me manquer.", synonyme: "être regretté" },
+    { mot: "manquer à quelqu'un", definition: "To be missed by someone because your absence makes them feel your absence.", contextExample: "Vous allez me manquer.", synonyme: "être regretté" },
 
-  { mot: "avoir besoin de", definition: "To require someone or something because it is useful or necessary.", contextExample: "Une lumière peut être vue par quelqu'un qui en a besoin.", synonyme: "nécessiter" },
+    { mot: "avoir besoin de", definition: "To require someone or something because it is useful or necessary.", contextExample: "Une lumière peut être vue par quelqu'un qui en a besoin.", synonyme: "nécessiter" },
 
-  { mot: "éclairer", definition: "To provide light so that a place or object can be seen.", contextExample: "Certaines lumières ne servent pas seulement à éclairer une pièce.", synonyme: "illuminer" }
-]
-      } 
-      ,{
-        id: 27,
-        date: 27,
-        txt: `Le banc qui changeait de place
+    { mot: "éclairer", definition: "To provide light so that a place or object can be seen.", contextExample: "Certaines lumières ne servent pas seulement à éclairer une pièce.", synonyme: "illuminer" }
+  ]
+}
+  , {
+  id: 27,
+  date: 27,
+  txt: `Le banc qui changeait de place
 
 Depuis quelques semaines, Inès avait remarqué un détail étrange dans son quartier.
 
@@ -7859,52 +7859,52 @@ Et la vieille dame, elle, continue de découvrir chaque semaine un nouvel endroi
 Elle ne voyage peut-être plus très loin.
 
 Mais grâce à un simple banc, le quartier vient à elle.`,
-wordef: [
-  { mot: "remarquer", definition: "To notice something or become aware of something.", contextExample: "Inès avait remarqué que le banc changeait souvent de place.", synonyme: "constater" },
+  wordef: [
+    { mot: "remarquer", definition: "To notice something or become aware of something.", contextExample: "Inès avait remarqué que le banc changeait souvent de place.", synonyme: "constater" },
 
-  { mot: "déplacer", definition: "To move something from one place to another.", contextExample: "Son fils déplaçait le banc chaque semaine.", synonyme: "bouger" },
+    { mot: "déplacer", definition: "To move something from one place to another.", contextExample: "Son fils déplaçait le banc chaque semaine.", synonyme: "bouger" },
 
-  { mot: "camionnette", definition: "A small vehicle used mainly for transporting things.", contextExample: "Une camionnette est arrivée devant le jardin.", synonyme: "petit véhicule" },
+    { mot: "camionnette", definition: "A small vehicle used mainly for transporting things.", contextExample: "Une camionnette est arrivée devant le jardin.", synonyme: "petit véhicule" },
 
-  { mot: "charger", definition: "To put something into a vehicle or container so that it can be transported.", contextExample: "L'homme a chargé le banc dans la camionnette.", synonyme: "mettre dans un véhicule" },
+    { mot: "charger", definition: "To put something into a vehicle or container so that it can be transported.", contextExample: "L'homme a chargé le banc dans la camionnette.", synonyme: "mettre dans un véhicule" },
 
-  { mot: "installer", definition: "To put something in a particular place so that it can be used.", contextExample: "Il a installé le banc devant une petite maison.", synonyme: "placer" },
+    { mot: "installer", definition: "To put something in a particular place so that it can be used.", contextExample: "Il a installé le banc devant une petite maison.", synonyme: "placer" },
 
-  { mot: "se lasser", definition: "To become tired or bored with something after doing or experiencing it repeatedly.", contextExample: "La vieille dame ne se lassait jamais de ces promenades.", synonyme: "se fatiguer de" },
+    { mot: "se lasser", definition: "To become tired or bored with something after doing or experiencing it repeatedly.", contextExample: "La vieille dame ne se lassait jamais de ces promenades.", synonyme: "se fatiguer de" },
 
-  { mot: "avoir des difficultés à", definition: "To find it difficult to do something.", contextExample: "Elle avait des difficultés à marcher longtemps.", synonyme: "avoir du mal à" },
+    { mot: "avoir des difficultés à", definition: "To find it difficult to do something.", contextExample: "Elle avait des difficultés à marcher longtemps.", synonyme: "avoir du mal à" },
 
-  { mot: "autrefois", definition: "At a time in the past, especially when talking about a period that is now finished.", contextExample: "Autrefois, elle sortait tous les matins.", synonyme: "dans le passé" },
+    { mot: "autrefois", definition: "At a time in the past, especially when talking about a period that is now finished.", contextExample: "Autrefois, elle sortait tous les matins.", synonyme: "dans le passé" },
 
-  { mot: "ainsi", definition: "In this way; by doing or being something in a particular way.", contextExample: "Ainsi, elle pouvait sortir sans marcher longtemps.", synonyme: "de cette manière" },
+    { mot: "ainsi", definition: "In this way; by doing or being something in a particular way.", contextExample: "Ainsi, elle pouvait sortir sans marcher longtemps.", synonyme: "de cette manière" },
 
-  { mot: "paysage", definition: "The view of a place, especially the natural or visible features around you.", contextExample: "Changer de paysage lui donnait l'impression de voyager.", synonyme: "vue" },
+    { mot: "paysage", definition: "The view of a place, especially the natural or visible features around you.", contextExample: "Changer de paysage lui donnait l'impression de voyager.", synonyme: "vue" },
 
-  { mot: "hausser les épaules", definition: "To raise your shoulders to show that you do not know, care, or have an opinion.", contextExample: "L'homme a haussé les épaules.", synonyme: "faire un geste d'indifférence" },
+    { mot: "hausser les épaules", definition: "To raise your shoulders to show that you do not know, care, or have an opinion.", contextExample: "L'homme a haussé les épaules.", synonyme: "faire un geste d'indifférence" },
 
-  { mot: "représenter", definition: "To symbolize or have a particular meaning beyond its ordinary function.", contextExample: "Le banc représentait quelque chose de plus important.", synonyme: "symboliser" },
+    { mot: "représenter", definition: "To symbolize or have a particular meaning beyond its ordinary function.", contextExample: "Le banc représentait quelque chose de plus important.", synonyme: "symboliser" },
 
-  { mot: "s'arrêter", definition: "To stop moving or stop what you are doing for a moment.", contextExample: "Certaines personnes s'arrêtaient pour parler avec elle.", synonyme: "faire une pause" },
+    { mot: "s'arrêter", definition: "To stop moving or stop what you are doing for a moment.", contextExample: "Certaines personnes s'arrêtaient pour parler avec elle.", synonyme: "faire une pause" },
 
-  { mot: "s'occuper de", definition: "To take care of someone or something or deal with a particular task.", contextExample: "Le fils n'avait plus besoin de s'occuper du banc.", synonyme: "prendre en charge" },
+    { mot: "s'occuper de", definition: "To take care of someone or something or deal with a particular task.", contextExample: "Le fils n'avait plus besoin de s'occuper du banc.", synonyme: "prendre en charge" },
 
-  { mot: "s'occuper de quelque chose", definition: "To be responsible for doing something or taking care of it.", contextExample: "Les habitants se sont occupés du banc pendant son absence.", synonyme: "prendre soin de" },
+    { mot: "s'occuper de quelque chose", definition: "To be responsible for doing something or taking care of it.", contextExample: "Les habitants se sont occupés du banc pendant son absence.", synonyme: "prendre soin de" },
 
-  { mot: "exactement", definition: "In a completely correct or precise way; without any difference.", contextExample: "Personne ne savait exactement où le banc serait le lendemain.", synonyme: "précisément" },
+    { mot: "exactement", definition: "In a completely correct or precise way; without any difference.", contextExample: "Personne ne savait exactement où le banc serait le lendemain.", synonyme: "précisément" },
 
-  { mot: "désormais", definition: "From this point forward; from now on.", contextExample: "Désormais, les habitants faisaient attention au banc.", synonyme: "à partir de maintenant" },
+    { mot: "désormais", definition: "From this point forward; from now on.", contextExample: "Désormais, les habitants faisaient attention au banc.", synonyme: "à partir de maintenant" },
 
-  { mot: "venir à quelqu'un", definition: "To come toward someone or reach someone, sometimes figuratively.", contextExample: "Le quartier venait à elle.", synonyme: "se rapprocher de" },
+    { mot: "venir à quelqu'un", definition: "To come toward someone or reach someone, sometimes figuratively.", contextExample: "Le quartier venait à elle.", synonyme: "se rapprocher de" },
 
-  { mot: "grâce à", definition: "Because of someone or something that produces a positive result.", contextExample: "Grâce à ce banc, elle continuait à découvrir son quartier.", synonyme: "avec l'aide de" },
+    { mot: "grâce à", definition: "Because of someone or something that produces a positive result.", contextExample: "Grâce à ce banc, elle continuait à découvrir son quartier.", synonyme: "avec l'aide de" },
 
-  { mot: "un nouvel endroit", definition: "A place that someone has not visited or experienced before.", contextExample: "Chaque semaine, elle découvrait un nouvel endroit.", synonyme: "un lieu différent" }
-]
-      } 
-      ,{
-        id: 28,
-        date: 28,
-        txt: `La porte du jardin
+    { mot: "un nouvel endroit", definition: "A place that someone has not visited or experienced before.", contextExample: "Chaque semaine, elle découvrait un nouvel endroit.", synonyme: "un lieu différent" }
+  ]
+}
+  , {
+  id: 28,
+  date: 28,
+  txt: `La porte du jardin
 
 Tous les dimanches matin, Mehdi faisait une longue promenade dans son quartier.
 
@@ -8143,52 +8143,52 @@ Une bonne idée n'a pas besoin de rester à l'endroit où elle est née.
 Elle peut changer de lieu, passer d'une personne à une autre et continuer à avancer.
 
 Et parfois, il suffit d'une petite phrase sur un morceau de papier pour pousser quelqu'un à faire ce qu'il n'osait pas faire.`,
-wordef: [
-  { mot: "destination", definition: "The place where someone is going or intends to go.", contextExample: "Il aimait marcher sans avoir de destination précise.", synonyme: "lieu d'arrivée" },
+  wordef: [
+    { mot: "destination", definition: "The place where someone is going or intends to go.", contextExample: "Il aimait marcher sans avoir de destination précise.", synonyme: "lieu d'arrivée" },
 
-  { mot: "apercevoir", definition: "To see or notice someone or something, usually briefly or from a distance.", contextExample: "On apercevait un petit jardin derrière la porte.", synonyme: "voir" },
+    { mot: "apercevoir", definition: "To see or notice someone or something, usually briefly or from a distance.", contextExample: "On apercevait un petit jardin derrière la porte.", synonyme: "voir" },
 
-  { mot: "pousser", definition: "To move something away from you by using force with your body or hands.", contextExample: "Mehdi a poussé doucement la porte.", synonyme: "faire avancer" },
+    { mot: "pousser", definition: "To move something away from you by using force with your body or hands.", contextExample: "Mehdi a poussé doucement la porte.", synonyme: "faire avancer" },
 
-  { mot: "fixer", definition: "To attach something firmly to a surface or object.", contextExample: "Un petit panneau était fixé sur un arbre.", synonyme: "attacher" },
+    { mot: "fixer", definition: "To attach something firmly to a surface or object.", contextExample: "Un petit panneau était fixé sur un arbre.", synonyme: "attacher" },
 
-  { mot: "plier", definition: "To bend something so that one part lies over another part.", contextExample: "Les petits papiers étaient pliés dans la boîte.", synonyme: "replier" },
+    { mot: "plier", definition: "To bend something so that one part lies over another part.", contextExample: "Les petits papiers étaient pliés dans la boîte.", synonyme: "replier" },
 
-  { mot: "au hasard", definition: "Without choosing according to a particular plan or reason.", contextExample: "Mehdi a pris un papier au hasard.", synonyme: "sans choisir" },
+    { mot: "au hasard", definition: "Without choosing according to a particular plan or reason.", contextExample: "Mehdi a pris un papier au hasard.", synonyme: "sans choisir" },
 
-  { mot: "repousser", definition: "To delay doing something until a later time.", contextExample: "Il faisait quelque chose qu'il repoussait depuis des mois.", synonyme: "remettre à plus tard" },
+    { mot: "repousser", definition: "To delay doing something until a later time.", contextExample: "Il faisait quelque chose qu'il repoussait depuis des mois.", synonyme: "remettre à plus tard" },
 
-  { mot: "soigné", definition: "Done carefully and neatly, with attention to detail.", contextExample: "Certains papiers étaient écrits avec une écriture très soignée.", synonyme: "propre" },
+    { mot: "soigné", definition: "Done carefully and neatly, with attention to detail.", contextExample: "Certains papiers étaient écrits avec une écriture très soignée.", synonyme: "propre" },
 
-  { mot: "faute", definition: "A mistake in writing, spelling, grammar, or another activity.", contextExample: "Certains messages étaient remplis de fautes.", synonyme: "erreur" },
+    { mot: "faute", definition: "A mistake in writing, spelling, grammar, or another activity.", contextExample: "Certains messages étaient remplis de fautes.", synonyme: "erreur" },
 
-  { mot: "par curiosité", definition: "Because you want to know or discover something, without another particular reason.", contextExample: "Certains visiteurs venaient simplement par curiosité.", synonyme: "pour savoir" },
+    { mot: "par curiosité", definition: "Because you want to know or discover something, without another particular reason.", contextExample: "Certains visiteurs venaient simplement par curiosité.", synonyme: "pour savoir" },
 
-  { mot: "démissionner", definition: "To officially leave a job by telling your employer that you no longer want to work there.", contextExample: "Elle venait de démissionner après trois années difficiles.", synonyme: "quitter son emploi" },
+    { mot: "démissionner", definition: "To officially leave a job by telling your employer that you no longer want to work there.", contextExample: "Elle venait de démissionner après trois années difficiles.", synonyme: "quitter son emploi" },
 
-  { mot: "faire réfléchir", definition: "To make someone think carefully about something.", contextExample: "Certaines phrases lui faisaient vraiment réfléchir.", synonyme: "pousser à penser" },
+    { mot: "faire réfléchir", definition: "To make someone think carefully about something.", contextExample: "Certaines phrases lui faisaient vraiment réfléchir.", synonyme: "pousser à penser" },
 
-  { mot: "avoir quelque chose en commun", definition: "To share a characteristic, experience, interest, or idea with someone else.", contextExample: "Tous les messages avaient quelque chose en commun.", synonyme: "partager un point commun" },
+    { mot: "avoir quelque chose en commun", definition: "To share a characteristic, experience, interest, or idea with someone else.", contextExample: "Tous les messages avaient quelque chose en commun.", synonyme: "partager un point commun" },
 
-  { mot: "déçu", definition: "Feeling sad because something was not as good or successful as you had hoped.", contextExample: "Mehdi a été déçu de voir le jardin fermé.", synonyme: "désappointé" },
+    { mot: "déçu", definition: "Feeling sad because something was not as good or successful as you had hoped.", contextExample: "Mehdi a été déçu de voir le jardin fermé.", synonyme: "désappointé" },
 
-  { mot: "disparaître", definition: "To stop being visible or to no longer exist in a particular place.", contextExample: "L'endroit pouvait disparaître sans que l'idée disparaisse.", synonyme: "cesser d'exister" },
+    { mot: "disparaître", definition: "To stop being visible or to no longer exist in a particular place.", contextExample: "L'endroit pouvait disparaître sans que l'idée disparaisse.", synonyme: "cesser d'exister" },
 
-  { mot: "déplacer", definition: "To move something from one place to another.", contextExample: "Quelqu'un avait déplacé la boîte devant la porte.", synonyme: "bouger" },
+    { mot: "déplacer", definition: "To move something from one place to another.", contextExample: "Quelqu'un avait déplacé la boîte devant la porte.", synonyme: "bouger" },
 
-  { mot: "naître", definition: "To begin to exist or develop.", contextExample: "Une bonne idée n'a pas besoin de rester à l'endroit où elle est née.", synonyme: "commencer" },
+    { mot: "naître", definition: "To begin to exist or develop.", contextExample: "Une bonne idée n'a pas besoin de rester à l'endroit où elle est née.", synonyme: "commencer" },
 
-  { mot: "passer d'une personne à une autre", definition: "To move or be transmitted from one person to another.", contextExample: "L'idée pouvait passer d'une personne à une autre.", synonyme: "se transmettre" },
+    { mot: "passer d'une personne à une autre", definition: "To move or be transmitted from one person to another.", contextExample: "L'idée pouvait passer d'une personne à une autre.", synonyme: "se transmettre" },
 
-  { mot: "oser", definition: "To have enough courage to do something despite fear or uncertainty.", contextExample: "Il a fait ce qu'il n'osait pas faire auparavant.", synonyme: "se risquer à" },
+    { mot: "oser", definition: "To have enough courage to do something despite fear or uncertainty.", contextExample: "Il a fait ce qu'il n'osait pas faire auparavant.", synonyme: "se risquer à" },
 
-  { mot: "faire le premier pas", definition: "To take the first action needed to begin something or change a situation.", contextExample: "La phrase lui a donné une raison de faire le premier pas.", synonyme: "commencer" }
-]
-      } 
-      ,{
-        id: 29,
-        date: 29,
-        txt: `La clé du casier 18
+    { mot: "faire le premier pas", definition: "To take the first action needed to begin something or change a situation.", contextExample: "La phrase lui a donné une raison de faire le premier pas.", synonyme: "commencer" }
+  ]
+}
+  , {
+  id: 29,
+  date: 29,
+  txt: `La clé du casier 18
 
 Tous les vendredis, Lina allait à la piscine municipale après son travail.
 
@@ -8411,52 +8411,52 @@ Une petite plaque a été installée dessus :
 Lina passe encore devant chaque vendredi.
 
 Et chaque fois qu'elle voit la petite plaque, elle se rappelle qu'une chose apparemment insignifiante peut parfois avoir une importance que personne ne pouvait prévoir.`,
-wordef: [
-  { mot: "vestiaire", definition: "A room where people change their clothes, especially before or after doing a sport.", contextExample: "Lina est entrée dans les vestiaires après sa séance.", synonyme: "salle pour se changer" },
+  wordef: [
+    { mot: "vestiaire", definition: "A room where people change their clothes, especially before or after doing a sport.", contextExample: "Lina est entrée dans les vestiaires après sa séance.", synonyme: "salle pour se changer" },
 
-  { mot: "séance", definition: "A period of time spent doing a particular activity.", contextExample: "Après sa séance de natation, elle est rentrée chez elle.", synonyme: "période d'activité" },
+    { mot: "séance", definition: "A period of time spent doing a particular activity.", contextExample: "Après sa séance de natation, elle est rentrée chez elle.", synonyme: "période d'activité" },
 
-  { mot: "casier", definition: "A small locked compartment used to store personal belongings.", contextExample: "Elle a ouvert son casier pour prendre ses affaires.", synonyme: "compartiment" },
+    { mot: "casier", definition: "A small locked compartment used to store personal belongings.", contextExample: "Elle a ouvert son casier pour prendre ses affaires.", synonyme: "compartiment" },
 
-  { mot: "appartenir", definition: "To be owned by someone.", contextExample: "La clé appartenait probablement à quelqu'un.", synonyme: "être à" },
+    { mot: "appartenir", definition: "To be owned by someone.", contextExample: "La clé appartenait probablement à quelqu'un.", synonyme: "être à" },
 
-  { mot: "rapporter", definition: "To take something back to the place or person it belongs to.", contextExample: "Lina a rapporté la clé à l'accueil.", synonyme: "rendre" },
+    { mot: "rapporter", definition: "To take something back to the place or person it belongs to.", contextExample: "Lina a rapporté la clé à l'accueil.", synonyme: "rendre" },
 
-  { mot: "reconnaître", definition: "To identify someone or something because you have seen or known it before.", contextExample: "Lina a reconnu la voix de la jeune femme.", synonyme: "identifier" },
+    { mot: "reconnaître", definition: "To identify someone or something because you have seen or known it before.", contextExample: "Lina a reconnu la voix de la jeune femme.", synonyme: "identifier" },
 
-  { mot: "repousser", definition: "To delay doing something until a later time.", contextExample: "Elle avait repoussé le moment de revenir à la piscine.", synonyme: "remettre à plus tard" },
+    { mot: "repousser", definition: "To delay doing something until a later time.", contextExample: "Elle avait repoussé le moment de revenir à la piscine.", synonyme: "remettre à plus tard" },
 
-  { mot: "baisser les yeux", definition: "To look downward, often because of sadness, embarrassment, or emotion.", contextExample: "Clara a baissé les yeux avant de continuer.", synonyme: "regarder vers le bas" },
+    { mot: "baisser les yeux", definition: "To look downward, often because of sadness, embarrassment, or emotion.", contextExample: "Clara a baissé les yeux avant de continuer.", synonyme: "regarder vers le bas" },
 
-  { mot: "fréquenter", definition: "To regularly go to or spend time in a particular place.", contextExample: "Les anciens nageurs qui avaient fréquenté la piscine.", synonyme: "aller régulièrement à" },
+    { mot: "fréquenter", definition: "To regularly go to or spend time in a particular place.", contextExample: "Les anciens nageurs qui avaient fréquenté la piscine.", synonyme: "aller régulièrement à" },
 
-  { mot: "disparaître", definition: "To stop existing, being visible, or being remembered.", contextExample: "Elle ne voulait pas laisser ces souvenirs disparaître.", synonyme: "cesser d'exister" },
+    { mot: "disparaître", definition: "To stop existing, being visible, or being remembered.", contextExample: "Elle ne voulait pas laisser ces souvenirs disparaître.", synonyme: "cesser d'exister" },
 
-  { mot: "progressivement", definition: "Slowly, little by little, over a period of time.", contextExample: "Le mur s'est rempli progressivement.", synonyme: "peu à peu" },
+    { mot: "progressivement", definition: "Slowly, little by little, over a period of time.", contextExample: "Le mur s'est rempli progressivement.", synonyme: "peu à peu" },
 
-  { mot: "décennie", definition: "A period of ten years.", contextExample: "La photographie avait été prise plusieurs décennies auparavant.", synonyme: "période de dix ans" },
+    { mot: "décennie", definition: "A period of ten years.", contextExample: "La photographie avait été prise plusieurs décennies auparavant.", synonyme: "période de dix ans" },
 
-  { mot: "insignifiant", definition: "Not important or not having much value or effect.", contextExample: "Elle avait cru qu'elle avait trouvé un objet insignifiant.", synonyme: "sans importance" },
+    { mot: "insignifiant", definition: "Not important or not having much value or effect.", contextExample: "Elle avait cru qu'elle avait trouvé un objet insignifiant.", synonyme: "sans importance" },
 
-  { mot: "apparemment", definition: "According to what can be seen or understood, although the reality may be different.", contextExample: "Une chose apparemment insignifiante peut avoir une grande importance.", synonyme: "en apparence" },
+    { mot: "apparemment", definition: "According to what can be seen or understood, although the reality may be different.", contextExample: "Une chose apparemment insignifiante peut avoir une grande importance.", synonyme: "en apparence" },
 
-  { mot: "prévoir", definition: "To think about or imagine something before it happens.", contextExample: "Personne ne pouvait prévoir ce qui allait arriver.", synonyme: "anticiper" },
+    { mot: "prévoir", definition: "To think about or imagine something before it happens.", contextExample: "Personne ne pouvait prévoir ce qui allait arriver.", synonyme: "anticiper" },
 
-  { mot: "conserver", definition: "To keep something instead of throwing it away or getting rid of it.", contextExample: "La piscine a décidé de conserver le casier.", synonyme: "garder" },
+    { mot: "conserver", definition: "To keep something instead of throwing it away or getting rid of it.", contextExample: "La piscine a décidé de conserver le casier.", synonyme: "garder" },
 
-  { mot: "plaque", definition: "A flat piece of metal or another material placed on a surface, often with words written on it.", contextExample: "Une petite plaque a été installée sur le casier.", synonyme: "panneau" },
+    { mot: "plaque", definition: "A flat piece of metal or another material placed on a surface, often with words written on it.", contextExample: "Une petite plaque a été installée sur le casier.", synonyme: "panneau" },
 
-  { mot: "souvenir", definition: "Something remembered from the past, or something that helps you remember the past.", contextExample: "La photographie lui rappelait un souvenir important.", synonyme: "mémoire" },
+    { mot: "souvenir", definition: "Something remembered from the past, or something that helps you remember the past.", contextExample: "La photographie lui rappelait un souvenir important.", synonyme: "mémoire" },
 
-  { mot: "insister", definition: "To continue saying or doing something because you strongly want it to happen.", contextExample: "Elle a insisté pour créer un mur de photographies.", synonyme: "maintenir sa demande" },
+    { mot: "insister", definition: "To continue saying or doing something because you strongly want it to happen.", contextExample: "Elle a insisté pour créer un mur de photographies.", synonyme: "maintenir sa demande" },
 
-  { mot: "apparemment", definition: "As far as can be understood from what is visible or known, although it may not be certain.", contextExample: "L'objet semblait apparemment sans importance.", synonyme: "en apparence" }
-]
-      } 
-      ,{
-        id: 30,
-        date: 30,
-        txt: `La lumière du dernier étage
+    { mot: "apparemment", definition: "As far as can be understood from what is visible or known, although it may not be certain.", contextExample: "L'objet semblait apparemment sans importance.", synonyme: "en apparence" }
+  ]
+}
+  , {
+  id: 30,
+  date: 30,
+  txt: `La lumière du dernier étage
 
 Depuis quelques semaines, Yassine remarquait une lumière étrange dans l'immeuble d'en face.
 
@@ -8643,52 +8643,52 @@ Il a compris que certaines habitudes ne disparaissent pas lorsqu'elles n'ont plu
 Elles restent parce qu'elles portent une histoire.
 
 Et parfois, une simple lumière peut devenir le souvenir d'une personne qui vous attend.`,
-wordef: [
-  { mot: "dernier étage", definition: "The highest floor of a building.", contextExample: "Une lumière étrange venait du dernier étage.", synonyme: "étage supérieur" },
+  wordef: [
+    { mot: "dernier étage", definition: "The highest floor of a building.", contextExample: "Une lumière étrange venait du dernier étage.", synonyme: "étage supérieur" },
 
-  { mot: "sombre", definition: "Having little or no light.", contextExample: "La fenêtre est restée sombre pendant plusieurs jours.", synonyme: "obscur" },
+    { mot: "sombre", definition: "Having little or no light.", contextExample: "La fenêtre est restée sombre pendant plusieurs jours.", synonyme: "obscur" },
 
-  { mot: "silhouette", definition: "The dark or general shape of a person seen from a distance.", contextExample: "Une silhouette est apparue derrière la vitre.", synonyme: "forme" },
+    { mot: "silhouette", definition: "The dark or general shape of a person seen from a distance.", contextExample: "Une silhouette est apparue derrière la vitre.", synonyme: "forme" },
 
-  { mot: "vitre", definition: "A sheet of glass in a window or door.", contextExample: "L'homme est apparu derrière la vitre.", synonyme: "verre de fenêtre" },
+    { mot: "vitre", definition: "A sheet of glass in a window or door.", contextExample: "L'homme est apparu derrière la vitre.", synonyme: "verre de fenêtre" },
 
-  { mot: "hocher la tête", definition: "To move your head up and down to show agreement or understanding.", contextExample: "La vieille femme a hoché la tête.", synonyme: "faire oui de la tête" },
+    { mot: "hocher la tête", definition: "To move your head up and down to show agreement or understanding.", contextExample: "La vieille femme a hoché la tête.", synonyme: "faire oui de la tête" },
 
-  { mot: "tristement", definition: "In a sad manner or with sadness.", contextExample: "Elle a souri tristement.", synonyme: "avec tristesse" },
+    { mot: "tristement", definition: "In a sad manner or with sadness.", contextExample: "Elle a souri tristement.", synonyme: "avec tristesse" },
 
-  { mot: "programmé", definition: "Set in advance to operate or happen at a particular time.", contextExample: "Il y avait une petite horloge programmée.", synonyme: "réglé" },
+    { mot: "programmé", definition: "Set in advance to operate or happen at a particular time.", contextExample: "Il y avait une petite horloge programmée.", synonyme: "réglé" },
 
-  { mot: "s'installer", definition: "To begin living or staying in a place.", contextExample: "Adam s'est installé dans la ville.", synonyme: "établir sa résidence" },
+    { mot: "s'installer", definition: "To begin living or staying in a place.", contextExample: "Adam s'est installé dans la ville.", synonyme: "établir sa résidence" },
 
-  { mot: "tendre la main", definition: "To extend your hand toward someone, often as a greeting or invitation.", contextExample: "Adam lui a tendu la main.", synonyme: "présenter sa main" },
+    { mot: "tendre la main", definition: "To extend your hand toward someone, often as a greeting or invitation.", contextExample: "Adam lui a tendu la main.", synonyme: "présenter sa main" },
 
-  { mot: "couloir", definition: "A narrow passage inside a building that connects different rooms.", contextExample: "Ils ont discuté quelques minutes dans le couloir.", synonyme: "passage" },
+    { mot: "couloir", definition: "A narrow passage inside a building that connects different rooms.", contextExample: "Ils ont discuté quelques minutes dans le couloir.", synonyme: "passage" },
 
-  { mot: "désormais", definition: "From this time forward; from now on.", contextExample: "Il travaillait désormais dans une autre ville.", synonyme: "à partir de maintenant" },
+    { mot: "désormais", definition: "From this time forward; from now on.", contextExample: "Il travaillait désormais dans une autre ville.", synonyme: "à partir de maintenant" },
 
-  { mot: "attendre quelqu'un", definition: "To remain ready or in a place until someone arrives.", contextExample: "Il voulait qu'il y ait toujours une lumière qui l'attende.", synonyme: "patienter pour quelqu'un" },
+    { mot: "attendre quelqu'un", definition: "To remain ready or in a place until someone arrives.", contextExample: "Il voulait qu'il y ait toujours une lumière qui l'attende.", synonyme: "patienter pour quelqu'un" },
 
-  { mot: "rappeler", definition: "To make someone remember a person, thing, or experience.", contextExample: "La lumière lui rappelait sa famille.", synonyme: "faire souvenir de" },
+    { mot: "rappeler", definition: "To make someone remember a person, thing, or experience.", contextExample: "La lumière lui rappelait sa famille.", synonyme: "faire souvenir de" },
 
-  { mot: "fonction", definition: "The purpose or role that something has.", contextExample: "Cette habitude n'avait plus la même fonction.", synonyme: "rôle" },
+    { mot: "fonction", definition: "The purpose or role that something has.", contextExample: "Cette habitude n'avait plus la même fonction.", synonyme: "rôle" },
 
-  { mot: "porter une histoire", definition: "To contain or represent a story, memory, or personal meaning.", contextExample: "Certaines habitudes portent une histoire.", synonyme: "conserver une histoire" },
+    { mot: "porter une histoire", definition: "To contain or represent a story, memory, or personal meaning.", contextExample: "Certaines habitudes portent une histoire.", synonyme: "conserver une histoire" },
 
-  { mot: "ampoule", definition: "A small electric object that produces light when it is switched on.", contextExample: "Yassine lui a donné une petite ampoule.", synonyme: "lampe électrique" },
+    { mot: "ampoule", definition: "A small electric object that produces light when it is switched on.", contextExample: "Yassine lui a donné une petite ampoule.", synonyme: "lampe électrique" },
 
-  { mot: "ailleurs", definition: "In or to another place.", contextExample: "Il travaillait ailleurs depuis plusieurs mois.", synonyme: "dans un autre endroit" },
+    { mot: "ailleurs", definition: "In or to another place.", contextExample: "Il travaillait ailleurs depuis plusieurs mois.", synonyme: "dans un autre endroit" },
 
-  { mot: "revenir", definition: "To return to a place or situation.", contextExample: "Il savait qu'il reviendrait un jour.", synonyme: "retourner" },
+    { mot: "revenir", definition: "To return to a place or situation.", contextExample: "Il savait qu'il reviendrait un jour.", synonyme: "retourner" },
 
-  { mot: "quelque part", definition: "In or at a place that is not specified or known.", contextExample: "Quelqu'un, quelque part, pense à vous.", synonyme: "dans un endroit" },
+    { mot: "quelque part", definition: "In or at a place that is not specified or known.", contextExample: "Quelqu'un, quelque part, pense à vous.", synonyme: "dans un endroit" },
 
-  { mot: "disparaître", definition: "To stop existing, being visible, or being present.", contextExample: "Certaines habitudes ne disparaissent pas facilement.", synonyme: "cesser d'exister" }
-]
-      } 
-      ,{
-        id: 31,
-        date: 31,
-        txt: `Le ticket sans numéro...
+    { mot: "disparaître", definition: "To stop existing, being visible, or being present.", contextExample: "Certaines habitudes ne disparaissent pas facilement.", synonyme: "cesser d'exister" }
+  ]
+}
+  , {
+  id: 31,
+  date: 31,
+  txt: `Le ticket sans numéro...
 
 Chaque matin, Nora prenait le train de 7 h 40 pour aller travailler.
 
@@ -8921,60 +8921,60 @@ Et parfois, elle laisse elle aussi un petit message derrière elle.
 Pas pour être reconnue.
 
 Simplement pour donner à quelqu'un une bonne raison de sourire.`,
-wordef: [
-  { mot: "quai", definition: "The platform beside a railway track where passengers wait for a train.", contextExample: "Nora attendait le train sur le quai.", synonyme: "plateforme" },
+  wordef: [
+    { mot: "quai", definition: "The platform beside a railway track where passengers wait for a train.", contextExample: "Nora attendait le train sur le quai.", synonyme: "plateforme" },
 
-  { mot: "remarquer", definition: "To notice something or become aware of it.", contextExample: "Elle a remarqué un petit ticket sur le banc.", synonyme: "observer" },
+    { mot: "remarquer", definition: "To notice something or become aware of it.", contextExample: "Elle a remarqué un petit ticket sur le banc.", synonyme: "observer" },
 
-  { mot: "plaisanter", definition: "To say or do something for fun rather than seriously.", contextExample: "Elle a pensé que quelqu'un avait écrit cela pour plaisanter.", synonyme: "rire" },
+    { mot: "plaisanter", definition: "To say or do something for fun rather than seriously.", contextExample: "Elle a pensé que quelqu'un avait écrit cela pour plaisanter.", synonyme: "rire" },
 
-  { mot: "inquiet", definition: "Worried or nervous because you think something may be wrong.", contextExample: "La vieille dame semblait inquiète.", synonyme: "préoccupé" },
+    { mot: "inquiet", definition: "Worried or nervous because you think something may be wrong.", contextExample: "La vieille dame semblait inquiète.", synonyme: "préoccupé" },
 
-  { mot: "exprès", definition: "Intentionally; done deliberately rather than by accident.", contextExample: "Vous l'avez laissé exprès ?", synonyme: "volontairement" },
+    { mot: "exprès", definition: "Intentionally; done deliberately rather than by accident.", contextExample: "Vous l'avez laissé exprès ?", synonyme: "volontairement" },
 
-  { mot: "abandonner", definition: "To stop doing something or leave something behind permanently.", contextExample: "Certaines habitudes sont difficiles à abandonner.", synonyme: "renoncer à" },
+    { mot: "abandonner", definition: "To stop doing something or leave something behind permanently.", contextExample: "Certaines habitudes sont difficiles à abandonner.", synonyme: "renoncer à" },
 
-  { mot: "attentif", definition: "Paying close attention to what is happening around you.", contextExample: "Une personne attentive peut remarquer les petites choses.", synonyme: "vigilant" },
+    { mot: "attentif", definition: "Paying close attention to what is happening around you.", contextExample: "Une personne attentive peut remarquer les petites choses.", synonyme: "vigilant" },
 
-  { mot: "expérience", definition: "An action or activity done to discover or test something.", contextExample: "Elle avait commencé une petite expérience.", synonyme: "essai" },
+    { mot: "expérience", definition: "An action or activity done to discover or test something.", contextExample: "Elle avait commencé une petite expérience.", synonyme: "essai" },
 
-  { mot: "propriétaire", definition: "The person who owns something.", contextExample: "Un enfant avait attendu pour retrouver le propriétaire de la photographie.", synonyme: "personne à qui appartient quelque chose" },
+    { mot: "propriétaire", definition: "The person who owns something.", contextExample: "Un enfant avait attendu pour retrouver le propriétaire de la photographie.", synonyme: "personne à qui appartient quelque chose" },
 
-  { mot: "étonnant", definition: "Something that is surprising or unexpected.", contextExample: "Nora a trouvé cette idée étonnante.", synonyme: "surprenant" },
+    { mot: "étonnant", definition: "Something that is surprising or unexpected.", contextExample: "Nora a trouvé cette idée étonnante.", synonyme: "surprenant" },
 
-  { mot: "fixé", definition: "Attached firmly to a particular place or surface.", contextExample: "Une petite boîte était fixée à un poteau.", synonyme: "attaché" },
+    { mot: "fixé", definition: "Attached firmly to a particular place or surface.", contextExample: "Une petite boîte était fixée à un poteau.", synonyme: "attaché" },
 
-  { mot: "inhabituel", definition: "Different from what normally happens or what is usual.", contextExample: "Elle trouvait ce comportement inhabituel.", synonyme: "peu commun" },
+    { mot: "inhabituel", definition: "Different from what normally happens or what is usual.", contextExample: "Elle trouvait ce comportement inhabituel.", synonyme: "peu commun" },
 
-  { mot: "voyager", definition: "To move from one place to another, sometimes over a long distance.", contextExample: "Un petit geste peut voyager plus loin que prévu.", synonyme: "se déplacer" },
+    { mot: "voyager", definition: "To move from one place to another, sometimes over a long distance.", contextExample: "Un petit geste peut voyager plus loin que prévu.", synonyme: "se déplacer" },
 
-  { mot: "sans le savoir", definition: "Without being aware or conscious of something.", contextExample: "Elle avait aidé quelqu'un sans le savoir.", synonyme: "sans s'en rendre compte" },
+    { mot: "sans le savoir", definition: "Without being aware or conscious of something.", contextExample: "Elle avait aidé quelqu'un sans le savoir.", synonyme: "sans s'en rendre compte" },
 
-  { mot: "guichet", definition: "A place in a station or public building where a person can buy tickets or receive information.", contextExample: "Certaines personnes rapportaient les objets au guichet.", synonyme: "bureau d'accueil" },
+    { mot: "guichet", definition: "A place in a station or public building where a person can buy tickets or receive information.", contextExample: "Certaines personnes rapportaient les objets au guichet.", synonyme: "bureau d'accueil" },
 
-  { mot: "propriétaire", definition: "A person who legally owns something.", contextExample: "Elle voulait retrouver le propriétaire de la photo.", synonyme: "détenteur" },
+    { mot: "propriétaire", definition: "A person who legally owns something.", contextExample: "Elle voulait retrouver le propriétaire de la photo.", synonyme: "détenteur" },
 
-  { mot: "laisser derrière soi", definition: "To leave something in a place when you go away.", contextExample: "Elle laissait parfois un message derrière elle.", synonyme: "laisser" },
+    { mot: "laisser derrière soi", definition: "To leave something in a place when you go away.", contextExample: "Elle laissait parfois un message derrière elle.", synonyme: "laisser" },
 
-  { mot: "désormais", definition: "From this time forward; from now on.", contextExample: "Elle ne passait désormais plus son chemin.", synonyme: "à partir de maintenant" },
-  
-  { mot: "passer son chemin", definition: "To continue walking or moving without stopping to investigate something.", contextExample: "Elle ne passait plus immédiatement son chemin.", synonyme: "continuer sa route" },
+    { mot: "désormais", definition: "From this time forward; from now on.", contextExample: "Elle ne passait désormais plus son chemin.", synonyme: "à partir de maintenant" },
 
-  { mot: "avoir besoin de", definition: "To require or need someone or something.", contextExample: "Il avait besoin d'entendre que tout irait bien.", synonyme: "nécessiter" }
+    { mot: "passer son chemin", definition: "To continue walking or moving without stopping to investigate something.", contextExample: "Elle ne passait plus immédiatement son chemin.", synonyme: "continuer sa route" },
+
+    { mot: "avoir besoin de", definition: "To require or need someone or something.", contextExample: "Il avait besoin d'entendre que tout irait bien.", synonyme: "nécessiter" }
+  ]
+}
 ]
-      } 
-   ]
 
-   const menu = document.querySelector('.menu');
-   const menuList = document.getElementById('menuList');
-   const  documentAll = document.getElementById('documentAll'); 
-   
-   menuList.classList.add('menuList');
-   menu.addEventListener('click', ()=> {
-     documentAll.classList.add('documentAll');
-      menuList.classList.add('menuList-ouvert');
-     
-     menuList.innerHTML = `
+const menu = document.querySelector('.menu');
+const menuList = document.getElementById('menuList');
+const documentAll = document.getElementById('documentAll');
+
+menuList.classList.add('menuList');
+menu.addEventListener('click', () => {
+  documentAll.classList.add('documentAll');
+  menuList.classList.add('menuList-ouvert');
+
+  menuList.innerHTML = `
      <li class="X"><svg onclick="location.reload()"
      xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#531607"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></li>
   
@@ -8996,272 +8996,272 @@ wordef: [
          
          <li class='menuElement'><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="20px" fill="#531607"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h280v80H200Zm440-160-55-58 102-102H360v-80h327L585-622l55-58 200 200-200 200Z"/></svg> <span class="listElementName">Log out</span></li>
          `
-         
-    }); 
 
-   
-   const header = document.querySelector('.js-header');
-   const header2 = document.querySelector('.js-header2');
-   const main = document.querySelector('.js-main');
-   
-   const footer = document.querySelector('.js-footer');
+});
 
-   
-   
-  
-   const nameNadirah = localStorage.getItem('name') || '';
-   const progress = document.getElementById('progress');
-   const start = document.getElementById('start');
-   const reset = document.getElementById('reset');
-   const min = document.getElementById('min');
-   const second = document.getElementById('second');
-   const nadirah= document.getElementById('nadirah');
-   const clickFinish = document.getElementById('clickFinish');
 
-   
-   
-   
-    reset.textContent = 'Reset';
+const header = document.querySelector('.js-header');
+const header2 = document.querySelector('.js-header2');
+const main = document.querySelector('.js-main');
+
+const footer = document.querySelector('.js-footer');
+
+
+
+
+const nameNadirah = localStorage.getItem('name') || '';
+const progress = document.getElementById('progress');
+const start = document.getElementById('start');
+const reset = document.getElementById('reset');
+const min = document.getElementById('min');
+const second = document.getElementById('second');
+const nadirah = document.getElementById('nadirah');
+const clickFinish = document.getElementById('clickFinish');
+
+
+
+
+reset.textContent = 'Reset';
+start.textContent = 'Start';
+reset.classList.add('reset');
+function resetHidden() {
+  reset.addEventListener('click', () => {
+    mins = 3;
+    seconds = 0;
+    prog = 180;
+    progress.value = 180;
+    min.textContent = String(mins).padStart(2, '0');
+    second.textContent = String(seconds).padStart(2, '0');
     start.textContent = 'Start';
-    reset.classList.add('reset');
-    function resetHidden() {
-      reset.addEventListener('click', () => {
-        mins = 3;
-        seconds = 0;
-        prog = 180;
-        progress.value = 180;
-        min.textContent = String(mins).padStart(2, '0');
-               second.textContent = String(seconds).padStart(2, '0');
-               start.textContent = 'Start';
-               start.classList.remove('inProgress');
-               start.classList.add('start-button');
-              
-             
-              if ( start.textContent === 'Start') {
-                main.classList.remove('main-after');
-                header.classList.remove('header-after');
-                header2.classList.remove('header2-after');
-                
-                footer.classList.remove('footer-after');
-  
-            }
-            
-            
-            clearInterval(interval);
-      });
+    start.classList.remove('inProgress');
+    start.classList.add('start-button');
+
+
+    if (start.textContent === 'Start') {
+      main.classList.remove('main-after');
+      header.classList.remove('header-after');
+      header2.classList.remove('header2-after');
+
+      footer.classList.remove('footer-after');
 
     }
-    resetHidden();
-   
-   
-     const contDef = document.getElementById('contDef');
-     const conten = document.getElementById('conten');
-     const text = document.getElementById('text');
-     const deviceDate = new Date();
-     let indexDay = deviceDate.getDate() % textes.length;
-     
-     
-     
-     
-     const  wordsCart = JSON.parse(localStorage.getItem('vocabToReviewUniqueWord')) || [];
-     
-       const defCart = JSON.parse(localStorage.getItem('defToReviewUniqueDef')) || [];
-       
-      const contextCart = JSON.parse(localStorage.getItem('contextToReviewUniqueContext')) || [];
 
-      const synonymeCart = JSON.parse(localStorage.getItem('synonymeToReviewUniqueSynonyme')) || [];
 
-     function showText() {
-       let newWords = '';
-       let wrdNum = 0;
-       let texteLu = Number(localStorage.getItem('texteLu')) || 0;
-       text.textContent = textes[indexDay].txt;
-       console.log(text.textContent);
-       localStorage.setItem('todayText', text.textContent);
-       
-       let texto = text.textContent;
-       textes[indexDay].wordef.forEach((element, index) => {
-         
-         texto = texto.replace(element.mot, `<span id="word-${index}" onclick="meaning(${index})" class="saber js-saber-${index}">${textes[indexDay].wordef[index].mot}</span>`);
-         
-        })
-        text.innerHTML = texto;
-        
-         if(localStorage.getItem('finished')) {
-           clickFinish.textContent = localStorage.getItem('finished');
-         } else {
-           clickFinish.textContent = '✔ Click to finish';
-         }
+    clearInterval(interval);
+  });
 
-         
-         if( String(deviceDate.getHours()).padStart(2, '0')+':'+String(deviceDate.getMinutes()).padStart(2, '0') === '00:00') {
-          localStorage.removeItem('finished');
-          clickFinish.textContent = '✔ Click to finish';
-         }
-         
-         clickFinish.onclick = function() {
-           if(clickFinish.textContent === '✔ Click to finish') {
-             texteLu++;
-             localStorage.setItem('texteLu', texteLu);
-             
-              }
-           clickFinish.textContent = '✔ Finished';
-           localStorage.setItem('finished', clickFinish.textContent);
-        };
-    
-        
-        
-        
-        function afficher() {
-        nadirah.textContent = nameNadirah.charAt(0).toUpperCase() + nameNadirah.slice(1).toLowerCase();
-        }
-        afficher();
-       
-        
-        
-        const uniqueWord = [... new Set(wordsCart)];
-        
-        
-        localStorage.setItem('vocabToReviewUniqueWord', JSON.stringify(uniqueWord));
-        
-        const uniqueDef = [... new Set(defCart)]
-        localStorage.setItem('defToReviewUniqueDef', JSON.stringify(uniqueDef));
+}
+resetHidden();
 
-         const uniqueContext = [... new Set(contextCart)];
-        localStorage.setItem('contextToReviewUniqueContext', JSON.stringify(uniqueContext));
 
-       
-         const uniqueSynonyme = [... new Set(synonymeCart)]
-        localStorage.setItem('synonymeToReviewUniqueSynonyme', JSON.stringify(uniqueSynonyme));
-       
+const contDef = document.getElementById('contDef');
+const conten = document.getElementById('conten');
+const text = document.getElementById('text');
+const deviceDate = new Date();
+let indexDay = deviceDate.getDate() % textes.length;
 
-        
-         
-          
-          
 
-      };
-      showText();
-      
-      
-      
-      
-      
-      const ajouter = document.createElement('p');
-      const wrd = document.createElement('p');
-      const audio = document.createElement('p');
-      const croixDef =  document.createElement('div');
-      const croix =  document.createElement('button');
-      const def = document.createElement('p');
-      const context = document.createElement('p');
-      const contextExample = document.createElement('p');
-      const synonyme = document.createElement('p');
-      
-      const defX = document.createElement('div');
-      
-      
-      
-      function meaning(ind) {
-        const saber = document.getElementById(`word-${ind}`); 
-          
-        
-        if(start.textContent === 'Start') {
-          croixDef.className = 'croixDef';
-    }  else {
-      croixDef.className = 'croixDef-after';
+
+
+const wordsCart = JSON.parse(localStorage.getItem('vocabToReviewUniqueWord')) || [];
+
+const defCart = JSON.parse(localStorage.getItem('defToReviewUniqueDef')) || [];
+
+const contextCart = JSON.parse(localStorage.getItem('contextToReviewUniqueContext')) || [];
+
+const synonymeCart = JSON.parse(localStorage.getItem('synonymeToReviewUniqueSynonyme')) || [];
+
+function showText() {
+  let newWords = '';
+  let wrdNum = 0;
+  let texteLu = Number(localStorage.getItem('texteLu')) || 0;
+  text.textContent = textes[indexDay].txt;
+  console.log(text.textContent);
+  localStorage.setItem('todayText', text.textContent);
+
+  let texto = text.textContent;
+  textes[indexDay].wordef.forEach((element, index) => {
+
+    texto = texto.replace(element.mot, `<span id="word-${index}" onclick="meaning(${index})" class="saber js-saber-${index}">${textes[indexDay].wordef[index].mot}</span>`);
+
+  })
+  text.innerHTML = texto;
+
+  if (localStorage.getItem('finished')) {
+    clickFinish.textContent = localStorage.getItem('finished');
+  } else {
+    clickFinish.textContent = '✔ Click to finish';
+  }
+
+
+  if (String(deviceDate.getHours()).padStart(2, '0') + ':' + String(deviceDate.getMinutes()).padStart(2, '0') === '00:00') {
+    localStorage.removeItem('finished');
+    clickFinish.textContent = '✔ Click to finish';
+  }
+
+  clickFinish.onclick = function () {
+    if (clickFinish.textContent === '✔ Click to finish') {
+      texteLu++;
+      localStorage.setItem('texteLu', texteLu);
+
     }
- defX.className = 'defX';
- 
- wrd.innerHTML = `${textes[indexDay].wordef[ind].mot}`;
-     wrd.className = 'wrd';
-     audio.innerHTML = `<img class="parleur" src="svg/volume_up_24dp_RGB(86, 85, 85);_FILL0_wght400_GRAD0_opsz24.svg">`;
-     
-     croix.textContent = `𝘹`;
-     croix.className = 'croix';
-     
-     def.innerHTML = `${textes[indexDay].wordef[ind].definition}`;
-     def.className = 'def';
-     
-     context.textContent = 'CONTEXT';
-     context.className = 'context';
-     
-     
-     contextExample.textContent = `${textes[indexDay].wordef[ind].contextExample}`;
-     contextExample.className = 'contextExample';
-     
-     synonyme.textContent = `Synonyme: ${textes[indexDay].wordef[ind].synonyme}`;
-     synonyme.className = 'synonyme';
-     
-     ajouter.textContent = '❤️ Add to my word list';
-     ajouter.className = 'ajouter';
-     
-     
-     ajouter.addEventListener('click', () => {
-       ajouter.textContent = '✔ Added to my word list';
-       ajouter.className = 'ajouter-after';
-       saber.classList.add('saber-after');
-       
-       
-       wordsCart.push(`${textes[indexDay].wordef[ind].mot}`)
-       defCart.push(`${textes[indexDay].wordef[ind].definition}`)
-       contextCart.push(`${textes[indexDay].wordef[ind].contextExample}`)
-       synonymeCart.push(`${textes[indexDay].wordef[ind].synonyme}`)
+    clickFinish.textContent = '✔ Finished';
+    localStorage.setItem('finished', clickFinish.textContent);
+  };
 
-      
-       
-       localStorage.setItem('wordsCart', JSON.stringify(wordsCart));
-       sessionStorage.setItem(`saber-${ind}`, saber.className);
-       sessionStorage.setItem(`ajouterT-${ind}`, ajouter.textContent);
-        
-       localStorage.setItem('wordsCart', JSON.stringify(wordsCart));
-       
-       
-       
-      
-      })
-      
-      if(sessionStorage.getItem(`saber-${ind}`)) {
-        ajouter.textContent = '✔ Added to my word list';
-        ajouter.className = 'ajouter-after';
-      }
-      
-      
-      
-      
-      
-        audio.addEventListener('click', () => {
-          speechSynthesis.cancel();
-            const audioWord = new SpeechSynthesisUtterance(wrd.textContent);
-            audioWord.lang = "fr-FR";
-            speechSynthesis.speak(audioWord);
-      });
-          
-        
-          
-        croix.addEventListener('click', function() {
-          if(croix) {
-         croixDef.textContent = '';
-         croixDef.className = '';
-        } 
-      })
-      
-      
-      
-      
-      croixDef.appendChild(defX);
-      defX.appendChild(wrd);
-      defX.appendChild(audio);
-      defX.appendChild(croix);
-      croixDef.appendChild(def);
-      croixDef.appendChild(context);
-      croixDef.appendChild(contextExample);
+
+
+
+  function afficher() {
+    nadirah.textContent = nameNadirah.charAt(0).toUpperCase() + nameNadirah.slice(1).toLowerCase();
+  }
+  afficher();
+
+
+
+  const uniqueWord = [... new Set(wordsCart)];
+
+
+  localStorage.setItem('vocabToReviewUniqueWord', JSON.stringify(uniqueWord));
+
+  const uniqueDef = [... new Set(defCart)]
+  localStorage.setItem('defToReviewUniqueDef', JSON.stringify(uniqueDef));
+
+  const uniqueContext = [... new Set(contextCart)];
+  localStorage.setItem('contextToReviewUniqueContext', JSON.stringify(uniqueContext));
+
+
+  const uniqueSynonyme = [... new Set(synonymeCart)]
+  localStorage.setItem('synonymeToReviewUniqueSynonyme', JSON.stringify(uniqueSynonyme));
+
+
+
+
+
+
+
+};
+showText();
+
+
+
+
+
+const ajouter = document.createElement('p');
+const wrd = document.createElement('p');
+const audio = document.createElement('p');
+const croixDef = document.createElement('div');
+const croix = document.createElement('button');
+const def = document.createElement('p');
+const context = document.createElement('p');
+const contextExample = document.createElement('p');
+const synonyme = document.createElement('p');
+
+const defX = document.createElement('div');
+
+
+
+function meaning(ind) {
+  const saber = document.getElementById(`word-${ind}`);
+
+
+  if (start.textContent === 'Start') {
+    croixDef.className = 'croixDef';
+  } else {
+    croixDef.className = 'croixDef-after';
+  }
+  defX.className = 'defX';
+
+  wrd.innerHTML = `${textes[indexDay].wordef[ind].mot}`;
+  wrd.className = 'wrd';
+  audio.innerHTML = `<img class="parleur" src="svg/volume_up_24dp_RGB(86, 85, 85);_FILL0_wght400_GRAD0_opsz24.svg">`;
+
+  croix.textContent = `𝘹`;
+  croix.className = 'croix';
+
+  def.innerHTML = `${textes[indexDay].wordef[ind].definition}`;
+  def.className = 'def';
+
+  context.textContent = 'CONTEXT';
+  context.className = 'context';
+
+
+  contextExample.textContent = `${textes[indexDay].wordef[ind].contextExample}`;
+  contextExample.className = 'contextExample';
+
+  synonyme.textContent = `Synonyme: ${textes[indexDay].wordef[ind].synonyme}`;
+  synonyme.className = 'synonyme';
+
+  ajouter.textContent = '❤️ Add to my word list';
+  ajouter.className = 'ajouter';
+
+
+  ajouter.addEventListener('click', () => {
+    ajouter.textContent = '✔ Added to my word list';
+    ajouter.className = 'ajouter-after';
+    saber.classList.add('saber-after');
+
+
+    wordsCart.push(`${textes[indexDay].wordef[ind].mot}`)
+    defCart.push(`${textes[indexDay].wordef[ind].definition}`)
+    contextCart.push(`${textes[indexDay].wordef[ind].contextExample}`)
+    synonymeCart.push(`${textes[indexDay].wordef[ind].synonyme}`)
+
+
+
+    localStorage.setItem('wordsCart', JSON.stringify(wordsCart));
+    sessionStorage.setItem(`saber-${ind}`, saber.className);
+    sessionStorage.setItem(`ajouterT-${ind}`, ajouter.textContent);
+
+    localStorage.setItem('wordsCart', JSON.stringify(wordsCart));
+
+
+
+
+  })
+
+  if (sessionStorage.getItem(`saber-${ind}`)) {
+    ajouter.textContent = '✔ Added to my word list';
+    ajouter.className = 'ajouter-after';
+  }
+
+
+
+
+
+  audio.addEventListener('click', () => {
+    speechSynthesis.cancel();
+    const audioWord = new SpeechSynthesisUtterance(wrd.textContent);
+    audioWord.lang = "fr-FR";
+    speechSynthesis.speak(audioWord);
+  });
+
+
+
+  croix.addEventListener('click', function () {
+    if (croix) {
+      croixDef.textContent = '';
+      croixDef.className = '';
+    }
+  })
+
+
+
+
+  croixDef.appendChild(defX);
+  defX.appendChild(wrd);
+  defX.appendChild(audio);
+  defX.appendChild(croix);
+  croixDef.appendChild(def);
+  croixDef.appendChild(context);
+  croixDef.appendChild(contextExample);
   croixDef.appendChild(synonyme);
   croixDef.appendChild(ajouter);
-  
-  
+
+
   contDef.appendChild(croixDef);
-  
-  
+
+
 }
 
 
@@ -9277,13 +9277,13 @@ const storeMn = sessionStorage.getItem('mn');
 const storeScn = sessionStorage.getItem('scn');
 const storeProg = sessionStorage.getItem('prog');
 
-min.textContent =storeMn;
+min.textContent = storeMn;
 second.textContent = storeScn;
 progress.value = storeProg;
 
 
 let prog = storeProg !== null ? Number(storeProg) : 180;
-let mins= storeMn !== null ? Number(storeMn) : 3;
+let mins = storeMn !== null ? Number(storeMn) : 3;
 let seconds = storeScn !== null ? Number(storeScn) : 0;
 
 second.textContent = String(seconds).padStart(2, '0');
@@ -9295,346 +9295,387 @@ progress.value = prog;
 if (localStorage.getItem('start-text')) {
   start.className = localStorage.getItem('start');
   start.textContent = localStorage.getItem('start-text');
-
+  
   header.className = localStorage.getItem('header');
   header2.className = localStorage.getItem('header2');
   main.className = localStorage.getItem('main-after');
-
+  
   footer.className = localStorage.getItem('footer-after');
+  
+  
 
-  
-  
 } else {
   start.textContent = 'Start';
   start.classList.add('start-button');
-  
-  
-  
+
+
+
+}
+
+
+let tempsLu = Number(localStorage.getItem('tempsLu')) || 0;
+let minLu =  0;
+let hourLu =  0;
+
+async function getMinutes() {
+  const res = await fetch('/Minutes')
+  const data = await res.json()
+   minLu = Number(data.Minutes) || 0;
+   console.log('vakleur minlu' + minLu); 
+   return minLu;
+}
+getMinutes().then( ()=>{
+  console.log(minLu + 'khra minLu')
+}
+)
+
+
+start.addEventListener('click', () => {
+
+  if (start.textContent === 'Start') {
+
+    main.classList.add('main-after');
+    header.classList.add('header-after');
+    header2.classList.add('header2-after');
+    footer.classList.add('footer-after');
+
+    if (croixDef.classList.contains('croixDef')) {
+      croixDef.classList.add('croixDef-after');
+    }
+
+
+
+    start.classList.remove('start-button');
+    start.textContent = 'Stop';
+    start.classList.add('inProgress');
+    apdate();
+  } else {
+    if (croixDef.classList.contains('croixDef-after')) {
+      croixDef.classList.remove('croixDef-after');
+      croixDef.classList.add('croixDef')
+    }
+
+
+    main.classList.remove('main-after');
+    header.classList.remove('header-after');
+    header2.classList.remove('header2-after');
+    footer.classList.remove('footer-after');
+
+
+
+    start.textContent = 'Start';
+    start.classList.remove('inProgress');
+    start.classList.add('start-button');
+
+    if (interval) {
+      clearInterval(interval);
+      interval = null;
+    }
+  }
+
+
+  localStorage.setItem('start', start.className);
+  localStorage.setItem('start-text', start.textContent);
+
+  localStorage.setItem('header', header.className);
+  localStorage.setItem('header2', header2.className);
+  localStorage.setItem('main-after', main.className);
+
+  localStorage.setItem('footer-after', footer.className);
+
+  localStorage.setItem('croixDef-after', croixDef.className);
+
+});
+
+if (start.textContent === 'Stop') {
+  apdate();
 }
 
 
 
 
-start.addEventListener('click', () => {
-  
-  if (start.textContent === 'Start') {
+
+let minProgress = Number(localStorage.getItem('minProgress')) || 0;
+console.log(minProgress + 'kk');
+let lastCompleteDate = new Date(localStorage.getItem('lastCompleteDate'));
+let savedDate = localStorage.getItem('date');
+console.log(savedDate + 'saved');
+let today = new Date();
+console.log(today.toLocaleDateString() + 'today');
+let serie = Number(localStorage.getItem('serie')) || 0;
+
+if (savedDate !== today.toLocaleDateString()) {
+  localStorage.removeItem('minProgress');
+  minProgress = 0;
+  savedDate = today;
+}
+
+let dates = JSON.parse(localStorage.getItem('dates')) || [];
+console.log(dates);
+let weekMin = {};
+
+for (let i = 0; i < 7; i++) {
+  if (dates.length < 7) {
+    weekMin = {
+      minutos: 0,
+
+    };
+    let day = new Date(today);
+    day.setDate(day.getDate() - i);
+
+
+    weekMin.date = day.toLocaleDateString();
+
+    dates.push(weekMin);
+  }
+}
+
+let aujour = dates.find(element => element.date === today.toLocaleDateString());
+if (!aujour) {
+  dates.unshift({
+    date: today.toLocaleDateString(),
+    minutos: 0
+  })
+  dates.pop();
+  aujour = dates.find(element => element.date === today.toLocaleDateString());
+};
+
+
+
+
+
+
+
+
+
+let ecart = Math.floor((today.getTime() - lastCompleteDate.getTime()) / (1000 * 60 * 60 * 24));
+if (ecart > 1) {
+  localStorage.removeItem('serie');
+  serie = 0;
+}
+
+
+
+
+
+
+
+function apdate() {
+  if (interval) {
+    clearInterval(interval);
+    interval = null;
+  }
+
+
+  interval = setInterval(function () {
+    prog--;
+    progress.value = prog;
+
+    min.textContent = String(mins).padStart(2, '0')
+    second.textContent = String(seconds).padStart(2, '0');
+
+    sessionStorage.setItem('prog', progress.value);
+    sessionStorage.setItem('mn', mins);
+    sessionStorage.setItem('scn', seconds);
+
+
+
+    if (mins === 0 && seconds === 0) {
+      clearInterval(interval);
+      interval = null;
+
+
+
+
+      const div = document.createElement('div');
+      const div2 = document.createElement('div');
+      const valid = document.createElement('button');
+      const session = document.createElement('p');
+      const minReaded = document.createElement('p');
+      const minRemaining = document.createElement('p');
+      const divCode = document.createElement('div');
+      const viewProgress = document.createElement('button');
+      const continuelire = document.createElement('button');
+      const toSend = document.createElement('p');
+
+      valid.textContent = '✔';
+      session.innerHTML = `Session completed!`;
+      minReaded.innerHTML = `<svg style="height:1.1rem"  xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#6a5417"><path d="M360-840v-80h240v80H360Zm80 440h80v-240h-80v240Zm-99.5 291.5Q275-137 226-186t-77.5-114.5Q120-366 120-440t28.5-139.5Q177-645 226-694t114.5-77.5Q406-800 480-800q62 0 119 20t107 58l56-56 56 56-56 56q38 50 58 107t20 119q0 74-28.5 139.5T734-186q-49 49-114.5 77.5T480-80q-74 0-139.5-28.5ZM678-242q82-82 82-198t-82-198q-82-82-198-82t-198 82q-82 82-82 198t82 198q82 82 198 82t198-82ZM480-440Z"/></svg> <span>You read for ${minProgress} mins</span>`;
+      minRemaining.innerHTML = `<svg style="height:1.1rem;"  xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#6a5417"><path d="M360-840v-80h240v80H360Zm80 440h80v-240h-80v240Zm-99.5 291.5Q275-137 226-186t-77.5-114.5Q120-366 120-440t28.5-139.5Q177-645 226-694t114.5-77.5Q406-800 480-800q62 0 119 20t107 58l56-56 56 56-56 56q38 50 58 107t20 119q0 74-28.5 139.5T734-186q-49 49-114.5 77.5T480-80q-74 0-139.5-28.5ZM678-242q82-82 82-198t-82-198q-82-82-198-82t-198 82q-82 82-82 198t82 198q82 82 198 82t198-82ZM480-440Z"/></svg><p> <span style="font-weight: 600;font-size:1.2rem">${30 - minProgress}</span> mins left to reach your daily goal.</p>`;
+
+      if (minProgress === 30) {
+
+        session.innerHTML = `<span class="sessionGoal">Daily goal completed!</span><svg style="height:1.25rem;" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="m80-80 200-560 360 360L80-80Zm132-132 282-100-182-182-100 282Zm370-246-42-42 224-224q32-32 77-32t77 32l24 24-42 42-24-24q-14-14-35-14t-35 14L582-458ZM422-618l-42-42 24-24q14-14 14-34t-14-34l-26-26 42-42 26 26q32 32 32 76t-32 76l-24 24Zm80 80-42-42 144-144q14-14 14-35t-14-35l-64-64 42-42 64 64q32 32 32 77t-32 77L502-538Zm160 160-42-42 64-64q32-32 77-32t77 32l64 64-42 42-64-64q-14-14-35-14t-35 14l-64 64ZM212-212Z"/></svg>`;
+
+        minReaded.innerHTML = `<p style="font-size:1.1rem; font-weight:500">You read for <span style="font-size:1.25rem; font-weight:700">&nbsp;30 minutes&nbsp;</span> today</p>`;
+
+        minRemaining.innerHTML = `<p style="display:flex; justify-content: center; align-items: center; margin-top: 1rem; font-weight: 600"><span style="font-size:1.5rem; font-weight:500;">Goal reached!</span> <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#947f46"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm457-560 21-89-71-59 94-8 36-84 36 84 94 8-71 59 21 89-80-47-80 47ZM480-481Z"/></svg></p> `
+
+      }
+      divCode.innerHTML = '';
+      viewProgress.innerHTML = 'View my progress';
+      continuelire.textContent = 'Continue reading';
+      console.log(nadirah.textContent);
+      /**
+                toSend.innerHTML = `<p>RSL-${nadirah.textContent[0].toUpperCase() + nadirah.textContent[1].toUpperCase() + deviceDate.getDay()}-S3A${ deviceDate.getHours()}-YWM${ deviceDate.getDate()}</p> <p class="completion">Confirmation code</p>`;
+            **/
+      div.className = 'all';
+      div2.className = 'code';
+      valid.className = 'valid';
+      session.className = 'session';
+      minReaded.className = 'minReaded';
+      minRemaining.className = 'minRemaining';
+      // divCode.className = 'divCode';
+      viewProgress.className = 'copier';
+
+      /**   copier.onclick = () => {
+          navigator.clipboard.writeText(`🎉Mission accomplished! Here is my confirmation code: RSL-${nadirah.textContent[0].toUpperCase() + nadirah.textContent[1].toUpperCase() + deviceDate.getDay()}-S3A${ deviceDate.getHours()}-YWM${ deviceDate.getDate()}`);
+        };
+ **/
+      viewProgress.onclick = () => {
+        window.location.href = 'Progress.html'
+      };
+      continuelire.className = 'relire';
+
+      continuelire.onclick = () => {
+        clearInterval(interval);
+        prog = 180;
+        mins = 3;
+        seconds = 0;
+
+        second.textContent = String(seconds).padStart(2, '0');
+        min.textContent = String(mins).padStart(2, '0');
+        progress.value = 180;
+
+        div.remove();
+        div2.remove();
+        apdate();
+      };
+
+      toSend.className = 'toSend';
+
+      conten.appendChild(div);
+      conten.appendChild(div2);
+      div2.appendChild(valid);
+      div2.appendChild(session);
+      div2.appendChild(minReaded);
+      div2.appendChild(minRemaining);
+      div2.appendChild(divCode);
+      divCode.appendChild(toSend);
+      div2.appendChild(viewProgress);
+      div2.appendChild(continuelire);
+
+
+      return;
+    } else if (seconds === 0) {
+      mins--;
+      seconds = 59;
+    } else {
+      seconds--;
+    }
+
     
-       main.classList.add('main-after');
-       header.classList.add('header-after');
-       header2.classList.add('header2-after');
-        footer.classList.add('footer-after');
-
-        if(croixDef.classList.contains('croixDef')) {
-          croixDef.classList.add('croixDef-after');
-        } 
-        
-        
-
-       start.classList.remove('start-button');
-       start.textContent = 'Stop';
-       start.classList.add('inProgress');
-       apdate();
-      } else  {
-        if(croixDef.classList.contains('croixDef-after')) {
-         croixDef.classList.remove('croixDef-after');
-         croixDef.classList.add('croixDef')
-        }
-
-
-       main.classList.remove('main-after');
-       header.classList.remove('header-after');
-       header2.classList.remove('header2-after');
-      footer.classList.remove('footer-after');
-
-        
-
+    
+    function tempsGo() {
+      tempsLu++;
+      
+      if (document.hidden) {
+        clearInterval(interval);
         start.textContent = 'Start';
         start.classList.remove('inProgress');
         start.classList.add('start-button');
+  
+        main.classList.remove('main-after');
+        header.classList.remove('header-after');
+        header2.classList.remove('header2-after');
+        footer.classList.remove('footer-after');
+      }
 
-        if(interval) {
-          clearInterval(interval);
-           interval = null;
+
+      console.log(localStorage.getItem('tempsLu') + 'time');
+      localStorage.setItem('tempsLu', tempsLu);
+      if (localStorage.getItem('tempsLu') % 60 === 0) {
+        console.log(minLu + 'this fuck');
+        //let readingTimeMinutes = minLu;
+        minProgress++;
+        getMinutes().then( ()=>{
+  console.log(minLu + 'khra minLu')
+  minLu++;
+
+  fetch('/readingMinutes', {
+  method: 'POST',
+  headers: {
+    'content-type': 'application/json'
+  },
+  body: JSON.stringify({
+    readingTimeMinutes: minLu,
+  })
+  })
+}
+
+)
+
+
+        aujour.minutos++;
+        localStorage.setItem('minProgress', minProgress);
+
+
+
+
+
+        localStorage.setItem('dates', JSON.stringify(dates));
+
+        let total = dates.reduce((total, element) => total + element.minutos, 0);
+        console.log(`total : ${total}`);
+
+        let weekHour = Math.floor(total / 60);
+        console.log(weekHour + 'hour');
+        let weekMinutes = total % 60;
+        console.log(weekMinutes + 'minutes');
+
+
+
+        localStorage.setItem('weekHour', weekHour);
+        localStorage.setItem('weekMinutes', weekMinutes);
+        if (minProgress === 3) {
+          serie++
+          localStorage.setItem('serie', serie);
+          localStorage.setItem('lastCompleteDate', new Date().toISOString());
         }
-      } 
-
-
-      localStorage.setItem('start', start.className);
-      localStorage.setItem('start-text', start.textContent);
-
-      localStorage.setItem('header', header.className);
-      localStorage.setItem('header2', header2.className);
-      localStorage.setItem('main-after', main.className);
-
-      localStorage.setItem('footer-after', footer.className);
-
-      localStorage.setItem('croixDef-after', croixDef.className);
-      
-    });
-      
-    if(start.textContent === 'Stop') {
-      apdate();
-    }
-      
-    
-   
-    let tempsLu = Number(localStorage.getItem('tempsLu')) || 0;
-     let minLu = Number(localStorage.getItem('minLu')) || 0;
-     let hourLu = Number(localStorage.getItem('hourLu')) || 0;
-     let minProgress = Number(localStorage.getItem('minProgress')) || 0;
-     console.log(minProgress + 'kk');
-     let lastCompleteDate = new Date(localStorage.getItem('lastCompleteDate')) ;
-     let savedDate = localStorage.getItem('date') ;
-     console.log(savedDate + 'saved');
-     let today = new Date();
-     console.log(today.toLocaleDateString()+ 'today');
-     let serie = Number(localStorage.getItem('serie')) || 0;
-
-     if(savedDate !== today.toLocaleDateString()) {
-       localStorage.removeItem('minProgress');
-       minProgress = 0;
-       savedDate = today;
-      }
-     
-     let dates = JSON.parse(localStorage.getItem('dates')) || [];
-     console.log(dates);
-     let weekMin = {};
-     
-     for(let i =0; i<7; i++) {
-       if(dates.length <7 ) {
-        weekMin = {
-         minutos: 0,
-
-        };
-        let day = new Date(today);
-       day.setDate(day.getDate() - i);
-       
- 
-       weekMin.date = day.toLocaleDateString();
-       
-       dates.push(weekMin);
-      }  
-    }
-    
-    let aujour = dates.find(element => element.date === today.toLocaleDateString());
-     if(!aujour) {
-         dates.unshift({
-          date:  today.toLocaleDateString(),
-          minutos :  0
-        })
-        dates.pop();
-        aujour = dates.find(element => element.date === today.toLocaleDateString());
-      };
-   
-      
-      
-      
-      
-      
-      
-     
-     
-      let ecart = Math.floor((today.getTime() - lastCompleteDate.getTime()) / (1000 * 60 * 60 * 24));
-      if(ecart > 1) {
-        localStorage.removeItem('serie');
-        serie = 0;
-      }
-      
-      
-      
-      
-      
-      
-     
-    function apdate() {
-      if(interval) {
-        clearInterval(interval);
-       interval = null;
-      }
-
-
-      interval = setInterval(function() {
-        prog--;
-        progress.value = prog;
-      
-        min.textContent = String(mins).padStart(2, '0')
-        second.textContent = String(seconds).padStart(2, '0');
-
-        sessionStorage.setItem('prog', progress.value );
-        sessionStorage.setItem('mn',mins);
-        sessionStorage.setItem('scn', seconds);
-
-        
-        
-        if (mins === 0 && seconds === 0) {
-          clearInterval(interval);
-          interval = null;
-
-        
-
-
-         const div = document.createElement('div');
-         const div2 = document.createElement('div');
-         const valid = document.createElement('button');
-         const session = document.createElement('p');
-         const minReaded= document.createElement('p');
-         const minRemaining= document.createElement('p');
-         const divCode = document.createElement('div');
-         const viewProgress = document.createElement('button');
-         const continuelire = document.createElement('button');
-         const toSend = document.createElement('p');
-         
-          valid.textContent = '✔';
-          session.innerHTML = `Session completed!`;
-          minReaded.innerHTML = `<svg style="height:1.1rem"  xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#6a5417"><path d="M360-840v-80h240v80H360Zm80 440h80v-240h-80v240Zm-99.5 291.5Q275-137 226-186t-77.5-114.5Q120-366 120-440t28.5-139.5Q177-645 226-694t114.5-77.5Q406-800 480-800q62 0 119 20t107 58l56-56 56 56-56 56q38 50 58 107t20 119q0 74-28.5 139.5T734-186q-49 49-114.5 77.5T480-80q-74 0-139.5-28.5ZM678-242q82-82 82-198t-82-198q-82-82-198-82t-198 82q-82 82-82 198t82 198q82 82 198 82t198-82ZM480-440Z"/></svg> <span>You read for ${minProgress} mins</span>`;
-          minRemaining.innerHTML = `<svg style="height:1.1rem;"  xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#6a5417"><path d="M360-840v-80h240v80H360Zm80 440h80v-240h-80v240Zm-99.5 291.5Q275-137 226-186t-77.5-114.5Q120-366 120-440t28.5-139.5Q177-645 226-694t114.5-77.5Q406-800 480-800q62 0 119 20t107 58l56-56 56 56-56 56q38 50 58 107t20 119q0 74-28.5 139.5T734-186q-49 49-114.5 77.5T480-80q-74 0-139.5-28.5ZM678-242q82-82 82-198t-82-198q-82-82-198-82t-198 82q-82 82-82 198t82 198q82 82 198 82t198-82ZM480-440Z"/></svg><p> <span style="font-weight: 600;font-size:1.2rem">${30 - minProgress}</span> mins left to reach your daily goal.</p>`;
-
-          if(minProgress === 30) {
-
-              session.innerHTML = `<span class="sessionGoal">Daily goal completed!</span><svg style="height:1.25rem;" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="m80-80 200-560 360 360L80-80Zm132-132 282-100-182-182-100 282Zm370-246-42-42 224-224q32-32 77-32t77 32l24 24-42 42-24-24q-14-14-35-14t-35 14L582-458ZM422-618l-42-42 24-24q14-14 14-34t-14-34l-26-26 42-42 26 26q32 32 32 76t-32 76l-24 24Zm80 80-42-42 144-144q14-14 14-35t-14-35l-64-64 42-42 64 64q32 32 32 77t-32 77L502-538Zm160 160-42-42 64-64q32-32 77-32t77 32l64 64-42 42-64-64q-14-14-35-14t-35 14l-64 64ZM212-212Z"/></svg>`;
-
-              minReaded.innerHTML =`<p style="font-size:1.1rem; font-weight:500">You read for <span style="font-size:1.25rem; font-weight:700">&nbsp;30 minutes&nbsp;</span> today</p>`;
-
-              minRemaining.innerHTML = `<p style="display:flex; justify-content: center; align-items: center; margin-top: 1rem; font-weight: 600"><span style="font-size:1.5rem; font-weight:500;">Goal reached!</span> <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#947f46"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm457-560 21-89-71-59 94-8 36-84 36 84 94 8-71 59 21 89-80-47-80 47ZM480-481Z"/></svg></p> `
-
-          }
-          divCode.innerHTML = '';
-          viewProgress.innerHTML = 'View my progress';
-          continuelire.textContent = 'Continue reading';
-          console.log(nadirah.textContent);
-/**
-          toSend.innerHTML = `<p>RSL-${nadirah.textContent[0].toUpperCase() + nadirah.textContent[1].toUpperCase() + deviceDate.getDay()}-S3A${ deviceDate.getHours()}-YWM${ deviceDate.getDate()}</p> <p class="completion">Confirmation code</p>`;
-      **/
-          div.className = 'all';
-          div2.className = 'code';
-          valid.className = 'valid';
-          session.className = 'session';
-          minReaded.className = 'minReaded';
-          minRemaining.className = 'minRemaining';
-         // divCode.className = 'divCode';
-          viewProgress.className = 'copier';
-
-        /**   copier.onclick = () => {
-            navigator.clipboard.writeText(`🎉Mission accomplished! Here is my confirmation code: RSL-${nadirah.textContent[0].toUpperCase() + nadirah.textContent[1].toUpperCase() + deviceDate.getDay()}-S3A${ deviceDate.getHours()}-YWM${ deviceDate.getDate()}`);
-          };
-   **/
-         viewProgress.onclick = () => {
-          window.location.href = 'Progress.html'
-         };
-          continuelire.className = 'relire';
-
-          continuelire.onclick = () => {
-            clearInterval(interval);
-            prog = 180;
-            mins = 3;
-            seconds =  0;
-
-            second.textContent = String(seconds).padStart(2, '0');
-            min.textContent = String(mins).padStart(2, '0');
-            progress.value = 180;
-
-            div.remove();
-            div2.remove();
-            apdate();
-          };
-          
-          toSend.className = 'toSend';
-
-          conten.appendChild(div);
-          conten.appendChild(div2);
-          div2.appendChild(valid);
-          div2.appendChild(session);
-          div2.appendChild(minReaded);
-          div2.appendChild(minRemaining);
-          div2.appendChild(divCode);
-          divCode.appendChild(toSend);
-          div2.appendChild(viewProgress);
-          div2.appendChild(continuelire);
-          
-          
-          return;
-        } else if (seconds===0) {
-         mins--;
-         seconds = 59;
-       } else {
-         seconds--;
-       }
-       
-       if(document.hidden) {
-         clearInterval(interval);
-         start.textContent = 'Start';
-        start.classList.remove('inProgress');
-        start.classList.add('start-button');
-        
-         main.classList.remove('main-after');
-       header.classList.remove('header-after');
-       header2.classList.remove('header2-after');
-      footer.classList.remove('footer-after');
-         tempsGo();
-       }
-
-       
-       function tempsGo() {
-         tempsLu++;
-        
-         
-         
-         console.log(localStorage.getItem('tempsLu'));
-         localStorage.setItem('tempsLu', tempsLu);
-         if(localStorage.getItem('tempsLu') % 60 === 0) {
-           minLu++;
-           minProgress++;
-           localStorage.setItem('minProgress', minProgress);
-           
-           aujour.minutos++;
-           console.log(aujour);
-           
-           localStorage.setItem('dates', JSON.stringify(dates));
-           
-           let total = dates.reduce((total, element)=> total + element.minutos, 0);
-           console.log(`total : ${total}`);
-           
-       let weekHour = Math.floor(total / 60);
-       console.log(weekHour + 'hour');
-       let weekMinutes = total % 60;
-       console.log(weekMinutes + 'minutes');
-       localStorage.setItem('weekHour', weekHour);
-       localStorage.setItem('weekMinutes', weekMinutes);
-              if(minProgress === 3) {
-                serie++
-                localStorage.setItem('serie', serie);
-                localStorage.setItem('lastCompleteDate', new Date().toISOString());
-              }
-              if(minProgress >= 30) {
-               minProgress = 30
-              }
-              
-              if(minLu === 60) {
-                minLu = 0;
-                hourLu++;
-            }
-            console.log(minLu);
-            localStorage.setItem('hourLu', hourLu);
-            localStorage.setItem('minLu', minLu);
-            
-          }
-          localStorage.setItem('date', today.toLocaleDateString());
+        if (minProgress >= 30) {
+          minProgress = 30
         }
-        tempsGo();
-        
-        
-        
-        
-        
-        
-        
-        
-      }, 1000);
-    }
-    console.log(localStorage.getItem('minLu'));
-    
-    
 
- 
-   
+        if (minLu === 60) {
+          minLu = 0;
+          hourLu++;
+        }
+      //  console.log(minLu + 'merde');
+        
+        
+        
+       // let readingTimeHours = hourLu;
+       // let weekDays = dates;
+       
+        
+      }
+      localStorage.setItem('date', today.toLocaleDateString());
+    }
+    tempsGo();
+
+
+
+
+
+
+
+
+  }, 1000);
+}
+console.log(localStorage.getItem('minLu'));
+
+
+
+
+
 
