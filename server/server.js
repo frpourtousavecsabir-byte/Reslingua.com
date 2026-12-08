@@ -452,6 +452,7 @@ return user.userName === foundSes.userName;})
             res.setHeader('content-type', 'application/json');
             res.end(JSON.stringify({
               Minutes: findUser.readingTimeMinutes || 0,
+              nadirahName: findUser.userName
             }));
         
       

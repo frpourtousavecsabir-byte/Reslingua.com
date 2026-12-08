@@ -9009,7 +9009,7 @@ const footer = document.querySelector('.js-footer');
 
 
 
-const nameNadirah = localStorage.getItem('name') || '';
+
 const progress = document.getElementById('progress');
 const start = document.getElementById('start');
 const reset = document.getElementById('reset');
@@ -9111,11 +9111,8 @@ function showText() {
 
 
 
-
-  function afficher() {
-    nadirah.textContent = nameNadirah.charAt(0).toUpperCase() + nameNadirah.slice(1).toLowerCase();
-  }
-  afficher();
+  
+  
 
 
 
@@ -9321,6 +9318,7 @@ async function getMinutes() {
   const res = await fetch('/Minutes')
   const data = await res.json()
    minLu = Number(data.Minutes) || 0;
+   nadirah.textContent = data.nadirahName;
    console.log('vakleur minlu' + minLu); 
    return minLu;
 }
@@ -9515,23 +9513,19 @@ function apdate() {
       divCode.innerHTML = '';
       viewProgress.innerHTML = 'View my progress';
       continuelire.textContent = 'Continue reading';
-      console.log(nadirah.textContent);
-      /**
-                toSend.innerHTML = `<p>RSL-${nadirah.textContent[0].toUpperCase() + nadirah.textContent[1].toUpperCase() + deviceDate.getDay()}-S3A${ deviceDate.getHours()}-YWM${ deviceDate.getDate()}</p> <p class="completion">Confirmation code</p>`;
-            **/
+     
+
+
       div.className = 'all';
       div2.className = 'code';
       valid.className = 'valid';
       session.className = 'session';
       minReaded.className = 'minReaded';
       minRemaining.className = 'minRemaining';
-      // divCode.className = 'divCode';
+    
       viewProgress.className = 'copier';
 
-      /**   copier.onclick = () => {
-          navigator.clipboard.writeText(`🎉Mission accomplished! Here is my confirmation code: RSL-${nadirah.textContent[0].toUpperCase() + nadirah.textContent[1].toUpperCase() + deviceDate.getDay()}-S3A${ deviceDate.getHours()}-YWM${ deviceDate.getDate()}`);
-        };
- **/
+      
       viewProgress.onclick = () => {
         window.location.href = 'Progress.html'
       };
