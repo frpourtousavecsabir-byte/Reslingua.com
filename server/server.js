@@ -5,6 +5,38 @@ const { create } = require('domain');
 const path = require('path');
 const { error } = require('console');
 
+const password = '@Sb7$*sn9%:s...#=mango@db?SaBeR';
+const uri =`REDACTED_MONGODB_URI
+
+console.log(encodeURIComponent(password));
+const {MongoClient} = require('mongodb');
+const client = new MongoClient(uri);
+
+async function startServer() {
+ 
+    await client.connect();
+
+    console.log("MongoDB connected!");
+
+    const db = client.db("reslingua");
+    const usersCollection = db.collection("users");
+
+    const usersdb = await usersCollection.find({}).toArray();
+
+    console.log("Users :", usersdb);
+
+   
+
+  
+}
+
+startServer();
+
+
+
+
+
+
 let users = JSON.parse(fs.readFileSync('users.json', 'utf-8')) || [];
 let sessions = JSON.parse(fs.readFileSync('sessions.json', 'utf-8')) || [];
 
