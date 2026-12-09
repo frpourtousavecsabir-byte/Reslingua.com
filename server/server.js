@@ -5,40 +5,33 @@ const { create } = require('domain');
 const path = require('path');
 const { error } = require('console');
 
-const password = '@Sb7$*sn9%:s...#=mango@db?SaBeR';
-const uri =`REDACTED_MONGODB_URI
-
-console.log(encodeURIComponent(password));
 const {MongoClient} = require('mongodb');
-const client = new MongoClient(uri);
 
-async function startServer() {
- 
-    await client.connect();
 
-    console.log("MongoDB connected!");
 
-    const db = client.db("reslingua");
-    const usersCollection = db.collection("users");
+const mongo = new MongoClient(process.env.MONGODB_URI);
 
-    const usersdb = await usersCollection.find({}).toArray();
+async function connectServerDb() {
+  console.log('start connecting');
+ await mongo.connect();
+  console.log('connected the fucking db');
+const db = mongo.db('reslingua');
+const usersCollection = await db.collection('users');
+const sessionsCollection = await db.collection('sessions');
 
-    console.log("Users :", usersdb);
 
-   
+return {
+  usersCollection,
+  sessionsCollection
+};
 
-  
 }
-
-startServer();
-
+const dbPromise = connectServerDb();
 
 
 
 
 
-let users = JSON.parse(fs.readFileSync('users.json', 'utf-8')) || [];
-let sessions = JSON.parse(fs.readFileSync('sessions.json', 'utf-8')) || [];
 
 
 
@@ -49,7 +42,8 @@ const cssGlobal = fs.readFileSync('../Styles/Global.css', 'utf-8');
 const script = fs.readFileSync('../Js/Reading.js', 'utf-8');
 
 
-const server = http.createServer((req, res) => {
+const server = http.createServer( async (req, res) => {
+  const db = await dbPromise;
 
   function sendRes(message) {
     res.setHeader('content-type', 'application/json');
@@ -71,7 +65,7 @@ const server = http.createServer((req, res) => {
 
 
 
-  function sendHtml(file) {
+  async function sendHtml(file) {
     const cookie = req.headers.cookie;
     if (!cookie) {
       res.statusCode = 401;
@@ -80,9 +74,7 @@ const server = http.createServer((req, res) => {
       }));
     }
     const sesCookie = cookie.split('=');
-    const foundSes = sessions.find(function (session) {
-      return session.sesId === sesCookie[1];
-    });
+    const foundSes = await db.sessionsCollection.findOne({sesId:sesCookie[1]})
 
 
       if (!foundSes || Date.now() >=foundSes.expiresAt) {
@@ -97,7 +89,7 @@ const server = http.createServer((req, res) => {
       return res.end(html);
   }
 
-  function sendCss(file) {
+  async function sendCss(file) {
     const cookie = req.headers.cookie;
     if (!cookie) {
       res.statusCode = 401;
@@ -106,9 +98,7 @@ const server = http.createServer((req, res) => {
       }));
     }
     const sesCookie = cookie.split('=');
-    const foundSes = sessions.find(function (session) {
-      return session.sesId === sesCookie[1];
-    });
+    const foundSes = await db.sessionsCollection.findOne({sesId:sesCookie[1]})
 
 
       if (!foundSes || Date.now() >= foundSes.expiresAt) {
@@ -122,7 +112,9 @@ const server = http.createServer((req, res) => {
       res.setHeader('content-type', 'text/css');
       return res.end(css);
   }
-  function sendJs(file) {
+
+
+ async  function sendJs(file) {
     const cookie = req.headers.cookie;
     if (!cookie) {
       res.statusCode = 401;
@@ -131,9 +123,7 @@ const server = http.createServer((req, res) => {
       }));
     }
     const sesCookie = cookie.split('=');
-    const foundSes = sessions.find(function (session) {
-      return session.sesId === sesCookie[1];
-    });
+    const foundSes = await db.sessionsCollection.findOne({sesId:sesCookie[1]})
 
 
       if (!foundSes || Date.now() >= foundSes.expiresAt) {
@@ -149,13 +139,11 @@ const server = http.createServer((req, res) => {
   }
 
 
-  function midleWare() {
+ async function midleWare() {
     const cookie = req.headers.cookie;
     if (cookie) {
       const sesCookie = cookie.split('=');
-      const foundSes = sessions.find(function (session) {
-        return session.sesId === sesCookie[1];
-      });
+      const foundSes = await db.sessionsCollection.findOne({sesId:sesCookie[1]})
       if (foundSes) {
         console.log('connectedhh');
         if (Date.now() >=foundSes.expiresAt) {
@@ -176,7 +164,7 @@ const server = http.createServer((req, res) => {
       body += chunck;
     });
 
-    req.on('end', () => {
+    req.on('end', async () => {
 
       const data = JSON.parse(body);
 
@@ -193,9 +181,7 @@ const server = http.createServer((req, res) => {
         sendRes('This username is already taken.');
         return
       } else {
-        const foundUserName = users.find(function (user) {
-          return user.userName === data.username;
-        });
+        const foundUserName = await db.usersCollection.findOne({userName: data.username});
 
         if (foundUserName) {
           sendRes('Username must be between 3 & 20 characters.');
@@ -205,9 +191,7 @@ const server = http.createServer((req, res) => {
         }
 
 
-        const foundEmail = users.find(function (user) {
-          return user.email === data.email;
-        });
+        const foundEmail = await db.usersCollection.findOne({email: data.email});
 
 
         if (data.email.trim() === '') {
@@ -242,22 +226,30 @@ const server = http.createServer((req, res) => {
           sendResPassword('Password connot contain spaces.');
           return
         } else {
+          
+          
           let session = {
             userName: data.username.trim().toLowerCase(),
             sesId: crypto.randomBytes(16).toString('hex'),
             createdAt: new Date(),
             expiresAt: Date.now() + (2 * 24 * 60 * 60 * 1000)
           }
-          sessions.push(session);
-
-
-          fs.writeFileSync('sessions.json', JSON.stringify(sessions));
-          user.salt = crypto.randomBytes(16).toString('hex');
-          crypto.scrypt(data.password, user.salt, 64, (err, drivedKey) => {
-            user.passWordHash = drivedKey.toString('hex');
-            user.readingTimeMinutes = 0;
-            users.push(user);
-            fs.writeFileSync('users.json', JSON.stringify(users));
+         
+          
+        
+         await db.sessionsCollection.insertOne(session);
+         
+         
+         
+         //fs.writeFileSync('sessions.json', JSON.stringify(sessions));
+         user.salt = crypto.randomBytes(16).toString('hex');
+         crypto.scrypt(data.password, user.salt, 64, async (err, drivedKey) => {
+           user.passWordHash = drivedKey.toString('hex');
+           user.readingTimeMinutes = 0;
+           
+           await db.usersCollection.insertOne(user);
+           // users.push(user);
+            //fs.writeFileSync('users.json', JSON.stringify(users));
             res.setHeader('Set-Cookie', `sesId=${session.sesId}; Path=/; HttpOnly; Max-Age=172800; SameSite=Lax`);
             res.end(JSON.stringify({
               success: true
@@ -288,18 +280,16 @@ const server = http.createServer((req, res) => {
       body += chunck;
     });
 
-    req.on('end', () => {
+    req.on('end', async () => {
       const data = JSON.parse(body);
-      const foundUser = users.find(function (user) {
-        return user.email === data.email
-      });
+      const foundUser = await db.usersCollection.findOne({email: data.email});
 
 
       if (!foundUser) {
         sendEmailLogin('Account not found. Please check and try again.');
         return;
       } else {
-        crypto.scrypt(data.password, foundUser.salt, 64, (err, drivedKey) => {
+        crypto.scrypt(data.password, foundUser.salt, 64, async (err, drivedKey) => {
           const hash1 = Buffer.from(drivedKey.toString('hex'));
           const hash2 = Buffer.from(foundUser.passWordHash);
           if (crypto.timingSafeEqual(hash1, hash2)) {
@@ -310,8 +300,9 @@ const server = http.createServer((req, res) => {
               expiresAt: Date.now() + (2 * 24 * 60 * 60 * 1000)
             }
 
-            sessions.push(session);
-            fs.writeFileSync('sessions.json', JSON.stringify(sessions));
+            await db.sessionsCollection.insertOne(session);
+           // sessions.push(session);
+           // fs.writeFileSync('sessions.json', JSON.stringify(sessions));
             res.setHeader('Set-Cookie', `sesId=${session.sesId}; Path=/; HttpOnly; Max-Age=172800; SameSite=Lax`);
             res.end(JSON.stringify({ successAccess: true }));
 
@@ -377,25 +368,29 @@ const server = http.createServer((req, res) => {
   } else if (req.url === '/users' && req.method === 'GET') {
 
     const cookie = req.headers.cookie;
-    if (cookie) {
+    if (!cookie) {
+      res.statusCode =  401;
+     return res.end('404, page not found');
+    } else {
+
       const sesCookie = cookie.split('=');
-      const foundSes = sessions.find(function (session) {
-        return session.sesId === sesCookie[1];
-      });
-      if (foundSes) {
+      const foundSes = await db.sessionsCollection.findOne({sesId:sesCookie[1]})
+      if (!foundSes) {
         console.log('connectedhh');
         if (Date.now() >= foundSes.expiresAt) {
-          const users = JSON.parse(fs.readFileSync('users.json', 'utf-8'));
-          res.setHeader('content-type', 'application/json');
-          return res.end(JSON.stringify(
-            users.map(user => ({
-              userName: user.userName,
-              email: user.email
-            }))
-
-          )
-          )
+          //const users = JSON.parse(fs.readFileSync('users.json', 'utf-8'));
+          res.statusCode =  401;
+        res.end('404, page not found...');
         }
+        res.setHeader('content-type', 'application/json');
+        return res.end(JSON.stringify(
+          await db.usersCollection.find(user => ({
+            userName: user.userName,
+            email: user.email
+          })).toArray()
+  
+        )
+        )
       }
     }
 
@@ -406,7 +401,7 @@ const server = http.createServer((req, res) => {
       body += chunk;
     });
 
-    req.on('end', () => {
+    req.on('end', async () => {
       const data = JSON.parse(body);
 
       const cookie = req.headers.cookie;
@@ -418,9 +413,7 @@ const server = http.createServer((req, res) => {
       }
 
       const sesCookie = cookie.split('=');
-      const foundSes = sessions.find(function (session) {
-        return session.sesId === sesCookie[1];
-      });
+      const foundSes = await db.sessionsCollection.findOne({sesId:sesCookie[1]})
 
         if (!foundSes || Date.now() >= foundSes.expiresAt) {
           console.log('connectedhh');
@@ -430,9 +423,7 @@ const server = http.createServer((req, res) => {
         }));
         }
             res.setHeader('content-type', 'appliaction/json');
-            const findUser = users.find(function (user) {
-              return user.userName === foundSes.userName;
-            });
+             const findUser = await db.usersCollection.findOne({userName: foundSes.userName});
 
             if (!findUser) {
               res.statusCode = 401;
@@ -442,8 +433,15 @@ const server = http.createServer((req, res) => {
               
               
             }
-            findUser.readingTimeMinutes = data.readingTimeMinutes;
-            fs.writeFileSync('users.json', JSON.stringify(users));
+            await db.usersCollection.updateOne(
+              {email: findUser.email},
+              {$set: {
+                readingTimeMinutes: data.readingTimeMinutes
+              }
+            }
+            );
+            //findUser.readingTimeMinutes = data.readingTimeMinutes;
+           // fs.writeFileSync('users.json', JSON.stringify(users));
         
       console.log('reposne envoye post readi mintes');
         return res.end();
@@ -453,7 +451,7 @@ const server = http.createServer((req, res) => {
   }
     else if (req.url === '/Minutes' && req.method === 'GET') {
     console.log('COOKIE:', req.headers.cookie);
-console.log('SESSIONS:', sessions);
+//console.log('SESSIONS:', sessions);
 
       const cookie = req.headers.cookie;
       if (!cookie) {
@@ -463,9 +461,7 @@ console.log('SESSIONS:', sessions);
         }));
       }
       const sesCookie = cookie.split('=');
-      const foundSes = sessions.find(function (session) {
-        return session.sesId === sesCookie[1];
-      })
+      const foundSes = await db.sessionsCollection.findOne({sesId:sesCookie[1]})
         if (!foundSes || Date.now() >= foundSes.expiresAt) {
           console.log('connectedhh');
           res.statusCode = 401;
@@ -473,8 +469,7 @@ console.log('SESSIONS:', sessions);
   }
           
             
-  const findUser = users.find(function (user) {
-return user.userName === foundSes.userName;})
+  const findUser = await db.usersCollection.findOne({userName: foundSes.userName});
             if(!findUser) {
               console.log('reposne envoye min');
               res.statusCode = 401;
@@ -494,9 +489,8 @@ return user.userName === foundSes.userName;})
     const cookie = req.headers.cookie;
     if (cookie) {
       const sesCookie = cookie.split('=');
-      const foundSes = sessions.find(function (session) {
-        return session.sesId === sesCookie[1];
-      });
+      const foundSes = await db.sessionsCollection.findOne({sesId:sesCookie[1]})
+
       if (!foundSes || Date.now() >= foundSes.expiresAt ) {
         console.log('connectedhh');
          res.statusCode = 401;
@@ -505,9 +499,7 @@ return user.userName === foundSes.userName;})
          }));
       }
 
-      const findUser = users.find(function (user) {
-        return user.userName === foundSes.userName;
-      });
+      const findUser = await db.usersCollection.findOne({userName: foundSes.userName});
       if(!findUser) {
         res.statusCode = 401;
          return res.end(JSON.stringify({
