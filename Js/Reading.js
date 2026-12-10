@@ -54,7 +54,7 @@ if (input1) {
 
 
   signupButton.addEventListener('click', () => {
-    fetch('http://localhost:3000/signUp', {
+    fetch('/signUp', {
       method: 'POST',
       headers: {
         'content-type': 'application/json'
@@ -112,7 +112,7 @@ if (input1) {
   });
 
   loginButton.addEventListener('click', () => {
-    fetch('http://localhost:3000/login', {
+    fetch('/login', {
       method: 'POST',
       headers: {
         'content-type': 'application/json'
