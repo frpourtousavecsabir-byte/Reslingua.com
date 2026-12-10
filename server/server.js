@@ -80,7 +80,7 @@ const server = http.createServer(async (req, res) => {
 
     if (!foundSes || Date.now() >= foundSes.expiresAt) {
       console.log('connectedhh');
-      res.statusCode = 401
+      res.statusCode = 401;
       return res.end(JSON.stringify({
         error: 'no ses'
       }));
@@ -180,7 +180,7 @@ const server = http.createServer(async (req, res) => {
         return
       } else if (data.username.length < 3 || data.username.length > 20) {
         sendRes('This username is already taken.');
-        return
+        return;
       } else {
         const foundUserName = await db.usersCollection.findOne({ userName: data.username });
 
