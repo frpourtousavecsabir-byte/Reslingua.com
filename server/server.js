@@ -36,11 +36,12 @@ const dbPromise = connectServerDb();
 
 
 
-const html = fs.readFileSync('../index.html', 'utf-8');
-const signup = fs.readFileSync('../indexSignUp.html', 'utf-8');
-const css = fs.readFileSync('../Styles/Reading.css', 'utf-8');
-const cssGlobal = fs.readFileSync('../Styles/Global.css', 'utf-8');
-const script = fs.readFileSync('../Js/Reading.js', 'utf-8');
+const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'));
+
+const signup = fs.readFileSync(path.join(__dirname, '..', 'indexSignUp.html'));
+const css = fs.readFileSync(path.join(__dirname, '..','Styles' ,'Reading.css'));
+const cssGlobal = fs.readFileSync(path.join(__dirname, '..','Styles' ,'Global.css'));
+const script = fs.readFileSync(path.join(__dirname, '..','Js' ,'Reading.js'));
 
 
 const server = http.createServer(async (req, res) => {
