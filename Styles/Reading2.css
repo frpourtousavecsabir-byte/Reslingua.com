@@ -838,15 +838,13 @@
         background-color: #F6ECCB;
        color: #3F6B4A;
        border: none;
-       border-radius: 50px;
+       border-radius: 10px;
        font-family: 'Courier New', Courier, monospace;
        font-weight: bold;
        font-size: 1rem;
       }
       
       option{
-        padding: 0;
-        width: 0.1rem;
         margin-bottom: 1rem;
         font-size: 0.7rem;
         margin-right: 5rem;

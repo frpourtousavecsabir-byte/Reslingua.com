@@ -59,7 +59,7 @@ const start = document.getElementById('start');
 const reset = document.getElementById('reset');
 const min = document.getElementById('min');
 const second = document.getElementById('second');
-const nadirah = document.getElementById('nadirah');
+const nadirah = document.getElementById('nadirah') ;
 
 const selectedOption = localStorage.getItem('selectedOption') || 'Level';
 const deviceDate = new Date();
@@ -420,7 +420,7 @@ async function getMinutes() {
   const res = await fetch('/Minutes')
   const data = await res.json()
   minLu = Number(data.Minutes) || 0;
-  nadirah.textContent = data.nadirahName;
+  //nadirah.textContent = data.nadirahName;
   console.log('vakleur minlu' + minLu);
   return minLu;
 }
