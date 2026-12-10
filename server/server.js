@@ -39,9 +39,9 @@ const dbPromise = connectServerDb();
 const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'));
 
 const signup = fs.readFileSync(path.join(__dirname, '..', 'indexSignUp.html'));
-const css = fs.readFileSync(path.join(__dirname, '..','Styles' ,'Reading.css'));
-const cssGlobal = fs.readFileSync(path.join(__dirname, '..','Styles' ,'Global.css'));
-const script = fs.readFileSync(path.join(__dirname, '..','Js' ,'Reading.js'));
+const css = fs.readFileSync(path.join(__dirname, '..', 'Styles', 'Reading.css'));
+const cssGlobal = fs.readFileSync(path.join(__dirname, '..', 'Styles', 'Global.css'));
+const script = fs.readFileSync(path.join(__dirname, '..', 'Js', 'Reading.js'));
 
 
 const server = http.createServer(async (req, res) => {
@@ -271,7 +271,7 @@ const server = http.createServer(async (req, res) => {
 
     function sendPasswordLogin(message) {
       res.setHeader('content-type', 'application/json');
-     return res.end(JSON.stringify({ messagePassword: message }));
+      return res.end(JSON.stringify({ messagePassword: message }));
     }
 
 
@@ -382,19 +382,19 @@ const server = http.createServer(async (req, res) => {
         if (Date.now() >= foundSes.expiresAt) {
           //const users = JSON.parse(fs.readFileSync('users.json', 'utf-8'));
           res.statusCode = 401;
-         return res.end('404, page not found...');
+          return res.end('404, page not found...');
         }
-        
-      }
-        res.setHeader('content-type', 'application/json');
-        return res.end(JSON.stringify(
-          await db.usersCollection.find(user => ({
-            userName: user.userName,
-            email: user.email
-          })).toArray()
 
-        )
-        )
+      }
+      res.setHeader('content-type', 'application/json');
+      return res.end(JSON.stringify(
+        await db.usersCollection.find(user => ({
+          userName: user.userName,
+          email: user.email
+        })).toArray()
+
+      )
+      )
     }
 
 
@@ -496,57 +496,57 @@ const server = http.createServer(async (req, res) => {
       return res.end(JSON.stringify({ error: 'Invalid uset' }));
     }
     const sesCookie = cookie.split('=');
-      const foundSes = await db.sessionsCollection.findOne({ sesId: sesCookie[1] })
+    const foundSes = await db.sessionsCollection.findOne({ sesId: sesCookie[1] })
 
-      if (!foundSes || Date.now() >= foundSes.expiresAt) {
-        console.log('connectedhh');
-        res.statusCode = 401;
-        return res.end(JSON.stringify({
-          error: 'no session'
-        }));
-      }
+    if (!foundSes || Date.now() >= foundSes.expiresAt) {
+      console.log('connectedhh');
+      res.statusCode = 401;
+      return res.end(JSON.stringify({
+        error: 'no session'
+      }));
+    }
 
-      const findUser = await db.usersCollection.findOne({ userName: foundSes.userName });
-      if (!findUser) {
-        res.statusCode = 401;
-        return res.end(JSON.stringify({
-          error: 'no user'
-        }));
+    const findUser = await db.usersCollection.findOne({ userName: foundSes.userName });
+    if (!findUser) {
+      res.statusCode = 401;
+      return res.end(JSON.stringify({
+        error: 'no user'
+      }));
+    }
+    res.setHeader('content-type', 'application/json');
+    console.log('reposne envoy readintuimeminutesde');
+    return res.end(JSON.stringify(
+      {
+        readingTimeMinutes: findUser.readingTimeMinutes,
       }
-      res.setHeader('content-type', 'application/json');
-      console.log('reposne envoy readintuimeminutesde');
-      return res.end(JSON.stringify(
-        {
-          readingTimeMinutes: findUser.readingTimeMinutes,
-        }
-      ));
+    ));
 
 
   }
   else if (req.url === '/' && req.method === 'GET') {
     res.setHeader('content-type', 'text/html');
-   return res.end(html);
+    return res.end(html);
 
   } else if (req.url === '/signup' && req.method === 'GET') {
     res.setHeader('content-type', 'text/html');
-   return res.end(signup);
+    return res.end(signup);
 
   } else if (req.url === '/Styles/Reading.css' && req.method === 'GET') {
     res.setHeader('content-type', 'text/css');
-   return res.end(css);
+    return res.end(css);
 
   } else if (req.url === '/Styles/Global.css' && req.method === 'GET') {
     res.setHeader('content-type', 'text/css');
-   return res.end(cssGlobal);
+    return res.end(cssGlobal);
 
   } else if (req.url === '/Js/Reading.js' && req.method === 'GET') {
     res.setHeader('content-type', 'text/javascript');
-   return res.end(script);
+    return res.end(script);
 
   } else {
     res.statusCode = 404;
     res.setHeader('content-type', 'text/plain');
-   return res.end('404, page not found');
+    return res.end('404, page not found');
   }
 });
 server.listen(process.env.PORT || 3000, "0.0.0.0");

@@ -9111,8 +9111,8 @@ function showText() {
 
 
 
-  
-  
+
+
 
 
 
@@ -9292,14 +9292,14 @@ progress.value = prog;
 if (localStorage.getItem('start-text')) {
   start.className = localStorage.getItem('start');
   start.textContent = localStorage.getItem('start-text');
-  
+
   header.className = localStorage.getItem('header');
   header2.className = localStorage.getItem('header2');
   main.className = localStorage.getItem('main-after');
-  
+
   footer.className = localStorage.getItem('footer-after');
-  
-  
+
+
 
 } else {
   start.textContent = 'Start';
@@ -9311,18 +9311,18 @@ if (localStorage.getItem('start-text')) {
 
 
 let tempsLu = Number(localStorage.getItem('tempsLu')) || 0;
-let minLu =  0;
-let hourLu =  0;
+let minLu = 0;
+let hourLu = 0;
 
 async function getMinutes() {
   const res = await fetch('/Minutes')
   const data = await res.json()
-   minLu = Number(data.Minutes) || 0;
-   nadirah.textContent = data.nadirahName;
-   console.log('vakleur minlu' + minLu); 
-   return minLu;
+  minLu = Number(data.Minutes) || 0;
+  nadirah.textContent = data.nadirahName;
+  console.log('vakleur minlu' + minLu);
+  return minLu;
 }
-getMinutes().then( ()=>{
+getMinutes().then(() => {
   console.log(minLu + 'khra minLu')
 }
 )
@@ -9513,7 +9513,7 @@ function apdate() {
       divCode.innerHTML = '';
       viewProgress.innerHTML = 'View my progress';
       continuelire.textContent = 'Continue reading';
-     
+
 
 
       div.className = 'all';
@@ -9522,10 +9522,10 @@ function apdate() {
       session.className = 'session';
       minReaded.className = 'minReaded';
       minRemaining.className = 'minRemaining';
-    
+
       viewProgress.className = 'copier';
 
-      
+
       viewProgress.onclick = () => {
         window.location.href = 'Progress.html'
       };
@@ -9568,17 +9568,17 @@ function apdate() {
       seconds--;
     }
 
-    
-    
+
+
     function tempsGo() {
       tempsLu++;
-      
+
       if (document.hidden) {
         clearInterval(interval);
         start.textContent = 'Start';
         start.classList.remove('inProgress');
         start.classList.add('start-button');
-  
+
         main.classList.remove('main-after');
         header.classList.remove('header-after');
         header2.classList.remove('header2-after');
@@ -9592,22 +9592,22 @@ function apdate() {
         console.log(minLu + 'this fuck');
         //let readingTimeMinutes = minLu;
         minProgress++;
-        getMinutes().then( ()=>{
-  console.log(minLu + 'khra minLu')
-  minLu++;
+        getMinutes().then(() => {
+          console.log(minLu + 'khra minLu')
+          minLu++;
 
-  fetch('/readingMinutes', {
-  method: 'POST',
-  headers: {
-    'content-type': 'application/json'
-  },
-  body: JSON.stringify({
-    readingTimeMinutes: minLu,
-  })
-  })
-}
+          fetch('/readingMinutes', {
+            method: 'POST',
+            headers: {
+              'content-type': 'application/json'
+            },
+            body: JSON.stringify({
+              readingTimeMinutes: minLu,
+            })
+          })
+        }
 
-)
+        )
 
 
         aujour.minutos++;
@@ -9644,14 +9644,14 @@ function apdate() {
           minLu = 0;
           hourLu++;
         }
-      //  console.log(minLu + 'merde');
-        
-        
-        
-       // let readingTimeHours = hourLu;
-       // let weekDays = dates;
-       
-        
+        //  console.log(minLu + 'merde');
+
+
+
+        // let readingTimeHours = hourLu;
+        // let weekDays = dates;
+
+
       }
       localStorage.setItem('date', today.toLocaleDateString());
     }

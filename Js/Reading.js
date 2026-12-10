@@ -75,9 +75,9 @@ if (input1) {
 
         messagePassword.textContent = data.messagePassword;
         messagePassword.className = 'messageNameEmailPassword';
-      
-        if(data.success) {
-          window.location.href ='/Reading2.html'
+
+        if (data.success) {
+          window.location.href = '/Reading2.html'
         }
 
       });
@@ -112,7 +112,7 @@ if (input1) {
   });
 
   loginButton.addEventListener('click', () => {
-    fetch('/login', {
+    fetch('/login'  , {
       method: 'POST',
       headers: {
         'content-type': 'application/json'
