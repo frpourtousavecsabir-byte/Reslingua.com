@@ -253,7 +253,7 @@ const server = http.createServer(async (req, res) => {
             // users.push(user);
             //fs.writeFileSync('users.json', JSON.stringify(users));
             res.setHeader('Set-Cookie', `sesId=${session.sesId}; Path=/; HttpOnly; Max-Age=172800; Secure; SameSite=Lax`);
-            res.end(JSON.stringify({
+            return res.end(JSON.stringify({
               success: true
             }));
           });
@@ -266,12 +266,12 @@ const server = http.createServer(async (req, res) => {
 
     function sendEmailLogin(message) {
       res.setHeader('content-type', 'application/json');
-      res.end(JSON.stringify({ messageEmail: message }));
+      return res.end(JSON.stringify({ messageEmail: message }));
     }
 
     function sendPasswordLogin(message) {
       res.setHeader('content-type', 'application/json');
-      res.end(JSON.stringify({ messagePassword: message }));
+     return res.end(JSON.stringify({ messagePassword: message }));
     }
 
 
@@ -382,7 +382,7 @@ const server = http.createServer(async (req, res) => {
         if (Date.now() >= foundSes.expiresAt) {
           //const users = JSON.parse(fs.readFileSync('users.json', 'utf-8'));
           res.statusCode = 401;
-          res.end('404, page not found...');
+         return res.end('404, page not found...');
         }
         
       }
@@ -481,7 +481,7 @@ const server = http.createServer(async (req, res) => {
     }
 
     res.setHeader('content-type', 'application/json');
-    res.end(JSON.stringify({
+    return res.end(JSON.stringify({
       Minutes: findUser.readingTimeMinutes || 0,
       nadirahName: findUser.userName
     }));
@@ -491,8 +491,11 @@ const server = http.createServer(async (req, res) => {
 
   } else if (req.url === '/readingMinutesProgress' && req.method === 'GET') {
     const cookie = req.headers.cookie;
-    if (cookie) {
-      const sesCookie = cookie.split('=');
+    if (!cookie) {
+      res.statusCode = 401;
+      return res.end(JSON.stringify({ error: 'Invalid uset' }));
+    }
+    const sesCookie = cookie.split('=');
       const foundSes = await db.sessionsCollection.findOne({ sesId: sesCookie[1] })
 
       if (!foundSes || Date.now() >= foundSes.expiresAt) {
@@ -518,33 +521,32 @@ const server = http.createServer(async (req, res) => {
         }
       ));
 
-    }
 
   }
   else if (req.url === '/' && req.method === 'GET') {
     res.setHeader('content-type', 'text/html');
-    res.end(html);
+   return res.end(html);
 
   } else if (req.url === '/signup' && req.method === 'GET') {
     res.setHeader('content-type', 'text/html');
-    res.end(signup);
+   return res.end(signup);
 
   } else if (req.url === '/Styles/Reading.css' && req.method === 'GET') {
     res.setHeader('content-type', 'text/css');
-    res.end(css);
+   return res.end(css);
 
   } else if (req.url === '/Styles/Global.css' && req.method === 'GET') {
     res.setHeader('content-type', 'text/css');
-    res.end(cssGlobal);
+   return res.end(cssGlobal);
 
   } else if (req.url === '/Js/Reading.js' && req.method === 'GET') {
     res.setHeader('content-type', 'text/javascript');
-    res.end(script);
+   return res.end(script);
 
   } else {
     res.statusCode = 404;
     res.setHeader('content-type', 'text/plain');
-    res.end('404, page not found');
+   return res.end('404, page not found');
   }
 });
 server.listen(process.env.PORT || 3000, "0.0.0.0");
