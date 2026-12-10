@@ -8,7 +8,7 @@ const { error } = require('console');
 const { MongoClient } = require('mongodb');
 
 
-require("dotenv").config({path:'./.env'});
+require("dotenv").config({ path: '../.env' });
 
 const mongo = new MongoClient(process.env.MONGODB_URI);
 
@@ -36,11 +36,11 @@ const dbPromise = connectServerDb();
 
 
 
-const html = fs.readFileSync('./index.html', 'utf-8');
-const signup = fs.readFileSync('./indexSignUp.html', 'utf-8');
-const css = fs.readFileSync('./Styles/Reading.css', 'utf-8');
-const cssGlobal = fs.readFileSync('./Styles/Global.css', 'utf-8');
-const script = fs.readFileSync('./Js/Reading.js', 'utf-8');
+const html = fs.readFileSync('../index.html', 'utf-8');
+const signup = fs.readFileSync('../indexSignUp.html', 'utf-8');
+const css = fs.readFileSync('../Styles/Reading.css', 'utf-8');
+const cssGlobal = fs.readFileSync('../Styles/Global.css', 'utf-8');
+const script = fs.readFileSync('../Js/Reading.js', 'utf-8');
 
 
 const server = http.createServer(async (req, res) => {
