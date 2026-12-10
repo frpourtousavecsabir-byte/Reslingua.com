@@ -252,7 +252,7 @@ const server = http.createServer(async (req, res) => {
             await db.usersCollection.insertOne(user);
             // users.push(user);
             //fs.writeFileSync('users.json', JSON.stringify(users));
-            res.setHeader('Set-Cookie', `sesId=${session.sesId}; Path=/; HttpOnly; Max-Age=172800; SameSite=Lax`);
+            res.setHeader('Set-Cookie', `sesId=${session.sesId}; Path=/; HttpOnly; Max-Age=172800; Secure; SameSite=Lax`);
             res.end(JSON.stringify({
               success: true
             }));
@@ -305,7 +305,7 @@ const server = http.createServer(async (req, res) => {
             await db.sessionsCollection.insertOne(session);
             // sessions.push(session);
             // fs.writeFileSync('sessions.json', JSON.stringify(sessions));
-            res.setHeader('Set-Cookie', `sesId=${session.sesId}; Path=/; HttpOnly; Max-Age=172800; SameSite=Lax`);
+            res.setHeader('Set-Cookie', `sesId=${session.sesId}; Path=/; HttpOnly; Max-Age=172800; Secure;  SameSite=Lax`);
             res.end(JSON.stringify({ successAccess: true }));
 
 
@@ -377,13 +377,15 @@ const server = http.createServer(async (req, res) => {
 
       const sesCookie = cookie.split('=');
       const foundSes = await db.sessionsCollection.findOne({ sesId: sesCookie[1] })
-      if (!foundSes) {
+      if (!foundSes || Date.now() >= foundSes.expiresAt) {
         console.log('connectedhh');
         if (Date.now() >= foundSes.expiresAt) {
           //const users = JSON.parse(fs.readFileSync('users.json', 'utf-8'));
           res.statusCode = 401;
           res.end('404, page not found...');
         }
+        
+      }
         res.setHeader('content-type', 'application/json');
         return res.end(JSON.stringify(
           await db.usersCollection.find(user => ({
@@ -393,7 +395,6 @@ const server = http.createServer(async (req, res) => {
 
         )
         )
-      }
     }
 
 
