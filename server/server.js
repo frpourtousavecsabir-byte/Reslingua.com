@@ -37,7 +37,6 @@ const dbPromise = connectServerDb();
 
 
 const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'));
-
 const signup = fs.readFileSync(path.join(__dirname, '..', 'indexSignUp.html'));
 const css = fs.readFileSync(path.join(__dirname, '..', 'Styles', 'Reading.css'));
 const cssGlobal = fs.readFileSync(path.join(__dirname, '..', 'Styles', 'Global.css'));
@@ -333,6 +332,21 @@ const server = http.createServer(async (req, res) => {
   } else if (req.url === '/jsReading2' && req.method === 'GET') {
     sendJs('Reading2.js');
 
+  
+  } else if (req.url === '/textesA1.js' && req.method === 'GET') {
+    sendJs('textesA1.js');
+
+  
+  } else if (req.url === '/textesA2.js' && req.method === 'GET') {
+    sendJs('textesA2.js');
+
+  
+  }else if (req.url === '/textesB1.js' && req.method === 'GET') {
+    sendJs('textesB1.js');
+
+  }
+   else if (req.url === '/textesB2.js' && req.method === 'GET') {
+    sendJs('textesB2.js');
 
   }
 

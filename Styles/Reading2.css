@@ -192,6 +192,7 @@
   margin-right: auto;
   min-height: fit-content;
   font-size: 1rem;
+  margin-bottom: 4.5rem;
   line-height: 1.8;
   white-space: pre-line;
   font-family: 'Literata', sans-serif;
@@ -822,6 +823,33 @@
       .listElementName{
         margin-left: 0.3rem;
         font-family: Georgia, sans-serif;
+      }
+      .levelWord {
+        color: #0f8a5f;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 1rem;
+        font-weight: bold;
+        text-decoration: underline;
+      }
+      select{
+        
+        width: 3rem;
+        margin-right: 1rem;
+        background-color: #F6ECCB;
+       color: #3F6B4A;
+       border: none;
+       border-radius: 50px;
+       font-family: 'Courier New', Courier, monospace;
+       font-weight: bold;
+       font-size: 1rem;
+      }
+      
+      option{
+        padding: 0;
+        width: 0.1rem;
+        margin-bottom: 1rem;
+        font-size: 0.7rem;
+        margin-right: 5rem;
       }
       
       
