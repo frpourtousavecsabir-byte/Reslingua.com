@@ -8,6 +8,7 @@ const { error } = require('console');
 const { MongoClient } = require('mongodb');
 
 
+require("dotenv").config({path:'./.env'});
 
 const mongo = new MongoClient(process.env.MONGODB_URI);
 
