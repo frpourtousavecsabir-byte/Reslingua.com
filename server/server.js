@@ -325,7 +325,12 @@ const server = http.createServer(async (req, res) => {
     sendHtml('Reading2.html');
 
 
-  } else if (req.url === '/cssReading2' && req.method === 'GET') {
+  }else if (req.url === '/studentProfile.html' && req.method === 'GET') {
+    sendHtml('studentProfile.html');
+
+
+  }
+   else if (req.url === '/cssReading2' && req.method === 'GET') {
     sendCss('Reading2.css');
 
 
@@ -341,7 +346,11 @@ const server = http.createServer(async (req, res) => {
     sendJs('textesA2.js');
 
   
-  }else if (req.url === '/textesB1.js' && req.method === 'GET') {
+  }else if (req.url === '/studentProfile.js' && req.method === 'GET') {
+    sendJs('studentProfile.js');
+
+  }
+  else if (req.url === '/textesB1.js' && req.method === 'GET') {
     sendJs('textesB1.js');
 
   }
@@ -374,7 +383,12 @@ const server = http.createServer(async (req, res) => {
     sendCss('Practice.css');
 
 
-  } else if (req.url === '/jsPractice' && req.method === 'GET') {
+  } else if (req.url === '/cssStudentProfile' && req.method === 'GET') {
+    sendCss('studentProfile.css');
+
+
+  }
+   else if (req.url === '/jsPractice' && req.method === 'GET') {
     sendJs('Practice.js');
 
 

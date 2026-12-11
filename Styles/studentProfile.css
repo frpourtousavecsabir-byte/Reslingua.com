@@ -1,0 +1,48 @@
+main {
+  margin-top: 4.5rem;
+  padding: 1rem;
+  flex-direction: row;
+}
+
+.profileImage {
+  height: 4rem;
+  width: 4rem;
+  border-radius: 2rem;
+  margin-right: 1rem;
+}
+
+.studentName {
+  font-size: 1.5rem;
+}
+
+.student {
+  background-color: #E7EFE7;
+  color: #3F6B4A;
+  display: inline-block;
+  font-family: 'SpaceMono', monospace;
+  font-weight: 800;
+  font-size: 1rem;
+  padding: 0.25rem;
+  border-radius: 15px;
+  word-spacing: 0rem;
+  margin-left: 0;
+}
+.studentlevelTxt{
+  color: #3F6B4A;
+  margin-right: 0.3rem;
+}
+.maxime {
+  color: rgb(73, 72, 72);
+  font-size: 0.9rem;
+}
+.logoutDiv{
+  margin-top: 2rem;
+  border: 1px solid rgb(239, 202, 170);
+  background-color: #FBF7F0;
+  padding: 0.5rem 1rem;
+  border-radius: 15px;
+}
+.logoutSvg{
+  height: 1.3rem;
+  margin-right: 0.5rem;
+}

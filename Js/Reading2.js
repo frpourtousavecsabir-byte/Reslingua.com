@@ -415,20 +415,30 @@ if (localStorage.getItem('start-text')) {
 let tempsLu = Number(localStorage.getItem('tempsLu')) || 0;
 let minLu = 0;
 let hourLu = 0;
+let nadirahProfileName = '';
 
 async function getMinutes() {
   const res = await fetch('/Minutes')
   const data = await res.json()
   minLu = Number(data.Minutes) || 0;
   //nadirah.textContent = data.nadirahName;
+   nadirahProfileName = data.nadirahName
   console.log('vakleur minlu' + minLu);
-  return minLu;
+  return {
+    minLu,
+    nadirahProfileName
+  };
 }
 getMinutes().then(() => {
   console.log(minLu + 'khra minLu')
 }
 )
-
+const namePromise = await getMinutes()
+async function getNadirahName() {
+ const nadirahProfileName =  await namePromise.nadirahProfileName;
+ console.log(nadirahProfileName + 'final');
+}
+export const getNadiName = getNadirahName();
 
 start.addEventListener('click', () => {
 
